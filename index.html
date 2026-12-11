@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch Lernen — German Vocabulary Trainer</title>
+<meta name="theme-color" content="#4f5fe8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Deutsch Lernen">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand-badge" aria-hidden="true">DE</div>
+    <h1>Deutsch Lernen</h1>
+    <p>A professional A1–B1 German vocabulary trainer</p>
+  </header>
+
+  <!-- SETUP SCREEN -->
+  <section id="screen-setup" class="screen active">
+    <button class="card stats-card" id="streak-card" type="button">
+      <div class="stats-line" id="streak-summary">Start your first streak today!</div>
+      <div class="stats-hint">🔥 Streak = number of days in a row you've practiced · tap to see your full progress</div>
+    </button>
+
+    <div class="card">
+      <div class="block-title">📚 Study first (optional)</div>
+      <p class="prompt-sub" style="margin-bottom:10px;">New to these words? Review 10 random words with examples before quizzing yourself.</p>
+      <div class="btn-row">
+        <button class="secondary-btn" id="learn-btn">Show Me 10 Random Words</button>
+        <button class="secondary-btn" id="dashboard-btn">📊 My Progress</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="block-title">🧩 Grammar &amp; Verbs Reference</div>
+      <p class="prompt-sub" style="margin-bottom:10px;">Rules, tables, and worked examples for prepositions, connectors, cases, tenses — and a dedicated Verbs section, starting with Trennbare Verben (separable verbs).</p>
+      <div class="btn-row">
+        <button class="secondary-btn" id="grammar-btn">📘 German Grammar Topics</button>
+        <button class="secondary-btn" id="verbs-btn">🧠 Verbs</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="block-title">1. Options</div>
+      <div class="setup-row">
+        <label for="level-select">Level</label>
+        <select id="level-select">
+          <option value="all">All (A1–B1)</option>
+          <option value="A1">A1 only</option>
+          <option value="A2">A2 only</option>
+          <option value="B1">B1 only</option>
+        </select>
+      </div>
+      <div class="setup-row">
+        <label for="count-select">Number of questions</label>
+        <select id="count-select">
+          <option value="10">10</option>
+          <option value="20" selected>20</option>
+          <option value="30">30</option>
+          <option value="50">50</option>
+        </select>
+      </div>
+      <div class="setup-row">
+        <label for="daily-goal-input">Daily goal (questions)</label>
+        <input type="number" id="daily-goal-input" min="5" max="200" step="5" value="15">
+      </div>
+
+      <div class="block-title">2. Choose a quiz mode</div>
+      <p class="prompt-sub" style="margin-bottom:10px;">Tap a mode to start right away with the options above.</p>
+      <div class="mode-grid" id="mode-grid">
+        <button class="mode-btn" data-mode="guess-article">
+          <span class="mode-icon" aria-hidden="true">🧲</span>
+          <span class="mode-copy">
+            <strong>Guess the Article</strong>
+            <span>See a noun without its article — pick der, die, or das</span>
+          </span>
+        </button>
+        <button class="mode-btn" data-mode="mc-de-en">
+          <span class="mode-icon" aria-hidden="true">🔤</span>
+          <span class="mode-copy">
+            <strong>Multiple Choice: German → English</strong>
+            <span>See a German word, pick the correct English meaning</span>
+          </span>
+        </button>
+        <button class="mode-btn" data-mode="mc-en-de">
+          <span class="mode-icon" aria-hidden="true">🔁</span>
+          <span class="mode-copy">
+            <strong>Multiple Choice: English → German</strong>
+            <span>See an English word, pick the correct German word (with article)</span>
+          </span>
+        </button>
+        <button class="mode-btn" data-mode="type-de-en">
+          <span class="mode-icon" aria-hidden="true">⌨️</span>
+          <span class="mode-copy">
+            <strong>Typed Answer: German → English</strong>
+            <span>See a German word, type the English translation</span>
+          </span>
+        </button>
+        <button class="mode-btn" data-mode="type-en-de">
+          <span class="mode-icon" aria-hidden="true">✍️</span>
+          <span class="mode-copy">
+            <strong>Typed Answer: English → German</strong>
+            <span>See an English word, type the German word (with article)</span>
+          </span>
+        </button>
+        <button class="mode-btn" data-mode="flashcard">
+          <span class="mode-icon" aria-hidden="true">🗂️</span>
+          <span class="mode-copy">
+            <strong>Flashcards</strong>
+            <span>Flip the card, then rate yourself — no typing, no pressure</span>
+          </span>
+        </button>
+        <button class="mode-btn" data-mode="cloze">
+          <span class="mode-icon" aria-hidden="true">✏️</span>
+          <span class="mode-copy">
+            <strong>Fill in the Blank</strong>
+            <span>A real sentence with the word missing — type the missing word</span>
+          </span>
+        </button>
+        <button class="mode-btn" data-mode="listening-mc">
+          <span class="mode-icon" aria-hidden="true">🔊</span>
+          <span class="mode-copy">
+            <strong>Listening: Choose the Meaning</strong>
+            <span>Listen to the word spoken aloud, then pick its meaning</span>
+          </span>
+        </button>
+        <button class="mode-btn" data-mode="sentence-translate">
+          <span class="mode-icon" aria-hidden="true">📝</span>
+          <span class="mode-copy">
+            <strong>Write Sentence: English → German</strong>
+            <span>Read a sentence in English, write the German translation</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ SCREEN -->
+  <section id="screen-quiz" class="screen">
+    <button class="back-link" id="quiz-back-btn">← Menu</button>
+    <div class="quiz-top">
+      <span id="question-counter">Question 1 / 20</span>
+      <span>
+        <span class="streak-chip" id="streak-chip" title="Day streak: consecutive days you've practiced">🔥 0</span>
+        <span class="score-chip" id="score-chip">Score: 0</span>
+      </span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+
+    <div class="card">
+      <span class="level-tag" id="level-tag">A1</span>
+      <div class="prompt-sub" id="prompt-sub"></div>
+      <div class="prompt-word" id="prompt-word"></div>
+
+      <div id="answer-area"></div>
+
+      <button class="primary-btn" id="submit-btn" style="display:none;">Check Answer</button>
+
+      <div class="feedback" id="feedback" style="display:none;"></div>
+
+      <button class="primary-btn next-btn" id="next-btn" style="display:none;">Next Question →</button>
+    </div>
+  </section>
+
+  <!-- LEARN / STUDY SCREEN -->
+  <section id="screen-learn" class="screen">
+    <button class="back-link" id="learn-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="block-title">📚 Study: 10 Random Words</div>
+      <div id="learn-list"></div>
+      <div class="btn-row">
+        <button class="secondary-btn" id="learn-back-btn">Back to Menu</button>
+        <button class="primary-btn" id="learn-shuffle-btn">Show 10 More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERBS SECTION SCREEN -->
+  <section id="screen-verbs" class="screen">
+    <button class="back-link" id="verbs-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="block-title">🧠 Verbs</div>
+      <p class="prompt-sub">Everything about German verb behavior, topic by topic. More topics are on the way.</p>
+      <div class="grammar-topic-grid" id="verbs-topic-grid"></div>
+    </div>
+    <div class="card" id="verbs-detail-card" style="display:none;">
+      <button class="back-link" id="verbs-topic-back-btn" style="margin:0 0 10px;">← All Verb Topics</button>
+      <div id="verbs-detail"></div>
+    </div>
+    <button class="secondary-btn" id="verbs-back-btn" style="width:100%;">Back to Menu</button>
+  </section>
+
+  <!-- TRENNBARE VERBEN (SEPARABLE VERBS) SCREEN -->
+  <section id="screen-trennbare" class="screen">
+    <button class="back-link" id="trennbare-back-top-btn">← Verbs</button>
+    <div class="card">
+      <div class="topic-detail-header">
+        <div>
+          <div class="block-title">🔀 Trennbare Verben — Separable Verbs</div>
+          <p class="prompt-sub">The prefix detaches and jumps to the end of the clause in the present/simple past, rejoins with "ge-" inserted in the Perfekt, and stays joined (at the very end) with a modal verb.</p>
+        </div>
+        <div class="knowledge-check-slot">
+          <button class="primary-btn knowledge-check-btn" id="trennbare-quiz-btn">📝 Check Your Knowledge</button>
+        </div>
+      </div>
+      <input type="text" id="trennbare-search" class="answer-input" placeholder="Search a verb (German or English)…">
+      <div id="trennbare-list" style="margin-top:14px;"></div>
+      <button class="secondary-btn" id="trennbare-back-btn" style="width:100%; margin-top:14px;">← Back to Verbs</button>
+    </div>
+  </section>
+
+  <!-- GRAMMAR SCREEN -->
+  <section id="screen-grammar" class="screen">
+    <button class="back-link" id="grammar-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="block-title">📘 German Grammar</div>
+      <p class="prompt-sub">Pick a level, then a topic, to see its rules and worked examples. More levels and topics are on the way.</p>
+      <div class="grammar-topic-grid" id="grammar-topic-grid"></div>
+    </div>
+    <div class="card" id="grammar-detail-card" style="display:none;">
+      <button class="back-link" id="grammar-topic-back-btn" style="margin:0 0 10px;">← All Topics</button>
+      <div id="grammar-detail"></div>
+    </div>
+    <button class="secondary-btn" id="grammar-back-btn" style="width:100%;">Back to Menu</button>
+  </section>
+
+  <!-- DASHBOARD / PROGRESS SCREEN -->
+  <section id="screen-dashboard" class="screen">
+    <button class="back-link" id="dashboard-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="block-title">📊 My Progress</div>
+      <p class="prompt-sub" id="dashboard-streak-explain"></p>
+      <div class="mastery-summary" id="dashboard-summary"></div>
+      <input type="text" id="dashboard-search" class="answer-input" placeholder="Search a word (German or English)…" style="margin-top:12px;">
+      <div class="review-list" id="dashboard-list" style="margin-top:12px;"></div>
+      <button class="secondary-btn" id="dashboard-back-btn" style="width:100%; margin-top:16px;">Back to Menu</button>
+    </div>
+  </section>
+
+  <!-- RESULTS SCREEN -->
+  <section id="screen-results" class="screen">
+    <button class="back-link" id="results-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="results-score" id="results-score">0 / 0</div>
+      <div class="results-sub" id="results-sub">Nice work!</div>
+      <div class="block-title">Review</div>
+      <div class="review-list" id="review-list"></div>
+      <div class="btn-row">
+        <button class="secondary-btn" id="restart-btn">Change Settings</button>
+        <button class="primary-btn" id="retry-btn">Try Again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPIC KNOWLEDGE-CHECK QUIZ SCREEN -->
+  <section id="screen-topic-quiz" class="screen">
+    <button class="back-link" id="topic-quiz-back-top-btn">← Back to Topic</button>
+    <div class="quiz-top">
+      <span id="topic-quiz-counter">Question 1 / 8</span>
+      <span class="score-chip" id="topic-quiz-score-chip">Score: 0</span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="topic-quiz-progress-fill" style="width:0%"></div></div>
+
+    <div class="card">
+      <div class="block-title" id="topic-quiz-title">📝 Knowledge Check</div>
+      <p class="prompt-sub">Goethe-style practice: multiple choice, fill-in-the-blank &amp; listening.</p>
+      <div id="topic-quiz-listen-area"></div>
+      <div class="prompt-word" id="topic-quiz-prompt" style="font-size:1.2rem;"></div>
+
+      <div id="topic-quiz-answer-area"></div>
+
+      <button class="primary-btn" id="topic-quiz-submit-btn" style="display:none;">Check Answer</button>
+
+      <div class="feedback" id="topic-quiz-feedback" style="display:none;"></div>
+
+      <button class="primary-btn next-btn" id="topic-quiz-next-btn" style="display:none;">Next Question →</button>
+    </div>
+  </section>
+
+  <!-- TOPIC KNOWLEDGE-CHECK RESULTS SCREEN -->
+  <section id="screen-topic-quiz-results" class="screen">
+    <button class="back-link" id="topic-quiz-results-back-top-btn">← Back to Topic</button>
+    <div class="card">
+      <div class="results-score" id="topic-quiz-results-score">0 / 8</div>
+      <div class="results-sub" id="topic-quiz-results-sub"></div>
+      <div class="block-title">Review</div>
+      <div class="review-list" id="topic-quiz-review-list"></div>
+      <div class="btn-row">
+        <button class="secondary-btn" id="topic-quiz-back-to-topic-btn">Back to Topic</button>
+        <button class="primary-btn" id="topic-quiz-retry-btn">Try Again</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="app-footer">Built for A1–B1 learners · 2,200-word Goethe-style vocabulary set</footer>
+</div>
+
+<script src="vocab.js?v=3"></script>
+<script src="vocab-a2-extra.js?v=4"></script>
+<script src="vocab-b1-extra.js?v=3"></script>
+<script src="trennbare-verben.js?v=3"></script>
+<script src="grammar.js?v=27"></script>
+<script src="verbs-topics.js?v=1"></script>
+<script src="topic-quizzes.js?v=22"></script>
+<script src="app.js?v=16"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("service-worker.js").catch(() => {});
+    });
+  }
+</script>
+</body>
+</html>
