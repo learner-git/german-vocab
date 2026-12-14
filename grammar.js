@@ -4317,6 +4317,96 @@ const GRAMMAR_TOPICS = [
       },
     ],
   },
+  {
+    id: "nomen-praeposition-b1",
+    level: "b1",
+    icon: "🔗",
+    title: "Nomen + feste Präposition — Fixed Noun-Preposition Pairs",
+    subtitle: "Why 'ein Kommentar zu dem Artikel' — not bei or auf. Nouns, just like verbs, come glued to one fixed preposition.",
+    sections: [
+      {
+        heading: "What's going on here? (Lernziele)",
+        note: "**Lernziele:** recognize that many German nouns — especially abstract nouns about opinions, reactions, and communication (der Kommentar, die Frage, die Antwort, die Meinung, die Reaktion...) — have **one fixed preposition** permanently attached to them, exactly like a Präpositionalverb has a fixed preposition attached to the verb. You cannot pick a preposition freely based on 'logic' or English translation — you have to learn noun + preposition as **one unit**, and the case that preposition takes is also fixed.\n\nThis is why **'Er schreibt einen Kommentar zu dem Artikel'** is correct, while *bei dem Artikel* and *auf dem Artikel* are both wrong here — not because bei/auf are 'bad' prepositions, but because **der Kommentar** simply isn't one of the nouns that pairs with them.",
+        examples: [
+          { de: "Er schreibt einen Kommentar (AKK) zu dem Artikel (DAT).", en: "He writes a comment on the article. (Kommentar zu + Dativ — fixed pair)" },
+          { de: "Sie hat eine Frage (AKK) zu der Hausaufgabe (DAT).", en: "She has a question about the homework. (Frage zu + Dativ — same fixed pair)" },
+        ],
+      },
+      {
+        heading: "Why 'zu' and not 'bei' or 'auf'? — the actual reasoning",
+        note: "Each preposition carries its own core meaning, and 'der Kommentar' only fits one of them:\n\n• **zu** = 'in relation to, regarding, with respect to' — exactly the relationship between a comment/question/opinion and its topic. This is why the whole family of 'reacting with an opinion about a topic' nouns uses **zu**: der Kommentar zu, die Frage zu, die Stellungnahme zu, die Meinung zu.\n\n• **bei** = 'in the context of, during, in the presence of' — it locates something in time, place, or an ongoing activity (bei der Arbeit = at/during work, beim Lesen = while reading). A Kommentar isn't a location or an ongoing activity, so bei has nothing to attach to here.\n\n• **auf** = 'as a direct reaction/response aimed back at a specific stimulus' — used when the first noun is itself a direct reply to an action pointed at you: die Antwort auf eine Frage (an answer TO a question), die Reaktion auf eine Nachricht (a reaction TO a message). A Kommentar is a standalone statement ABOUT a topic, not a reply TO an incoming question — so it takes zu/über, not auf.\n\n**English-speaker trap:** English 'a comment ON something' tempts you to reach for auf (since 'on' often = auf). That mapping doesn't transfer — German fixes the noun's preposition by its own internal logic, not by translating the English preposition.",
+        examples: [
+          { de: "Ich warte auf eine Antwort auf meine E-Mail.", en: "I'm waiting for a reply to my email. (Antwort auf — a direct reply to a specific message)" },
+          { de: "Wir brauchen Hilfe bei den Hausaufgaben.", en: "We need help with the homework. (Hilfe bei — in the context of an ongoing task)" },
+          { de: "Der Lehrer gibt einen Kommentar zu meinem Aufsatz.", en: "The teacher gives a comment on my essay. (Kommentar zu — regarding a topic, not a reply to a stimulus)" },
+        ],
+      },
+      {
+        heading: "Common Nomen + Präposition groups",
+        connectors: [
+          {
+            word: "zu (+ Dativ) — regarding / about a topic you're reacting to",
+            usage: "The 'giving an opinion/reaction about a specific topic' family.",
+            examples: [
+              { de: "Der Kommentar zu dem Artikel war sehr kritisch.", en: "The comment on the article was very critical." },
+              { de: "Hast du eine Frage zu dem Thema?", en: "Do you have a question about the topic?" },
+              { de: "Die Stellungnahme zu dem Vorfall kommt morgen.", en: "The statement on the incident comes out tomorrow." },
+              { de: "Meine Meinung zu diesem Plan ist klar.", en: "My opinion on this plan is clear." },
+            ],
+          },
+          {
+            word: "auf (+ Akkusativ) — a direct reply/effect aimed at a stimulus",
+            usage: "The 'answering or reacting directly to something that was aimed at you' family.",
+            examples: [
+              { de: "Ich warte auf eine Antwort auf meinen Brief.", en: "I'm waiting for a reply to my letter." },
+              { de: "Die Reaktion auf die Ankündigung war positiv.", en: "The reaction to the announcement was positive." },
+              { de: "Der Einfluss auf die Entscheidung war groß.", en: "The influence on the decision was big." },
+            ],
+          },
+          {
+            word: "über (+ Akkusativ) — the broad subject matter of something",
+            usage: "The 'this text/talk is about a general topic' family — used for things that inform or report, not react.",
+            examples: [
+              { de: "Wir führen eine Diskussion über das Klima.", en: "We're having a discussion about the climate." },
+              { de: "Sie schreibt einen Artikel über erneuerbare Energien.", en: "She's writing an article about renewable energy." },
+              { de: "Der Bericht über den Unfall war sehr detailliert.", en: "The report about the accident was very detailed." },
+            ],
+          },
+          {
+            word: "bei (+ Dativ) — in the context of an ongoing activity",
+            usage: "The 'located within a task, occasion, or circumstance' family — never used for 'about a topic'.",
+            examples: [
+              { de: "Ich brauche Hilfe bei dieser Aufgabe.", en: "I need help with this task." },
+              { de: "Es gab ein Problem bei der Buchung.", en: "There was a problem with the booking." },
+              { de: "Sie hat mich bei der Arbeit unterstützt.", en: "She supported me at/with work." },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Common Mistakes",
+        note: "**❌ WRONG → ✅ CORRECT:**\n\n1. **Translating English 'on' as auf:**\n   ❌ Er schreibt einen Kommentar auf dem Artikel.\n   ✅ Er schreibt einen Kommentar zu dem Artikel. (Kommentar is in the zu-family, not the auf-family)\n\n2. **Using bei for 'about a topic':**\n   ❌ Ich habe eine Frage bei dem Thema.\n   ✅ Ich habe eine Frage zu dem Thema. (bei is for context/activity, not topic)\n\n3. **Mixing up Antwort/Kommentar:**\n   ❌ Die Antwort zu der Frage war kurz.\n   ✅ Die Antwort auf die Frage war kurz. (Antwort reacts directly to a question → auf, not zu)\n\n4. **Wrong case after the right preposition:**\n   ❌ Der Kommentar zu den Artikel (accusative article used after zu)\n   ✅ Der Kommentar zu dem Artikel (zu always takes Dativ)",
+      },
+      {
+        heading: "Übung — Welche Präposition passt?",
+        note: "Fill in the correct preposition (zu, auf, über, or bei) and adjust the case of the article.\n\n1. Er schreibt einen Kommentar _______ (der Artikel).\n2. Ich warte auf eine Antwort _______ (meine Nachricht).\n3. Wir brauchen Hilfe _______ (die Vorbereitung).\n4. Sie hält einen Vortrag _______ (die Digitalisierung).\n5. Hast du eine Frage _______ (die Prüfung)?\n6. Die Reaktion _______ (die Kündigung) war heftig.",
+      },
+      {
+        heading: "Antworten & Erklärung",
+        table: {
+          headers: ["Answer", "Preposition family", "Why"],
+          rows: [
+            ["zu dem Artikel", "zu — regarding a topic", "Kommentar zu is a fixed pair; a comment is 'about' the article, not a reply to it"],
+            ["auf meine Nachricht", "auf — direct reply to a stimulus", "Antwort auf is fixed; you're answering something sent to you"],
+            ["bei der Vorbereitung", "bei — within an ongoing activity", "Hilfe bei is fixed; preparation is an activity you're helping with"],
+            ["über die Digitalisierung", "über — broad subject matter", "Vortrag über is fixed; a talk informs about a general topic"],
+            ["zu der Prüfung", "zu — regarding a topic", "Frage zu is fixed; the question concerns the exam as a topic"],
+            ["auf die Kündigung", "auf — direct reply to a stimulus", "Reaktion auf is fixed; the reaction answers back to the termination"],
+          ],
+        },
+      },
+    ],
+  },
 ];
 
 // Grouping of grammar topics by CEFR level — the Grammar screen shows levels

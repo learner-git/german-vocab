@@ -397,6 +397,7 @@ select:hover, input[type="number"]:hover, input[type="text"]:hover { border-colo
 .choice-btn.correct { border-color: var(--good); background: var(--good-bg); color: var(--good); font-weight: 700; }
 .choice-btn.incorrect { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); font-weight: 700; }
 .choice-btn:disabled { cursor: default; transform: none; }
+.choice-btn.selected { border-color: var(--accent); background: var(--accent-soft); }
 
 .answer-input {
   width: 100%;
@@ -508,6 +509,12 @@ select:hover, input[type="number"]:hover, input[type="text"]:hover { border-colo
   color: var(--muted);
   margin-bottom: 14px;
 }
+
+.tense-line {
+  color: var(--accent, #4f5fe8);
+  font-weight: 500;
+}
+.tense-line strong { font-weight: 700; }
 
 .article-hint {
   font-size: 0.82rem;
@@ -687,6 +694,142 @@ footer.app-footer {
   .prompt-word { font-size: 1.7rem; }
   .results-score { font-size: 2.1rem; }
   .card { padding: 18px; }
+}
+
+/* ---- Mock Exams ---- */
+.exam-level-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  text-align: left;
+}
+
+.exam-card-skills {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.exam-passage {
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  margin: 12px 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+
+.prep-blank {
+  display: inline-block;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: 1px;
+  margin: 0 2px;
+}
+
+.exam-question-block {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border, #e3e5ef);
+}
+
+.exam-question-block:first-child {
+  margin-top: 8px;
+  padding-top: 0;
+  border-top: none;
+}
+
+.exam-question-prompt {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.exam-tf-row {
+  display: flex;
+  gap: 10px;
+}
+
+.exam-tf-row > * { flex: 1; }
+
+.exam-question-result {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+}
+
+.exam-question-result.correct { background: var(--good-bg); color: var(--good); }
+.exam-question-result.incorrect { background: var(--bad-bg); color: var(--bad); }
+.exam-question-result .explain { display: block; color: var(--muted); font-weight: 400; margin-top: 4px; }
+
+.exam-writing-textarea {
+  width: 100%;
+  min-height: 110px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border, #ccc);
+  margin-top: 10px;
+  resize: vertical;
+}
+
+.exam-bullet-list {
+  margin: 8px 0 0 18px;
+  padding: 0;
+  font-size: 0.92rem;
+}
+
+.exam-checklist {
+  margin: 10px 0 0 18px;
+  padding: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.exam-skill-score-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 2px;
+  font-size: 0.92rem;
+  border-bottom: 1px solid var(--border, #eee);
+}
+
+/* ---- Speaking Practice ---- */
+.speaking-teacher-line {
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  margin: 10px 0;
+}
+
+.speaking-teacher-line .de { font-weight: 600; font-size: 1.05rem; }
+.speaking-teacher-line .en { color: var(--muted); font-size: 0.88rem; margin-top: 4px; }
+
+.speaking-feedback-matched { color: var(--good); font-weight: 700; }
+.speaking-feedback-unmatched { color: var(--bad); font-weight: 700; }
+
+/* ---- Reading & Pronunciation Practice ---- */
+.reading-target { font-size: 1.05rem; line-height: 1.7; }
+
+.reading-word {
+  cursor: pointer;
+  padding: 1px 3px;
+  border-radius: 4px;
+}
+
+.reading-word:hover { background: var(--card, rgba(0,0,0,0.05)); }
+.reading-word.correct { color: var(--good); font-weight: 700; }
+.reading-word.incorrect { color: var(--bad); font-weight: 700; text-decoration: underline wavy; }
+
+.reading-missed-row {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.reading-score-badge {
+  font-weight: 700;
 }
 
 /* ---- Grammar screen ---- */

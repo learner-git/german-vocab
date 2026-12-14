@@ -8,6 +8,7 @@
     ...(typeof VOCAB_DATA !== "undefined" ? VOCAB_DATA : []),
     ...(typeof VOCAB_A2_EXTRA !== "undefined" ? VOCAB_A2_EXTRA : []),
     ...(typeof VOCAB_B1_EXTRA !== "undefined" ? VOCAB_B1_EXTRA : []),
+    ...(typeof VOCAB_BUSINESS !== "undefined" ? VOCAB_BUSINESS : []),
   ];
 
   // ---------- State ----------
@@ -202,6 +203,19 @@
     return ` <span class="article-hint">[ ${escapeHtml(word.german)} ]</span>`;
   }
 
+  // Perfekt (conversational past) + Futur I (future) line for verb entries.
+  // Perfekt needs per-verb data (auxiliary + irregular Partizip II); Futur I is
+  // always "werden" + the bare infinitive, so it needs no stored data at all.
+  function verbTenseHtml(word) {
+    if (word.wordType !== "verb" || !word.tense || !word.tense.partizip) return "";
+    const isReflexive = /^sich\s/.test(word.german);
+    const bareInfinitive = isReflexive ? word.german.replace(/^sich\s/, "") : word.german;
+    const auxWord = word.tense.auxiliary === "sein" ? "ist" : "hat";
+    const perfekt = isReflexive ? `${auxWord} sich ${word.tense.partizip}` : `${auxWord} ${word.tense.partizip}`;
+    const futur = isReflexive ? `wird sich ${bareInfinitive}` : `wird ${bareInfinitive}`;
+    return `<div class="related-line tense-line">Perfekt: <strong>${escapeHtml(perfekt)}</strong> · Futur I: <strong>${escapeHtml(futur)}</strong></div>`;
+  }
+
   // ---------- DOM ----------
   const screens = {
     setup: document.getElementById("screen-setup"),
@@ -214,6 +228,18 @@
     results: document.getElementById("screen-results"),
     topicQuiz: document.getElementById("screen-topic-quiz"),
     topicQuizResults: document.getElementById("screen-topic-quiz-results"),
+    exams: document.getElementById("screen-exams"),
+    examRun: document.getElementById("screen-exam-run"),
+    examResults: document.getElementById("screen-exam-results"),
+    speaking: document.getElementById("screen-speaking"),
+    speakingRun: document.getElementById("screen-speaking-run"),
+    speakingResults: document.getElementById("screen-speaking-results"),
+    reading: document.getElementById("screen-reading"),
+    readingRun: document.getElementById("screen-reading-run"),
+    readingResults: document.getElementById("screen-reading-results"),
+    prepositions: document.getElementById("screen-prepositions"),
+    prepositionsRun: document.getElementById("screen-prepositions-run"),
+    prepositionsResults: document.getElementById("screen-prepositions-results"),
   };
 
   const modeGrid = document.getElementById("mode-grid");
@@ -748,6 +774,943 @@
     searchEl.oninput = (e) => draw(e.target.value);
   }
 
+  // ---------- Mock Exams (Goethe-style A2/B1 full practice tests) ----------
+  let examState = null; // { exam, partIndex, score: {skill:{correct,total}}, review: [] }
+
+  function skillLabelOf(skill) {
+    return { lesen: "Lesen", hoeren: "Hören", sprachbausteine: "Sprachbausteine", schreiben: "Schreiben" }[skill] || skill;
+  }
+
+  function persistExamState() {
+    if (!examState) return;
+    saveAppState({
+      examId: examState.exam.id,
+      examPartIndex: examState.partIndex,
+      examScore: examState.score,
+      examReview: examState.review,
+    });
+  }
+
+  function renderExamLevels() {
+    const gridEl = document.getElementById("exams-level-grid");
+    const listCard = document.getElementById("exams-list-card");
+    listCard.style.display = "none";
+    gridEl.innerHTML = "";
+    const exams = typeof EXAMS !== "undefined" ? EXAMS : [];
+    const levels = [...new Set(exams.map((e) => e.level))];
+    if (levels.length === 0) {
+      gridEl.innerHTML = `<p class="hint">Mock exams are not available yet — please refresh the page.</p>`;
+      return;
+    }
+    const levelMeta = {
+      A2: { icon: "🎯", subtitle: "Everyday situations — shopping, routines, simple requests." },
+      B1: { icon: "🏆", subtitle: "Work, opinions, longer texts — plus Sprachbausteine." },
+    };
+    levels.forEach((level) => {
+      const count = exams.filter((e) => e.level === level).length;
+      const meta = levelMeta[level] || { icon: "🎓", subtitle: "" };
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mode-btn grammar-topic-btn";
+      btn.innerHTML = `
+        <span class="mode-icon" aria-hidden="true">${meta.icon}</span>
+        <span class="mode-copy">
+          <strong>${escapeHtml(level)} Mock Exams</strong>
+          <span>${escapeHtml(meta.subtitle)} · ${count} exam${count === 1 ? "" : "s"}</span>
+        </span>
+      `;
+      btn.addEventListener("click", () => renderExamList(level));
+      gridEl.appendChild(btn);
+    });
+  }
+
+  function renderExamList(level) {
+    const listCard = document.getElementById("exams-list-card");
+    const listEl = document.getElementById("exams-list");
+    const exams = (typeof EXAMS !== "undefined" ? EXAMS : []).filter((e) => e.level === level);
+    listEl.innerHTML = "";
+    exams.forEach((exam) => {
+      const skills = [...new Set(exam.parts.map((p) => p.skill))];
+      const skillLabel = skills.map(skillLabelOf).join(" · ");
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mode-btn grammar-topic-btn exam-level-card";
+      btn.innerHTML = `
+        <span class="mode-icon" aria-hidden="true">📝</span>
+        <span class="mode-copy">
+          <strong>${escapeHtml(exam.title)}</strong>
+          <span>${escapeHtml(exam.subtitle || "")}</span>
+          <span class="exam-card-skills">${escapeHtml(skillLabel)}</span>
+        </span>
+      `;
+      btn.addEventListener("click", () => startExam(exam));
+      listEl.appendChild(btn);
+    });
+    listCard.style.display = "block";
+    listCard.scrollIntoView({ behavior: "smooth", block: "start" });
+    saveAppState({ examsLevel: level });
+  }
+
+  function startExam(exam) {
+    examState = { exam, partIndex: 0, score: {}, review: [] };
+    showScreen("examRun");
+    renderExamPart();
+    persistExamState();
+  }
+
+  function renderExamPart() {
+    const { exam, partIndex } = examState;
+    const part = exam.parts[partIndex];
+    document.getElementById("exam-run-title").textContent = exam.title;
+    document.getElementById("exam-run-skill-badge").textContent = skillLabelOf(part.skill);
+    document.getElementById("exam-run-progress-fill").style.width = `${Math.round((partIndex / exam.parts.length) * 100)}%`;
+    document.getElementById("exam-run-part-label").textContent = part.teilLabel || skillLabelOf(part.skill);
+    document.getElementById("exam-run-instructions").textContent = part.instructions || "";
+
+    const audioArea = document.getElementById("exam-run-audio-area");
+    audioArea.innerHTML = "";
+    if (part.audioText) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "primary-btn listen-audio-btn";
+      btn.textContent = "🎧 Audio abspielen (Play Audio)";
+      btn.addEventListener("click", () => speakGerman(part.audioText));
+      audioArea.appendChild(btn);
+      const hint = document.createElement("p");
+      hint.className = "hint";
+      hint.textContent = "You can play the audio as many times as you like.";
+      audioArea.appendChild(hint);
+    }
+
+    const passageEl = document.getElementById("exam-run-passage");
+    if (part.passage) {
+      passageEl.style.display = "block";
+      passageEl.textContent = part.passage;
+    } else {
+      passageEl.style.display = "none";
+      passageEl.textContent = "";
+    }
+
+    const questionsEl = document.getElementById("exam-run-questions");
+    const writingEl = document.getElementById("exam-run-writing-area");
+    const checkBtn = document.getElementById("exam-run-check-btn");
+    const feedbackEl = document.getElementById("exam-run-part-feedback");
+    const nextBtn = document.getElementById("exam-run-next-btn");
+    feedbackEl.style.display = "none";
+    feedbackEl.innerHTML = "";
+    nextBtn.style.display = "none";
+    questionsEl.innerHTML = "";
+    writingEl.style.display = "none";
+    writingEl.innerHTML = "";
+
+    if (part.type === "writing") {
+      questionsEl.style.display = "none";
+      writingEl.style.display = "block";
+      const bulletsHtml = (part.bulletPoints || []).map((b) => `<li>${escapeHtml(b)}</li>`).join("");
+      writingEl.innerHTML = `
+        <p class="prompt-sub"><strong>${escapeHtml(part.prompt || "")}</strong></p>
+        <ul class="exam-bullet-list">${bulletsHtml}</ul>
+        <textarea class="exam-writing-textarea" id="exam-writing-textarea" placeholder="Write your answer here (optional — not auto-graded)…"></textarea>
+      `;
+      checkBtn.style.display = "block";
+      checkBtn.textContent = "Show Model Answer";
+      checkBtn.onclick = () => handleWritingReveal(part);
+    } else {
+      questionsEl.style.display = "block";
+      checkBtn.style.display = "block";
+      checkBtn.textContent = "Check This Part";
+      (part.questions || []).forEach((q, qi) => {
+        const block = document.createElement("div");
+        block.className = "exam-question-block";
+        const promptHtml = `<div class="exam-question-prompt">${qi + 1}. ${escapeHtml(q.prompt)}${listenBtn(q.prompt)}</div>`;
+
+        if (part.type === "tf") {
+          block.innerHTML = `
+            ${promptHtml}
+            <div class="exam-tf-row">
+              <button type="button" class="choice-btn" data-val="true">Richtig</button>
+              <button type="button" class="choice-btn" data-val="false">Falsch</button>
+            </div>
+          `;
+        } else {
+          const optsHtml = q.options.map((opt, oi) => `<button type="button" class="choice-btn" data-val="${oi}">${escapeHtml(opt)}</button>`).join("");
+          block.innerHTML = `${promptHtml}<div class="choices">${optsHtml}</div>`;
+        }
+        block.querySelectorAll("[data-val]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            block.querySelectorAll("[data-val]").forEach((b) => b.classList.remove("selected"));
+            btn.classList.add("selected");
+            block.dataset.selected = btn.dataset.val;
+          });
+        });
+        questionsEl.appendChild(block);
+      });
+      checkBtn.onclick = () => handlePartCheck(part);
+    }
+  }
+
+  function handlePartCheck(part) {
+    const questionsEl = document.getElementById("exam-run-questions");
+    const blocks = [...questionsEl.querySelectorAll(".exam-question-block")];
+    let correctCount = 0;
+    blocks.forEach((block, qi) => {
+      const q = part.questions[qi];
+      const selectedRaw = block.dataset.selected;
+      let userAnswer, correct, userAnswerText;
+      if (part.type === "tf") {
+        userAnswer = selectedRaw === undefined ? null : selectedRaw === "true";
+        correct = userAnswer === q.correct;
+        userAnswerText = selectedRaw === undefined ? "(no answer)" : (userAnswer ? "Richtig" : "Falsch");
+      } else {
+        userAnswer = selectedRaw === undefined ? null : Number(selectedRaw);
+        correct = userAnswer === q.correct;
+        userAnswerText = selectedRaw === undefined ? "(no answer)" : q.options[userAnswer];
+      }
+      if (correct) correctCount++;
+
+      block.querySelectorAll("[data-val]").forEach((btn) => {
+        btn.disabled = true;
+        const isCorrectOption = part.type === "tf" ? (btn.dataset.val === "true") === q.correct : Number(btn.dataset.val) === q.correct;
+        if (isCorrectOption) btn.classList.add("correct");
+        else if (btn.classList.contains("selected")) btn.classList.add("incorrect");
+      });
+
+      const correctText = part.type === "tf" ? (q.correct ? "Richtig" : "Falsch") : q.options[q.correct];
+      const resultDiv = document.createElement("div");
+      resultDiv.className = "exam-question-result " + (correct ? "correct" : "incorrect");
+      resultDiv.innerHTML = `${correct ? "✓ Correct" : "✗ Incorrect — correct answer: " + escapeHtml(correctText)}<span class="explain">${escapeHtml(q.explain || "")}</span>`;
+      block.appendChild(resultDiv);
+
+      examState.review.push({ skill: part.skill, prompt: q.prompt, correct, userAnswerText, correctText });
+    });
+
+    const skillKey = part.skill;
+    if (!examState.score[skillKey]) examState.score[skillKey] = { correct: 0, total: 0 };
+    examState.score[skillKey].correct += correctCount;
+    examState.score[skillKey].total += blocks.length;
+
+    document.getElementById("exam-run-check-btn").style.display = "none";
+    const nextBtn = document.getElementById("exam-run-next-btn");
+    nextBtn.style.display = "block";
+    nextBtn.textContent = examState.partIndex + 1 < examState.exam.parts.length ? "Next Part →" : "See Results →";
+    nextBtn.onclick = advanceExamPart;
+    persistExamState();
+  }
+
+  function handleWritingReveal(part) {
+    const writingEl = document.getElementById("exam-run-writing-area");
+    const checklistHtml = (part.checklist || []).map((c) => `<li>${escapeHtml(c)}</li>`).join("");
+    const modelDiv = document.createElement("div");
+    modelDiv.className = "example";
+    modelDiv.innerHTML = `
+      <div class="block-title">Model Answer (Musterlösung)</div>
+      <div class="de">${escapeHtml(part.sampleAnswer)}${listenBtn(part.sampleAnswer)}</div>
+      <div class="block-title" style="margin-top:12px;">Self-check</div>
+      <ul class="exam-checklist">${checklistHtml}</ul>
+      <p class="hint">Writing isn't auto-graded — compare your text to the model answer and checklist above.</p>
+    `;
+    writingEl.appendChild(modelDiv);
+    examState.review.push({ skill: "schreiben", prompt: part.prompt, correct: null, userAnswerText: "(self-assessed)", correctText: "See model answer" });
+
+    document.getElementById("exam-run-check-btn").style.display = "none";
+    const nextBtn = document.getElementById("exam-run-next-btn");
+    nextBtn.style.display = "block";
+    nextBtn.textContent = examState.partIndex + 1 < examState.exam.parts.length ? "Next Part →" : "See Results →";
+    nextBtn.onclick = advanceExamPart;
+    persistExamState();
+  }
+
+  function advanceExamPart() {
+    examState.partIndex++;
+    if (examState.partIndex >= examState.exam.parts.length) {
+      showExamResults();
+    } else {
+      renderExamPart();
+      persistExamState();
+    }
+  }
+
+  function showExamResults() {
+    showScreen("examResults");
+    persistExamState();
+    let totalCorrect = 0, totalCount = 0;
+    const breakdownEl = document.getElementById("exam-results-breakdown");
+    breakdownEl.innerHTML = "";
+    Object.keys(examState.score).forEach((skill) => {
+      const s = examState.score[skill];
+      totalCorrect += s.correct;
+      totalCount += s.total;
+      const row = document.createElement("div");
+      row.className = "exam-skill-score-row";
+      row.innerHTML = `<span>${skillLabelOf(skill)}</span><span>${s.correct} / ${s.total}</span>`;
+      breakdownEl.appendChild(row);
+    });
+    document.getElementById("exam-results-score").textContent = totalCount ? `${totalCorrect} / ${totalCount}` : "—";
+    const pct = totalCount ? Math.round((totalCorrect / totalCount) * 100) : 0;
+    const subEl = document.getElementById("exam-results-sub");
+    subEl.textContent = totalCount === 0 ? "Writing section — self-assessed, see review below."
+      : pct >= 80 ? "Bestanden! Excellent — exam-ready performance. 🎉"
+      : pct >= 60 ? "Bestanden. Gut gemacht — review the misses below."
+      : "Noch nicht bestanden — review the explanations below and try again.";
+
+    const reviewEl = document.getElementById("exam-results-review");
+    reviewEl.innerHTML = "";
+    examState.review.forEach((r) => {
+      const div = document.createElement("div");
+      div.className = "review-item" + (r.correct === false ? " wrong" : "");
+      const mark = r.correct === null ? "✍️" : r.correct ? "✓" : "✗";
+      div.innerHTML = `<span>[${skillLabelOf(r.skill)}] ${escapeHtml(r.prompt)}</span><span class="mark">${mark}</span>`;
+      reviewEl.appendChild(div);
+    });
+  }
+
+  const examsBtn = document.getElementById("exams-btn");
+  examsBtn.addEventListener("click", () => { showScreen("exams"); renderExamLevels(); saveAppState({}); });
+
+  ["exams-back-btn", "exams-back-top-btn"].forEach((id) => {
+    document.getElementById(id).addEventListener("click", () => { showScreen("setup"); saveAppState({}); });
+  });
+
+  document.getElementById("exams-level-back-btn").addEventListener("click", () => {
+    document.getElementById("exams-list-card").style.display = "none";
+    saveAppState({});
+  });
+
+  document.getElementById("exam-run-back-btn").addEventListener("click", () => {
+    showScreen("exams");
+    renderExamLevels();
+    if (examState) renderExamList(examState.exam.level);
+    saveAppState({});
+  });
+
+  document.getElementById("exam-results-back-top-btn").addEventListener("click", () => { showScreen("setup"); saveAppState({}); });
+  document.getElementById("exam-results-list-btn").addEventListener("click", () => {
+    showScreen("exams");
+    renderExamLevels();
+    if (examState) renderExamList(examState.exam.level);
+  });
+  document.getElementById("exam-results-retry-btn").addEventListener("click", () => {
+    if (examState) startExam(examState.exam);
+  });
+
+  // ---------- Speaking Practice (local, rule-based conversation roleplay — no AI) ----------
+  let speakingState = null; // { scenario, turnIndex, results: [{matched, transcript}] }
+
+  function persistSpeakingState() {
+    if (!speakingState) return;
+    saveAppState({
+      speakingId: speakingState.scenario.id,
+      speakingTurnIndex: speakingState.turnIndex,
+      speakingResults: speakingState.results,
+    });
+  }
+
+  function renderSpeakingLevels() {
+    const gridEl = document.getElementById("speaking-level-grid");
+    const listCard = document.getElementById("speaking-list-card");
+    listCard.style.display = "none";
+    gridEl.innerHTML = "";
+    const scenarios = typeof SPEAKING_SCENARIOS !== "undefined" ? SPEAKING_SCENARIOS : [];
+    const levels = [...new Set(scenarios.map((s) => s.level))];
+    if (levels.length === 0) {
+      gridEl.innerHTML = `<p class="hint">Speaking scenarios are not available yet — please refresh the page.</p>`;
+      return;
+    }
+    const levelMeta = {
+      A1: { icon: "🌱", subtitle: "First real conversations — ordering, greetings, simple requests." },
+      A2: { icon: "🎯", subtitle: "Everyday situations — appointments, small talk, daily routine." },
+      B1: { icon: "🏆", subtitle: "Opinions and everyday problems — complaints, negotiating, planning." },
+      Business: { icon: "💼", subtitle: "IT workplace conversations — stand-ups, incidents, sprint planning." },
+    };
+    levels.forEach((level) => {
+      const count = scenarios.filter((s) => s.level === level).length;
+      const meta = levelMeta[level] || { icon: "🎓", subtitle: "" };
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mode-btn grammar-topic-btn";
+      btn.innerHTML = `
+        <span class="mode-icon" aria-hidden="true">${meta.icon}</span>
+        <span class="mode-copy">
+          <strong>${escapeHtml(level)}${level === "Business" ? "" : " Daily Life"}</strong>
+          <span>${escapeHtml(meta.subtitle)} · ${count} scenario${count === 1 ? "" : "s"}</span>
+        </span>
+      `;
+      btn.addEventListener("click", () => renderSpeakingList(level));
+      gridEl.appendChild(btn);
+    });
+  }
+
+  function renderSpeakingList(level) {
+    const listCard = document.getElementById("speaking-list-card");
+    const listEl = document.getElementById("speaking-list");
+    const scenarios = (typeof SPEAKING_SCENARIOS !== "undefined" ? SPEAKING_SCENARIOS : []).filter((s) => s.level === level);
+    listEl.innerHTML = "";
+    scenarios.forEach((scenario) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mode-btn grammar-topic-btn";
+      btn.innerHTML = `
+        <span class="mode-icon" aria-hidden="true">🗣️</span>
+        <span class="mode-copy">
+          <strong>${escapeHtml(scenario.title)}</strong>
+          <span>${escapeHtml(scenario.subtitle || "")}</span>
+        </span>
+      `;
+      btn.addEventListener("click", () => startSpeakingScenario(scenario));
+      listEl.appendChild(btn);
+    });
+    listCard.style.display = "block";
+    listCard.scrollIntoView({ behavior: "smooth", block: "start" });
+    saveAppState({ speakingLevel: level });
+  }
+
+  function startSpeakingScenario(scenario) {
+    speakingState = { scenario, turnIndex: 0, results: [] };
+    showScreen("speakingRun");
+    renderSpeakingTurn();
+    persistSpeakingState();
+  }
+
+  // Lenient, local, rule-based check: a keyword hit, or enough word-overlap with
+  // any acceptable answer, counts as "matched." Not real grammar grading — the
+  // model answer is always shown afterward so the student can self-assess.
+  function normalizeForSpeech(s) {
+    return (s || "").toLowerCase()
+      .replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u").replace(/ß/g, "ss")
+      .replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
+  }
+
+  function evaluateSpeakingAnswer(transcriptRaw, turn) {
+    const normTranscript = normalizeForSpeech(transcriptRaw);
+    if (!normTranscript) return { matched: false };
+    const keywordHit = (turn.keywords || []).some((k) => normTranscript.includes(normalizeForSpeech(k)));
+    let bestScore = 0;
+    (turn.acceptableAnswers || []).forEach((ans) => {
+      const ansWords = normalizeForSpeech(ans).split(" ").filter(Boolean);
+      if (!ansWords.length) return;
+      const hitWords = ansWords.filter((w) => normTranscript.includes(w));
+      bestScore = Math.max(bestScore, hitWords.length / ansWords.length);
+    });
+    return { matched: keywordHit || bestScore >= 0.5, bestScore };
+  }
+
+  function renderSpeakingTurn() {
+    const { scenario, turnIndex } = speakingState;
+    const turn = scenario.turns[turnIndex];
+    document.getElementById("speaking-run-title").textContent = scenario.title;
+    document.getElementById("speaking-run-level-badge").textContent = scenario.level;
+    document.getElementById("speaking-run-progress-fill").style.width = `${Math.round((turnIndex / scenario.turns.length) * 100)}%`;
+    document.getElementById("speaking-run-persona").textContent = `💬 ${scenario.persona || "Conversation Partner"}`;
+    document.getElementById("speaking-run-prompt-en").textContent = turn.promptEn || "";
+
+    const teacherArea = document.getElementById("speaking-run-teacher-area");
+    teacherArea.innerHTML = `
+      <div class="speaking-teacher-line">
+        <div class="de">${escapeHtml(turn.teacherLine)}${listenBtn(turn.teacherLine)}</div>
+        <div class="en">${escapeHtml(turn.teacherLineEn || "")}</div>
+      </div>
+    `;
+    speakGerman(turn.teacherLine);
+
+    const answerArea = document.getElementById("speaking-run-answer-area");
+    const checkBtn = document.getElementById("speaking-run-check-btn");
+    const feedbackEl = document.getElementById("speaking-run-feedback");
+    const nextBtn = document.getElementById("speaking-run-next-btn");
+    feedbackEl.style.display = "none";
+    feedbackEl.innerHTML = "";
+    nextBtn.style.display = "none";
+    answerArea.innerHTML = "";
+
+    const input = document.createElement("input");
+    input.type = "text";
+    input.className = "answer-input";
+    input.id = "speaking-run-input";
+    input.placeholder = speechRecognitionCtor() ? "Tap 🎤 and speak your reply, or type it…" : "Type your reply…";
+    input.autocomplete = "off";
+    answerArea.appendChild(input);
+    attachMicButton(input);
+    setTimeout(() => input.focus(), 50);
+
+    checkBtn.style.display = "block";
+    checkBtn.disabled = false;
+    input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); checkBtn.click(); } });
+    checkBtn.onclick = () => handleSpeakingCheck(turn, input.value);
+  }
+
+  function handleSpeakingCheck(turn, transcript) {
+    const { matched } = evaluateSpeakingAnswer(transcript, turn);
+    speakingState.results.push({ turn, transcript, matched });
+
+    document.getElementById("speaking-run-input").disabled = true;
+    document.getElementById("speaking-run-check-btn").style.display = "none";
+
+    const feedbackEl = document.getElementById("speaking-run-feedback");
+    feedbackEl.innerHTML = `
+      <div class="${matched ? "speaking-feedback-matched" : "speaking-feedback-unmatched"}">
+        ${matched ? "✓ Nice — that fits well!" : "This is a rough local check, not AI grading — compare yourself:"}
+      </div>
+      <div class="solution-line" style="margin-top:8px;">Model answer: <span class="de">${escapeHtml(turn.modelAnswer)}</span>${listenBtn(turn.modelAnswer)}</div>
+      <div class="related-line">${escapeHtml(turn.correctionTipEn || "")}</div>
+    `;
+    feedbackEl.style.display = "block";
+
+    const nextBtn = document.getElementById("speaking-run-next-btn");
+    nextBtn.style.display = "block";
+    nextBtn.textContent = speakingState.turnIndex + 1 < speakingState.scenario.turns.length ? "Next →" : "Finish Scenario →";
+    nextBtn.onclick = advanceSpeakingTurn;
+    persistSpeakingState();
+  }
+
+  function advanceSpeakingTurn() {
+    speakingState.turnIndex++;
+    if (speakingState.turnIndex >= speakingState.scenario.turns.length) {
+      showSpeakingResults();
+    } else {
+      renderSpeakingTurn();
+      persistSpeakingState();
+    }
+  }
+
+  function showSpeakingResults() {
+    showScreen("speakingResults");
+    persistSpeakingState();
+    const total = speakingState.results.length;
+    const matchedCount = speakingState.results.filter((r) => r.matched).length;
+    document.getElementById("speaking-results-score").textContent = `${matchedCount} / ${total}`;
+
+    const reviewEl = document.getElementById("speaking-results-review");
+    reviewEl.innerHTML = "";
+    speakingState.results.forEach((r) => {
+      const div = document.createElement("div");
+      div.className = "review-item" + (r.matched ? "" : " wrong");
+      const yourAnswer = r.transcript && r.transcript.trim() ? r.transcript : "(no answer)";
+      div.innerHTML = `<span>${escapeHtml(yourAnswer)} — <em>${escapeHtml(r.turn.modelAnswer)}</em></span><span class="mark">${r.matched ? "✓" : "✗"}</span>`;
+      reviewEl.appendChild(div);
+    });
+  }
+
+  const speakingBtn = document.getElementById("speaking-btn");
+  speakingBtn.addEventListener("click", () => { showScreen("speaking"); renderSpeakingLevels(); saveAppState({}); });
+
+  ["speaking-back-btn", "speaking-back-top-btn"].forEach((id) => {
+    document.getElementById(id).addEventListener("click", () => { showScreen("setup"); saveAppState({}); });
+  });
+
+  document.getElementById("speaking-level-back-btn").addEventListener("click", () => {
+    document.getElementById("speaking-list-card").style.display = "none";
+    saveAppState({});
+  });
+
+  document.getElementById("speaking-run-back-btn").addEventListener("click", () => {
+    showScreen("speaking");
+    renderSpeakingLevels();
+    if (speakingState) renderSpeakingList(speakingState.scenario.level);
+    saveAppState({});
+  });
+
+  document.getElementById("speaking-results-back-top-btn").addEventListener("click", () => { showScreen("setup"); saveAppState({}); });
+  document.getElementById("speaking-results-list-btn").addEventListener("click", () => {
+    showScreen("speaking");
+    renderSpeakingLevels();
+    if (speakingState) renderSpeakingList(speakingState.scenario.level);
+  });
+  document.getElementById("speaking-results-retry-btn").addEventListener("click", () => {
+    if (speakingState) startSpeakingScenario(speakingState.scenario);
+  });
+
+  // ---------- Reading & Pronunciation Practice (separate, self-contained section) ----------
+  // Sources phrases live from ALL_VOCAB's own example sentences — no dedicated data
+  // file, so removing this whole section later costs zero vocab data.
+  let readingState = null; // { level, phrases: [{de,en}], index, results: [{de, score, missed}] }
+  const READING_SESSION_SIZE = 8;
+
+  function persistReadingState() {
+    if (!readingState) return;
+    saveAppState({
+      readingLevel: readingState.level,
+      readingPhrases: readingState.phrases,
+      readingIndex: readingState.index,
+      readingResults: readingState.results,
+    });
+  }
+
+  function getReadingPool(level) {
+    const seen = new Set();
+    const pool = [];
+    ALL_VOCAB.forEach((w) => {
+      if (w.level !== level) return;
+      (w.exampleSentences || []).forEach((ex) => {
+        if (ex.de && ex.de.trim() && !seen.has(ex.de)) {
+          seen.add(ex.de);
+          pool.push({ de: ex.de, en: ex.en });
+        }
+      });
+    });
+    return pool;
+  }
+
+  function renderReadingLevels() {
+    const gridEl = document.getElementById("reading-level-grid");
+    gridEl.innerHTML = "";
+    const levelMeta = {
+      A1: { icon: "🌱", subtitle: "Short, simple sentences." },
+      A2: { icon: "🎯", subtitle: "Everyday sentences." },
+      B1: { icon: "🏆", subtitle: "Longer, more complex sentences." },
+      Business: { icon: "💼", subtitle: "IT workplace sentences." },
+    };
+    ["A1", "A2", "B1", "Business"].forEach((level) => {
+      const count = getReadingPool(level).length;
+      const meta = levelMeta[level];
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mode-btn grammar-topic-btn";
+      btn.innerHTML = `
+        <span class="mode-icon" aria-hidden="true">${meta.icon}</span>
+        <span class="mode-copy">
+          <strong>${escapeHtml(level)}</strong>
+          <span>${escapeHtml(meta.subtitle)} · ${count} sentences available</span>
+        </span>
+      `;
+      btn.disabled = count === 0;
+      btn.addEventListener("click", () => startReadingSession(level));
+      gridEl.appendChild(btn);
+    });
+  }
+
+  function startReadingSession(level) {
+    const pool = getReadingPool(level);
+    if (pool.length === 0) return;
+    readingState = {
+      level,
+      phrases: shuffle(pool.slice()).slice(0, Math.min(READING_SESSION_SIZE, pool.length)),
+      index: 0,
+      results: [],
+    };
+    showScreen("readingRun");
+    renderReadingPhrase();
+    persistReadingState();
+  }
+
+  function tokenizeForReading(text) {
+    return (text || "").split(/\s+/).filter(Boolean);
+  }
+
+  function normalizeWordForReading(w) {
+    return (w || "").toLowerCase().replace(/[.,!?;:„“”'()]/g, "")
+      .replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u").replace(/ß/g, "ss");
+  }
+
+  // Word-level LCS alignment between the target sentence and what the recognizer
+  // heard, so dropped/extra/reordered words don't throw off the whole comparison.
+  function alignReadingWords(targetTokens, transcriptTokens) {
+    const t = targetTokens.map(normalizeWordForReading);
+    const s = transcriptTokens.map(normalizeWordForReading);
+    const m = t.length, n = s.length;
+    const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+    for (let i = 1; i <= m; i++) {
+      for (let j = 1; j <= n; j++) {
+        dp[i][j] = t[i - 1] === s[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+      }
+    }
+    const matched = new Set();
+    let i = m, j = n;
+    while (i > 0 && j > 0) {
+      if (t[i - 1] === s[j - 1]) { matched.add(i - 1); i--; j--; }
+      else if (dp[i - 1][j] >= dp[i][j - 1]) i--;
+      else j--;
+    }
+    return matched; // set of indices into targetTokens considered recognized
+  }
+
+  function renderReadingPhrase() {
+    const { phrases, index, level } = readingState;
+    const phrase = phrases[index];
+    document.getElementById("reading-run-counter").textContent = `Phrase ${index + 1} / ${phrases.length}`;
+    document.getElementById("reading-run-level-badge").textContent = level;
+    document.getElementById("reading-run-progress-fill").style.width = `${Math.round((index / phrases.length) * 100)}%`;
+    document.getElementById("reading-run-en").textContent = phrase.en || "";
+
+    const targetEl = document.getElementById("reading-run-target");
+    const tokens = tokenizeForReading(phrase.de);
+    targetEl.innerHTML = tokens.map((tok, i) => {
+      const spoken = tok.replace(/[.,!?;:„“”'()]/g, "");
+      return `<span class="reading-word" data-idx="${i}" data-speak="${escapeHtml(spoken)}">${escapeHtml(tok)}</span>`;
+    }).join(" ") + listenBtn(phrase.de);
+
+    const answerArea = document.getElementById("reading-run-answer-area");
+    const checkBtn = document.getElementById("reading-run-check-btn");
+    const feedbackEl = document.getElementById("reading-run-feedback");
+    const nextBtn = document.getElementById("reading-run-next-btn");
+    feedbackEl.style.display = "none";
+    feedbackEl.innerHTML = "";
+    nextBtn.style.display = "none";
+    answerArea.innerHTML = "";
+
+    const input = document.createElement("input");
+    input.type = "text";
+    input.className = "answer-input";
+    input.id = "reading-run-input";
+    input.placeholder = speechRecognitionCtor() ? "Tap 🎤 and read the sentence aloud…" : "Type what you read (no mic support in this browser)…";
+    input.autocomplete = "off";
+    answerArea.appendChild(input);
+    attachMicButton(input);
+    setTimeout(() => input.focus(), 50);
+
+    checkBtn.style.display = "block";
+    input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); checkBtn.click(); } });
+    checkBtn.onclick = () => handleReadingCheck(phrase, input.value);
+  }
+
+  function handleReadingCheck(phrase, transcriptRaw) {
+    const targetTokens = tokenizeForReading(phrase.de);
+    const transcriptTokens = tokenizeForReading(transcriptRaw);
+    const matched = alignReadingWords(targetTokens, transcriptTokens);
+    const score = targetTokens.length ? Math.round((matched.size / targetTokens.length) * 100) : 0;
+
+    const targetEl = document.getElementById("reading-run-target");
+    [...targetEl.querySelectorAll(".reading-word")].forEach((span) => {
+      const idx = Number(span.dataset.idx);
+      span.classList.add(matched.has(idx) ? "correct" : "incorrect");
+    });
+
+    const missedWords = targetTokens.filter((_, i) => !matched.has(i));
+    readingState.results.push({ de: phrase.de, score, missed: missedWords });
+
+    document.getElementById("reading-run-input").disabled = true;
+    document.getElementById("reading-run-check-btn").style.display = "none";
+
+    const missedHtml = missedWords.length
+      ? `<div class="reading-missed-row">Words to practice: ${missedWords.map((w) => `${escapeHtml(w)}${listenBtn(w.replace(/[.,!?;:„“”'()]/g, ""))}`).join(" · ")}</div>`
+      : `<div class="reading-missed-row">Every word was recognized — nicely read!</div>`;
+
+    const feedbackEl = document.getElementById("reading-run-feedback");
+    feedbackEl.innerHTML = `
+      <div class="reading-score-badge">Recognizer word-match: ${score}%</div>
+      ${missedHtml}
+      <p class="hint">This checks what the speech recognizer understood, not true phonetic accuracy — tap any word above (or in the list) to hear it correctly pronounced, then try again.</p>
+    `;
+    feedbackEl.style.display = "block";
+
+    const nextBtn = document.getElementById("reading-run-next-btn");
+    nextBtn.style.display = "block";
+    nextBtn.textContent = readingState.index + 1 < readingState.phrases.length ? "Next Phrase →" : "See Results →";
+    nextBtn.onclick = advanceReadingPhrase;
+    persistReadingState();
+  }
+
+  function advanceReadingPhrase() {
+    readingState.index++;
+    if (readingState.index >= readingState.phrases.length) {
+      showReadingResults();
+    } else {
+      renderReadingPhrase();
+      persistReadingState();
+    }
+  }
+
+  function showReadingResults() {
+    showScreen("readingResults");
+    persistReadingState();
+    const results = readingState.results;
+    const avg = results.length ? Math.round(results.reduce((sum, r) => sum + r.score, 0) / results.length) : 0;
+    document.getElementById("reading-results-score").textContent = `${avg}%`;
+
+    const reviewEl = document.getElementById("reading-results-review");
+    reviewEl.innerHTML = "";
+    results.forEach((r) => {
+      const div = document.createElement("div");
+      div.className = "review-item" + (r.score < 70 ? " wrong" : "");
+      div.innerHTML = `<span>${escapeHtml(r.de)}</span><span class="mark">${r.score}%</span>`;
+      reviewEl.appendChild(div);
+    });
+  }
+
+  document.addEventListener("click", (e) => {
+    const word = e.target.closest(".reading-word");
+    if (word) speakGerman(word.dataset.speak || word.textContent);
+  });
+
+  const readingBtn = document.getElementById("reading-btn");
+  readingBtn.addEventListener("click", () => { showScreen("reading"); renderReadingLevels(); saveAppState({}); });
+
+  ["reading-back-btn", "reading-back-top-btn"].forEach((id) => {
+    document.getElementById(id).addEventListener("click", () => { showScreen("setup"); saveAppState({}); });
+  });
+
+  document.getElementById("reading-run-back-btn").addEventListener("click", () => {
+    showScreen("reading"); renderReadingLevels(); saveAppState({});
+  });
+
+  document.getElementById("reading-results-back-top-btn").addEventListener("click", () => { showScreen("setup"); saveAppState({}); });
+  document.getElementById("reading-results-levels-btn").addEventListener("click", () => {
+    showScreen("reading"); renderReadingLevels(); saveAppState({});
+  });
+  document.getElementById("reading-results-retry-btn").addEventListener("click", () => {
+    if (readingState) startReadingSession(readingState.level);
+  });
+
+  // ---------- Prepositions Fill-the-Gap Practice (A2+B1 combined, local, no AI) ----------
+  // 75% multiple-choice / 25% typed per session, to build recognition confidence before
+  // asking for free recall — assigned per-session (not baked into the data) so any item
+  // can show up either way across attempts.
+  let prepState = null; // { questions: [{...item, renderType}], index, score, review: [] }
+  const PREPOSITIONS_SESSION_SIZE = 20;
+  const PREPOSITIONS_MC_RATIO = 0.75;
+
+  function persistPrepositionsState() {
+    if (!prepState) return;
+    saveAppState({
+      prepQuestions: prepState.questions,
+      prepIndex: prepState.index,
+      prepScore: prepState.score,
+      prepReview: prepState.review,
+    });
+  }
+
+  function startPrepositionsSession() {
+    const pool = typeof PREPOSITION_ITEMS !== "undefined" ? PREPOSITION_ITEMS : [];
+    if (pool.length === 0) return;
+    const items = shuffle(pool.slice()).slice(0, Math.min(PREPOSITIONS_SESSION_SIZE, pool.length));
+    const mcCount = Math.round(items.length * PREPOSITIONS_MC_RATIO);
+    const types = shuffle([
+      ...Array(mcCount).fill("mc"),
+      ...Array(items.length - mcCount).fill("type"),
+    ]);
+    prepState = {
+      questions: items.map((item, i) => ({ ...item, renderType: types[i] })),
+      index: 0,
+      score: 0,
+      review: [],
+    };
+    showScreen("prepositionsRun");
+    renderPrepositionsQuestion();
+    persistPrepositionsState();
+  }
+
+  function renderPrepositionsQuestion() {
+    const { questions, index } = prepState;
+    const q = questions[index];
+    document.getElementById("prep-run-counter").textContent = `Question ${index + 1} / ${questions.length}`;
+    document.getElementById("prep-run-score-chip").textContent = `Score: ${prepState.score}`;
+    document.getElementById("prep-run-progress-fill").style.width = `${Math.round((index / questions.length) * 100)}%`;
+    document.getElementById("prep-run-level-badge").textContent = q.level;
+
+    const parts = q.sentence.split("___");
+    document.getElementById("prep-run-sentence").innerHTML =
+      `${escapeHtml(parts[0])}<span class="prep-blank">____</span>${escapeHtml(parts[1] || "")}`;
+    document.getElementById("prep-run-en").textContent = q.en || "";
+
+    const answerArea = document.getElementById("prep-run-answer-area");
+    const submitBtn = document.getElementById("prep-run-submit-btn");
+    const feedbackEl = document.getElementById("prep-run-feedback");
+    const nextBtn = document.getElementById("prep-run-next-btn");
+    feedbackEl.style.display = "none";
+    feedbackEl.innerHTML = "";
+    nextBtn.style.display = "none";
+    answerArea.innerHTML = "";
+
+    if (q.renderType === "mc") {
+      submitBtn.style.display = "none";
+      shuffle(q.options.slice()).forEach((opt) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "choice-btn";
+        btn.textContent = opt;
+        btn.addEventListener("click", () => {
+          [...answerArea.children].forEach((c) => (c.disabled = true));
+          handlePrepositionsAnswer(opt, btn, answerArea);
+        });
+        answerArea.appendChild(btn);
+      });
+    } else {
+      answerArea.innerHTML = `<input type="text" id="prep-run-type-input" class="answer-input" placeholder="Type the missing preposition…" autocomplete="off">`;
+      submitBtn.style.display = "block";
+      const input = document.getElementById("prep-run-type-input");
+      input.focus();
+      input.addEventListener("keydown", (e) => { if (e.key === "Enter") handlePrepositionsAnswer(input.value, null, answerArea); });
+      submitBtn.onclick = () => handlePrepositionsAnswer(input.value, null, answerArea);
+    }
+  }
+
+  function handlePrepositionsAnswer(userAnswer, clickedBtn, answerArea) {
+    const q = prepState.questions[prepState.index];
+    const correct = isAnswerCorrect(userAnswer, q.correct, true);
+    if (correct) prepState.score++;
+
+    if (q.renderType === "mc") {
+      [...answerArea.children].forEach((btn) => {
+        if (btn.textContent === q.correct) btn.classList.add("correct");
+        else if (btn === clickedBtn) btn.classList.add("incorrect");
+      });
+    } else {
+      document.getElementById("prep-run-type-input").disabled = true;
+      document.getElementById("prep-run-submit-btn").style.display = "none";
+    }
+
+    prepState.review.push({
+      sentence: q.sentence.replace("___", q.correct),
+      correct,
+      userAnswerText: userAnswer && userAnswer.trim() ? userAnswer : "(no answer)",
+      correctText: q.correct,
+    });
+
+    const feedbackEl = document.getElementById("prep-run-feedback");
+    feedbackEl.innerHTML = `
+      <div class="feedback-banner ${correct ? "correct" : "incorrect"}">${correct ? "✓ Correct!" : `✗ Not quite — correct answer: ${escapeHtml(q.correct)}`}</div>
+      <p class="hint">${escapeHtml(q.explain || "")}</p>
+    `;
+    feedbackEl.style.display = "block";
+
+    const nextBtn = document.getElementById("prep-run-next-btn");
+    nextBtn.style.display = "block";
+    nextBtn.textContent = prepState.index + 1 < prepState.questions.length ? "Next →" : "See Results →";
+    nextBtn.onclick = advancePrepositionsQuestion;
+    persistPrepositionsState();
+  }
+
+  function advancePrepositionsQuestion() {
+    prepState.index++;
+    if (prepState.index >= prepState.questions.length) {
+      showPrepositionsResults();
+    } else {
+      renderPrepositionsQuestion();
+      persistPrepositionsState();
+    }
+  }
+
+  function showPrepositionsResults() {
+    showScreen("prepositionsResults");
+    persistPrepositionsState();
+    const { questions, score, review } = prepState;
+    document.getElementById("prep-results-score").textContent = `${score} / ${questions.length}`;
+
+    const reviewEl = document.getElementById("prep-results-review");
+    reviewEl.innerHTML = "";
+    review.forEach((r) => {
+      const div = document.createElement("div");
+      div.className = "review-item" + (r.correct ? "" : " wrong");
+      div.innerHTML = `<span>${escapeHtml(r.sentence)}</span><span class="mark">${r.correct ? "✓" : "✗ " + escapeHtml(r.userAnswerText)}</span>`;
+      reviewEl.appendChild(div);
+    });
+  }
+
+  const prepositionsBtn = document.getElementById("prepositions-btn");
+  prepositionsBtn.addEventListener("click", () => { showScreen("prepositions"); saveAppState({}); });
+
+  ["prepositions-back-btn", "prepositions-back-top-btn"].forEach((id) => {
+    document.getElementById(id).addEventListener("click", () => { showScreen("setup"); saveAppState({}); });
+  });
+
+  document.getElementById("prepositions-start-btn").addEventListener("click", startPrepositionsSession);
+
+  document.getElementById("prep-run-back-btn").addEventListener("click", () => {
+    showScreen("prepositions"); saveAppState({});
+  });
+
+  document.getElementById("prep-results-back-top-btn").addEventListener("click", () => { showScreen("setup"); saveAppState({}); });
+  document.getElementById("prep-results-menu-btn").addEventListener("click", () => { showScreen("prepositions"); saveAppState({}); });
+  document.getElementById("prep-results-retry-btn").addEventListener("click", startPrepositionsSession);
+
   function renderLearnList() {
     const container = document.getElementById("learn-list");
     container.innerHTML = "";
@@ -759,12 +1722,14 @@
       const relatedHtml = word.related && word.related.length
         ? `<div class="related-line">Related: ${word.related.map(escapeHtml).join(" · ")}</div>`
         : "";
+      const tenseHtml = verbTenseHtml(word);
       const examplesHtml = (word.exampleSentences || [])
         .map((ex) => `<div class="example"><div class="de">${escapeHtml(ex.de)}${articleHint(word, ex.de)}${listenBtn(ex.de)}</div><div class="en">${escapeHtml(ex.en)}</div></div>`)
         .join("");
       div.innerHTML = `
         <span class="level-tag">${escapeHtml(word.level)}</span>
         <div class="solution-line"><span class="de">${colorizeGermanString(word.german)}</span> — <span class="en">${escapeHtml(word.english)}</span>${listenBtn(word.german)}</div>
+        ${tenseHtml}
         ${relatedHtml}
         ${examplesHtml}
       `;
@@ -863,7 +1828,7 @@
     const count = parseInt(countSelect.value, 10);
     console.log("startQuiz - mode:", mode, "level:", level, "count:", count);
 
-    let basePool = ALL_VOCAB.filter((w) => level === "all" || w.level === level);
+    let basePool = ALL_VOCAB.filter((w) => (level === "all" ? w.level !== "Business" : w.level === level));
     if (basePool.length === 0) basePool = ALL_VOCAB.slice();
 
     if (mode === "cloze") {
@@ -1498,6 +2463,11 @@
       related.textContent = "Related: " + word.related.join(" · ");
     }
 
+    const tenseHtml = verbTenseHtml(word);
+    const tenseWrap = document.createElement("div");
+    tenseWrap.innerHTML = tenseHtml;
+    const tense = tenseWrap.firstElementChild;
+
     const examplesTitle = document.createElement("div");
     examplesTitle.className = "block-title";
     examplesTitle.textContent = "Example sentences";
@@ -1513,6 +2483,7 @@
     feedback.innerHTML = "";
     feedback.appendChild(banner);
     feedback.appendChild(solution);
+    if (tense) feedback.appendChild(tense);
     if (related.textContent) feedback.appendChild(related);
     feedback.appendChild(examplesTitle);
     feedback.appendChild(examplesWrap);
@@ -1672,6 +2643,137 @@
           topicQuizScore = state.topicQuizScore || 0;
           topicQuizReview = state.topicQuizReview || [];
           showTopicQuizResults();
+          break;
+        }
+
+        case "exams": {
+          showScreen("exams");
+          renderExamLevels();
+          if (state.examsLevel) renderExamList(state.examsLevel);
+          break;
+        }
+
+        case "examRun": {
+          if (!state.examId) break;
+          const exam = (typeof EXAMS !== "undefined" ? EXAMS : []).find((e) => e.id === state.examId);
+          if (!exam) break;
+          examState = {
+            exam,
+            partIndex: Math.min(state.examPartIndex || 0, exam.parts.length - 1),
+            score: state.examScore || {},
+            review: state.examReview || [],
+          };
+          showScreen("examRun");
+          renderExamPart();
+          break;
+        }
+
+        case "examResults": {
+          if (!state.examId) break;
+          const exam = (typeof EXAMS !== "undefined" ? EXAMS : []).find((e) => e.id === state.examId);
+          if (!exam) break;
+          examState = {
+            exam,
+            partIndex: exam.parts.length,
+            score: state.examScore || {},
+            review: state.examReview || [],
+          };
+          showExamResults();
+          break;
+        }
+
+        case "speaking": {
+          showScreen("speaking");
+          renderSpeakingLevels();
+          if (state.speakingLevel) renderSpeakingList(state.speakingLevel);
+          break;
+        }
+
+        case "speakingRun": {
+          if (!state.speakingId) break;
+          const scenario = (typeof SPEAKING_SCENARIOS !== "undefined" ? SPEAKING_SCENARIOS : []).find((s) => s.id === state.speakingId);
+          if (!scenario) break;
+          speakingState = {
+            scenario,
+            turnIndex: Math.min(state.speakingTurnIndex || 0, scenario.turns.length - 1),
+            results: state.speakingResults || [],
+          };
+          showScreen("speakingRun");
+          renderSpeakingTurn();
+          break;
+        }
+
+        case "speakingResults": {
+          if (!state.speakingId) break;
+          const scenario = (typeof SPEAKING_SCENARIOS !== "undefined" ? SPEAKING_SCENARIOS : []).find((s) => s.id === state.speakingId);
+          if (!scenario) break;
+          speakingState = {
+            scenario,
+            turnIndex: scenario.turns.length,
+            results: state.speakingResults || [],
+          };
+          showSpeakingResults();
+          break;
+        }
+
+        case "reading": {
+          showScreen("reading");
+          renderReadingLevels();
+          break;
+        }
+
+        case "readingRun": {
+          if (!state.readingPhrases || !state.readingPhrases.length) break;
+          readingState = {
+            level: state.readingLevel,
+            phrases: state.readingPhrases,
+            index: Math.min(state.readingIndex || 0, state.readingPhrases.length - 1),
+            results: state.readingResults || [],
+          };
+          showScreen("readingRun");
+          renderReadingPhrase();
+          break;
+        }
+
+        case "readingResults": {
+          if (!state.readingPhrases || !state.readingPhrases.length) break;
+          readingState = {
+            level: state.readingLevel,
+            phrases: state.readingPhrases,
+            index: state.readingPhrases.length,
+            results: state.readingResults || [],
+          };
+          showReadingResults();
+          break;
+        }
+
+        case "prepositions": {
+          showScreen("prepositions");
+          break;
+        }
+
+        case "prepositionsRun": {
+          if (!state.prepQuestions || !state.prepQuestions.length) break;
+          prepState = {
+            questions: state.prepQuestions,
+            index: Math.min(state.prepIndex || 0, state.prepQuestions.length - 1),
+            score: state.prepScore || 0,
+            review: state.prepReview || [],
+          };
+          showScreen("prepositionsRun");
+          renderPrepositionsQuestion();
+          break;
+        }
+
+        case "prepositionsResults": {
+          if (!state.prepQuestions || !state.prepQuestions.length) break;
+          prepState = {
+            questions: state.prepQuestions,
+            index: state.prepQuestions.length,
+            score: state.prepScore || 0,
+            review: state.prepReview || [],
+          };
+          showPrepositionsResults();
           break;
         }
 

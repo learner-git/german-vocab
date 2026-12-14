@@ -4182,6 +4182,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) isst du gerne?",
       "en": "What do you like to eat?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gegessen"
     }
   },
   {
@@ -4209,6 +4213,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) trinkst du am liebsten?",
       "en": "What do you like to drink the most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "getrunken"
     }
   },
   {
@@ -6342,6 +6350,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wo arbeitest du?",
       "en": "Where do you work?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gearbeitet"
     }
   },
   {
@@ -6504,33 +6516,6 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "In welchem Semester (DAT) bist du?",
       "en": "Which semester are you in?"
-    }
-  },
-  {
-    "german": "die Bewerbung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Bewerbungen",
-    "english": "job application",
-    "level": "B1",
-    "related": [
-      "Job (job)",
-      "Lebenslauf (CV)",
-      "Interview (interview)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich schreibe eine Bewerbung (AKK) für die neue Stelle (AKK).",
-        "en": "I am writing an application for the new position."
-      },
-      {
-        "de": "Die Bewerbung muss bis Freitag (AKK) fertig sein.",
-        "en": "The application must be ready by Friday."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Hast du schon eine Bewerbung (AKK) geschrieben?",
-      "en": "Have you already written an application?"
     }
   },
   {
@@ -6828,6 +6813,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) lernst du gerade?",
       "en": "What are you currently learning?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelernt"
     }
   },
   {
@@ -6855,6 +6844,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) möchtest du studieren?",
       "en": "What would you like to study?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "studiert"
     }
   },
   {
@@ -7314,6 +7307,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wohin fährst du am Wochenende (DAT)?",
       "en": "Where are you driving to on the weekend?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gefahren"
     }
   },
   {
@@ -7341,6 +7338,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Fliegst du gerne?",
       "en": "Do you like to fly?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "geflogen"
     }
   },
   {
@@ -7368,6 +7369,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wann kommst du zu Hause (DAT) an?",
       "en": "When do you arrive home?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "angekommen"
     }
   },
   {
@@ -8158,7 +8163,7 @@ const VOCAB_DATA = [
     "wordType": "noun",
     "article": "die",
     "plural": "die Mäuse",
-    "english": "mouse",
+    "english": "mouse (animal / computer)",
     "level": "A1",
     "related": [
       "Katze (cat)",
@@ -8988,6 +8993,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) liest du gerade?",
       "en": "What are you reading right now?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelesen"
     }
   },
   {
@@ -9015,6 +9024,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Schreibst du gerne Briefe (AKK) oder E-Mails (AKK)?",
       "en": "Do you like to write letters or emails?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschrieben"
     }
   },
   {
@@ -9042,6 +9055,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Singst du gerne?",
       "en": "Do you like to sing?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesungen"
     }
   },
   {
@@ -9069,6 +9086,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Tanzt du gerne?",
       "en": "Do you like to dance?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "getanzt"
     }
   },
   {
@@ -9096,6 +9117,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Malst du gerne in deiner Freizeit (DAT)?",
       "en": "Do you like to paint in your free time?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemalt"
     }
   },
   {
@@ -9123,6 +9148,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) spielst du gerne in deiner Freizeit (DAT)?",
       "en": "What do you like to play in your free time?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gespielt"
     }
   },
   {
@@ -9150,6 +9179,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Schwimmst du gerne?",
       "en": "Do you like to swim?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschwommen"
     }
   },
   {
@@ -9177,6 +9210,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wanderst du gerne in der Natur (DAT)?",
       "en": "Do you like to hike in nature?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gewandert"
     }
   },
   {
@@ -9204,6 +9241,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Fotografierst du gerne im Urlaub (DAT)?",
       "en": "Do you like to take photos on vacation?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "fotografiert"
     }
   },
   {
@@ -9366,6 +9407,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Reist du gerne?",
       "en": "Do you like to travel?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gereist"
     }
   },
   {
@@ -9393,6 +9438,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) kaufst du am Wochenende (DAT)?",
       "en": "What do you buy on the weekend?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gekauft"
     }
   },
   {
@@ -9420,6 +9469,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Möchtest du etwas (AKK) verkaufen?",
       "en": "Would you like to sell something?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verkauft"
     }
   },
   {
@@ -9636,6 +9689,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wie bezahlst du meistens, bar oder mit Karte (DAT)?",
       "en": "How do you usually pay, cash or by card?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bezahlt"
     }
   },
   {
@@ -9663,33 +9720,6 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Benutzt du oft deine Kreditkarte (AKK)?",
       "en": "Do you often use your credit card?"
-    }
-  },
-  {
-    "german": "der Rabatt",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Rabatte",
-    "english": "discount",
-    "level": "B1",
-    "related": [
-      "Preis (price)",
-      "billig (cheap)",
-      "kaufen (to buy)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Heute gibt es zwanzig Prozent Rabatt (AKK).",
-        "en": "Today there is a twenty percent discount."
-      },
-      {
-        "de": "Mit diesem Code (DAT) bekommst du einen Rabatt (AKK).",
-        "en": "With this code you get a discount."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Hast du schon einmal einen Rabatt (AKK) bekommen?",
-      "en": "Have you ever gotten a discount?"
     }
   },
   {
@@ -10203,6 +10233,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wohin gehst du heute?",
       "en": "Where are you going today?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gegangen"
     }
   },
   {
@@ -10230,6 +10264,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Woher kommst du?",
       "en": "Where do you come from?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gekommen"
     }
   },
   {
@@ -10257,6 +10295,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) machst du heute Abend?",
       "en": "What are you doing tonight?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemacht"
     }
   },
   {
@@ -10284,6 +10326,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) sagst du zu diesem Plan (DAT)?",
       "en": "What do you say to this plan?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesagt"
     }
   },
   {
@@ -10311,6 +10357,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) siehst du aus dem Fenster (DAT)?",
       "en": "What do you see out the window?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesehen"
     }
   },
   {
@@ -10338,6 +10388,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) gibst du deinem Freund (DAT) zum Geburtstag (DAT)?",
       "en": "What do you give your friend for their birthday?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gegeben"
     }
   },
   {
@@ -10365,6 +10419,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Welchen Bus (AKK) nimmst du zur Arbeit (DAT)?",
       "en": "Which bus do you take to work?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "genommen"
     }
   },
   {
@@ -10392,6 +10450,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wo findest du am liebsten neue Bücher (AKK)?",
       "en": "Where do you like to find new books the most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefunden"
     }
   },
   {
@@ -10419,6 +10481,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) denkst du über diesen Film (AKK)?",
       "en": "What do you think about this movie?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gedacht"
     }
   },
   {
@@ -10446,6 +10512,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Glaubst du, dass es morgen regnet?",
       "en": "Do you believe it will rain tomorrow?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geglaubt"
     }
   },
   {
@@ -10473,6 +10543,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wer bringt dich (AKK) zur Schule (DAT)?",
       "en": "Who takes you to school?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebracht"
     }
   },
   {
@@ -10500,6 +10574,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Bleibst du heute Abend zu Hause (DAT)?",
       "en": "Are you staying home tonight?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "geblieben"
     }
   },
   {
@@ -10527,6 +10605,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wann beginnt deine Arbeit morgens?",
       "en": "When does your work begin in the morning?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "begonnen"
     }
   },
   {
@@ -10554,6 +10636,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wer hilft dir (DAT) bei den Hausaufgaben (DAT)?",
       "en": "Who helps you with your homework?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geholfen"
     }
   },
   {
@@ -10581,6 +10667,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Verstehst du diese Übung (AKK)?",
       "en": "Do you understand this exercise?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verstanden"
     }
   },
   {
@@ -10608,6 +10698,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Kannst du mir (DAT) die Aufgabe (AKK) erklären?",
       "en": "Can you explain the exercise to me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erklärt"
     }
   },
   {
@@ -10635,6 +10729,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Darf ich dich (AKK) etwas (AKK) fragen?",
       "en": "May I ask you something?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefragt"
     }
   },
   {
@@ -10662,6 +10760,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wie antwortest du auf diese Frage (AKK)?",
       "en": "How do you answer this question?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geantwortet"
     }
   },
   {
@@ -10689,6 +10791,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Um wie viel Uhr (AKK) öffnet dein Lieblingsgeschäft?",
       "en": "What time does your favorite store open?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geöffnet"
     }
   },
   {
@@ -10716,6 +10822,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Um wie viel Uhr (AKK) schließt das Museum?",
       "en": "What time does the museum close?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschlossen"
     }
   },
   {
@@ -10743,6 +10853,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) liebst du an deiner Stadt (DAT)?",
       "en": "What do you love about your city?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geliebt"
     }
   },
   {
@@ -10770,6 +10884,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) brauchst du für die Schule (AKK)?",
       "en": "What do you need for school?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebraucht"
     }
   },
   {
@@ -10797,6 +10915,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Suchst du gerade etwas (AKK)?",
       "en": "Are you looking for something right now?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesucht"
     }
   },
   {
@@ -10824,6 +10946,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Worauf wartest du gerade?",
       "en": "What are you waiting for right now?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewartet"
     }
   },
   {
@@ -10851,6 +10977,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wie viele Stunden (AKK) schläfst du normalerweise?",
       "en": "How many hours do you normally sleep?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschlafen"
     }
   },
   {
@@ -10878,6 +11008,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Um wie viel Uhr (AKK) stehst du normalerweise auf?",
       "en": "What time do you normally get up?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "aufgestanden"
     }
   },
   {
@@ -10905,6 +11039,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wann fängt dein Arbeitstag an?",
       "en": "When does your workday start?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angefangen"
     }
   },
   {
@@ -10932,6 +11070,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wann hört die Schule heute auf?",
       "en": "When does school end today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "aufgehört"
     }
   },
   {
@@ -10959,6 +11101,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wann triffst du deine Freunde (AKK)?",
       "en": "When do you meet your friends?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "getroffen"
     }
   },
   {
@@ -10986,6 +11132,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wann besuchst du deine Familie (AKK)?",
       "en": "When do you visit your family?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "besucht"
     }
   },
   {
@@ -11013,6 +11163,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wen (AKK) lädst du zu deiner Party (DAT) ein?",
       "en": "Who do you invite to your party?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "eingeladen"
     }
   },
   {
@@ -11040,6 +11194,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wie schickst du Nachrichten (AKK) an deine Freunde (AKK)?",
       "en": "How do you send messages to your friends?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschickt"
     }
   },
   {
@@ -11067,6 +11225,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) möchtest du zum Geburtstag (DAT) bekommen?",
       "en": "What would you like to receive for your birthday?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bekommen"
     }
   },
   {
@@ -11094,6 +11256,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wie fühlst du dich (AKK) heute?",
       "en": "How do you feel today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefühlt"
     }
   },
   {
@@ -11121,6 +11287,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wo lebst du gerade?",
       "en": "Where do you currently live?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelebt"
     }
   },
   {
@@ -11148,6 +11318,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Welche Sprachen (AKK) sprichst du?",
       "en": "Which languages do you speak?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesprochen"
     }
   },
   {
@@ -11175,6 +11349,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) hörst du gerade?",
       "en": "What are you listening to right now?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gehört"
     }
   },
   {
@@ -11202,6 +11380,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Kochst du gerne?",
       "en": "Do you like to cook?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gekocht"
     }
   },
   {
@@ -11229,6 +11411,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wie heißt du?",
       "en": "What is your name?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geheißen"
     }
   },
   {
@@ -11256,6 +11442,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Kannst du mir (DAT) den Weg (AKK) zum Bahnhof (DAT) zeigen?",
       "en": "Can you show me the way to the train station?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gezeigt"
     }
   },
   {
@@ -11283,6 +11473,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Wie alt bist du?",
       "en": "How old are you?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gewesen"
     }
   },
   {
@@ -11310,6 +11504,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Hast du heute Zeit (AKK)?",
       "en": "Do you have time today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gehabt"
     }
   },
   {
@@ -11337,6 +11535,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was möchtest du einmal werden?",
       "en": "What would you like to become one day?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "geworden"
     }
   },
   {
@@ -11364,6 +11566,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) kannst du gut?",
       "en": "What are you good at?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gekonnt"
     }
   },
   {
@@ -11391,6 +11597,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) musst du heute noch machen?",
       "en": "What do you still have to do today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemusst"
     }
   },
   {
@@ -11418,6 +11628,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) willst du heute Abend machen?",
       "en": "What do you want to do tonight?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewollt"
     }
   },
   {
@@ -11445,6 +11659,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) soll ich deiner Meinung (DAT) nach machen?",
       "en": "What do you think I should do?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesollt"
     }
   },
   {
@@ -11472,6 +11690,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Darf ich dich (AKK) etwas (AKK) fragen?",
       "en": "May I ask you something?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gedurft"
     }
   },
   {
@@ -11499,6 +11721,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Was (AKK) magst du am liebsten?",
       "en": "What do you like the most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemocht"
     }
   },
   {
@@ -11526,6 +11752,10 @@ const VOCAB_DATA = [
     "practiceQuestion": {
       "de": "Weißt du, wie spät es ist?",
       "en": "Do you know what time it is?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewusst"
     }
   },
   {
@@ -13499,4 +13729,5 @@ const VOCAB_DATA = [
       "en": "Why is he staying home today?"
     }
   }
-];
+]
+;

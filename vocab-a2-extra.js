@@ -164,7 +164,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Gabel (fork)",
-      "das Messer (knife)"
+      "das Messer (knife)",
+      "der Teller"
     ],
     "exampleSentences": [
       {
@@ -190,7 +191,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "das Geschirr (dishes)",
-      "essen (to eat)"
+      "essen (to eat)",
+      "das Besteck"
     ],
     "exampleSentences": [
       {
@@ -1360,7 +1362,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Erkältung (cold)",
-      "der Schnupfen (runny nose)"
+      "der Schnupfen (runny nose)",
+      "erkältet"
     ],
     "exampleSentences": [
       {
@@ -1438,7 +1441,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Wunde (wound)",
-      "verletzt (injured)"
+      "verletzt (injured)",
+      "die Verletzung"
     ],
     "exampleSentences": [
       {
@@ -1854,7 +1858,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "das Schiff (ship)",
-      "das Meer (sea)"
+      "das Meer (sea)",
+      "übersetzen"
     ],
     "exampleSentences": [
       {
@@ -2244,7 +2249,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Tourist (tourist)",
-      "besichtigen (to sightsee)"
+      "besichtigen (to sightsee)",
+      "das Museum"
     ],
     "exampleSentences": [
       {
@@ -2363,6 +2369,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Musst du umsteigen?",
       "en": "Do you have to change trains?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "umgestiegen"
     }
   },
   {
@@ -2389,6 +2399,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wo steigst du ein?",
       "en": "Where do you get on?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "eingestiegen"
     }
   },
   {
@@ -2415,6 +2429,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "An welcher Haltestelle (DAT) steigst du aus?",
       "en": "At which stop do you get off?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "ausgestiegen"
     }
   },
   {
@@ -2426,7 +2444,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Bus (bus)",
-      "aussteigen (to get off)"
+      "aussteigen (to get off)",
+      "warten"
     ],
     "exampleSentences": [
       {
@@ -3050,7 +3069,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Blume (flower)",
-      "der Garten (garden)"
+      "der Garten (garden)",
+      "wachsen"
     ],
     "exampleSentences": [
       {
@@ -3466,7 +3486,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Rechnung (bill)",
-      "bezahlen (to pay)"
+      "bezahlen (to pay)",
+      "die Kasse"
     ],
     "exampleSentences": [
       {
@@ -3492,7 +3513,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Kleidung (clothing)",
-      "anprobieren (to try on)"
+      "anprobieren (to try on)",
+      "passen"
     ],
     "exampleSentences": [
       {
@@ -3533,6 +3555,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Möchtest du den Pullover (AKK) anprobieren?",
       "en": "Would you like to try on the sweater?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "anprobiert"
     }
   },
   {
@@ -3559,6 +3585,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kann ich das Hemd (AKK) umtauschen?",
       "en": "Can I exchange this shirt?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "umgetauscht"
     }
   },
   {
@@ -3585,6 +3615,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann musst du das Buch (AKK) zurückgeben?",
       "en": "When do you have to return the book?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zurückgegeben"
     }
   },
   {
@@ -3618,11 +3652,12 @@ const VOCAB_A2_EXTRA = [
     "wordType": "noun",
     "article": "die",
     "plural": "die Werbungen",
-    "english": "advertisement",
+    "english": "advertising / advertisement",
     "level": "A2",
     "related": [
       "das Sonderangebot (special offer)",
-      "kaufen (to buy)"
+      "kaufen (to buy)",
+      "das Produkt"
     ],
     "exampleSentences": [
       {
@@ -3648,7 +3683,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "das Geschäft (shop)",
-      "einkaufen (to shop)"
+      "einkaufen (to shop)",
+      "die Abteilung"
     ],
     "exampleSentences": [
       {
@@ -3871,6 +3907,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Sparst du für etwas Besonderes (AKK)?",
       "en": "Are you saving for something special?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gespart"
     }
   },
   {
@@ -3897,6 +3937,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was kostet das T-Shirt?",
       "en": "What does the T-shirt cost?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gekostet"
     }
   },
   {
@@ -3904,11 +3948,12 @@ const VOCAB_A2_EXTRA = [
     "wordType": "noun",
     "article": "der",
     "plural": "die Kunden",
-    "english": "customer",
+    "english": "customer / client",
     "level": "A2",
     "related": [
       "der Verkäufer (salesperson)",
-      "kaufen (to buy)"
+      "kaufen (to buy)",
+      "die Verkäuferin"
     ],
     "exampleSentences": [
       {
@@ -4038,7 +4083,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "das Brot (bread)",
-      "süß (sweet)"
+      "süß (sweet)",
+      "die Erdbeere (strawberry)"
     ],
     "exampleSentences": [
       {
@@ -4558,7 +4604,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "bestellen (to order)",
-      "die Speisekarte (menu)"
+      "die Speisekarte (menu)",
+      "das Essen (food)"
     ],
     "exampleSentences": [
       {
@@ -4584,7 +4631,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "bestellen (to order)",
-      "das Restaurant (restaurant)"
+      "das Restaurant (restaurant)",
+      "das Gericht"
     ],
     "exampleSentences": [
       {
@@ -4606,11 +4654,12 @@ const VOCAB_A2_EXTRA = [
     "wordType": "noun",
     "article": "die",
     "plural": "die Rechnungen",
-    "english": "bill/invoice",
+    "english": "bill / invoice",
     "level": "A2",
     "related": [
       "bezahlen (to pay)",
-      "die Quittung (receipt)"
+      "die Quittung (receipt)",
+      "das Restaurant"
     ],
     "exampleSentences": [
       {
@@ -4636,7 +4685,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Rechnung (bill)",
-      "der Kellner (waiter)"
+      "der Kellner (waiter)",
+      "geben"
     ],
     "exampleSentences": [
       {
@@ -4662,7 +4712,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Kellnerin (waitress)",
-      "bestellen (to order)"
+      "bestellen (to order)",
+      "das Restaurant"
     ],
     "exampleSentences": [
       {
@@ -4703,6 +4754,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du schon bestellt?",
       "en": "Have you already ordered?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bestellt"
     }
   },
   {
@@ -4729,6 +4784,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Schmeckt dir (DAT) das Essen?",
       "en": "Does the food taste good to you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschmeckt"
     }
   },
   {
@@ -5249,6 +5308,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hoffst du auf besseres Wetter (AKK)?",
       "en": "Are you hoping for better weather?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gehofft"
     }
   },
   {
@@ -5275,6 +5338,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Um wie viel Uhr (AKK) frühstückst du?",
       "en": "What time do you have breakfast?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefrühstückt"
     }
   },
   {
@@ -5301,6 +5368,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wachst du leicht auf?",
       "en": "Do you wake up easily?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "aufgewacht"
     }
   },
   {
@@ -5327,6 +5398,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Gehst du heute einkaufen?",
       "en": "Are you going shopping today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "eingekauft"
     }
   },
   {
@@ -5353,6 +5428,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du mich (AKK) morgen anrufen?",
       "en": "Can you call me tomorrow?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angerufen"
     }
   },
   {
@@ -5379,6 +5458,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Siehst du gern fern?",
       "en": "Do you like watching TV?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ferngesehen"
     }
   },
   {
@@ -5405,6 +5488,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dein Zimmer (AKK) schon aufgeräumt?",
       "en": "Have you already tidied up your room?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "aufgeräumt"
     }
   },
   {
@@ -5431,6 +5518,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) ziehst du heute an?",
       "en": "What are you wearing today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angezogen"
     }
   },
   {
@@ -5457,6 +5548,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Soll ich die Schuhe (AKK) ausziehen?",
       "en": "Should I take off my shoes?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgezogen"
     }
   },
   {
@@ -5483,6 +5578,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Schläfst du schnell ein?",
       "en": "Do you fall asleep quickly?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "eingeschlafen"
     }
   },
   {
@@ -5509,6 +5608,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) soll ich zur Party (DAT) mitbringen?",
       "en": "What should I bring to the party?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "mitgebracht"
     }
   },
   {
@@ -5535,6 +5638,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann kommst du zurück?",
       "en": "When are you coming back?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "zurückgekommen"
     }
   },
   {
@@ -5561,6 +5668,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Musst du schon weggehen?",
       "en": "Do you have to leave already?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "weggegangen"
     }
   },
   {
@@ -5587,6 +5698,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Bereitest du dich (AKK) auf das Gespräch (AKK) vor?",
       "en": "Are you preparing for the interview?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vorbereitet"
     }
   },
   {
@@ -5598,7 +5713,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Kurs (course)",
-      "mitmachen (to join in)"
+      "mitmachen (to join in)",
+      "die Gemeinschaft"
     ],
     "exampleSentences": [
       {
@@ -5613,6 +5729,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Nimmst du an dem Kurs (DAT) teil?",
       "en": "Are you taking part in the course?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "teilgenommen"
     }
   },
   {
@@ -5639,6 +5759,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du mir (DAT) deine Schwester (AKK) vorstellen?",
       "en": "Can you introduce me to your sister?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vorgestellt"
     }
   },
   {
@@ -5665,6 +5789,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Freust du dich (AKK) auf den Urlaub (AKK)?",
       "en": "Are you looking forward to the vacation?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefreut"
     }
   },
   {
@@ -5691,6 +5819,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wofür interessierst du dich (AKK)?",
       "en": "What are you interested in?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "interessiert"
     }
   },
   {
@@ -5717,6 +5849,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Erinnerst du dich (AKK) an unser erstes Treffen (AKK)?",
       "en": "Do you remember our first meeting?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erinnert"
     }
   },
   {
@@ -5743,6 +5879,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Musst du dich (AKK) beeilen?",
       "en": "Do you have to hurry?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beeilt"
     }
   },
   {
@@ -5769,6 +5909,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie entspannst du dich (AKK) am besten?",
       "en": "How do you relax best?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "entspannt"
     }
   },
   {
@@ -5795,6 +5939,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Worüber ärgerst du dich (AKK)?",
       "en": "What do you get annoyed about?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geärgert"
     }
   },
   {
@@ -5821,6 +5969,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Duschst du dich (AKK) morgens oder abends?",
       "en": "Do you shower in the morning or the evening?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geduscht"
     }
   },
   {
@@ -5847,6 +5999,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dir (DAT) schon die Hände (AKK) gewaschen?",
       "en": "Have you already washed your hands?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewaschen"
     }
   },
   {
@@ -5873,6 +6029,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kämmst du dich (AKK) jeden Tag?",
       "en": "Do you comb your hair every day?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gekämmt"
     }
   },
   {
@@ -5884,7 +6044,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Bart (beard)",
-      "das Gesicht (face)"
+      "das Gesicht (face)",
+      "sich rasieren (to shave oneself)"
     ],
     "exampleSentences": [
       {
@@ -5899,6 +6060,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Rasierst du dich (AKK) jeden Tag?",
       "en": "Do you shave every day?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "rasiert"
     }
   },
   {
@@ -5925,6 +6090,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Musst du dich (AKK) ausruhen?",
       "en": "Do you need to rest?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgeruht"
     }
   },
   {
@@ -5951,6 +6120,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) von allen (DAT) verabschiedet?",
       "en": "Did you say goodbye to everyone?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verabschiedet"
     }
   },
   {
@@ -5977,6 +6150,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Fühlst du dich (AKK) in der neuen Wohnung (DAT) wohl?",
       "en": "Do you feel comfortable in the new apartment?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "wohlgefühlt"
     }
   },
   {
@@ -6003,6 +6180,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) erkältet?",
       "en": "Have you caught a cold?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erkältet"
     }
   },
   {
@@ -6029,6 +6210,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) verletzt?",
       "en": "Did you hurt yourself?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verletzt"
     }
   },
   {
@@ -6055,6 +6240,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du dich (AKK) gut konzentrieren?",
       "en": "Can you concentrate well?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "konzentriert"
     }
   },
   {
@@ -6066,7 +6255,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Entscheidung (decision)",
-      "wählen (to choose)"
+      "wählen (to choose)",
+      "die Wahl"
     ],
     "exampleSentences": [
       {
@@ -6081,6 +6271,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) schon entschieden?",
       "en": "Have you already decided?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "entschieden"
     }
   },
   {
@@ -6107,6 +6301,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) bei ihr (DAT) bedankt?",
       "en": "Did you thank her?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bedankt"
     }
   },
   {
@@ -6133,6 +6331,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Passt du auf die Kinder (AKK) auf?",
       "en": "Are you watching the children?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "aufgepasst"
     }
   },
   {
@@ -6159,6 +6361,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Machst du beim Wettbewerb (DAT) mit?",
       "en": "Are you joining the competition?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "mitgemacht"
     }
   },
   {
@@ -6185,6 +6391,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hörst du mir (DAT) zu?",
       "en": "Are you listening to me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zugehört"
     }
   },
   {
@@ -6211,6 +6421,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du über meinen Vorschlag (AKK) nachgedacht?",
       "en": "Have you thought about my suggestion?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "nachgedacht"
     }
   },
   {
@@ -6237,6 +6451,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann ziehst du um?",
       "en": "When are you moving?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "umgezogen"
     }
   },
   {
@@ -6263,6 +6481,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) würdest du vorschlagen?",
       "en": "What would you suggest?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vorgeschlagen"
     }
   },
   {
@@ -6289,6 +6511,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) empfiehlst du mir (DAT)?",
       "en": "What do you recommend to me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "empfohlen"
     }
   },
   {
@@ -6315,6 +6541,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du schon einen Tisch (AKK) reserviert?",
       "en": "Have you already reserved a table?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "reserviert"
     }
   },
   {
@@ -6341,6 +6571,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du den Flug (AKK) schon gebucht?",
       "en": "Have you already booked the flight?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebucht"
     }
   },
   {
@@ -6367,6 +6601,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) planst du für das Wochenende (AKK)?",
       "en": "What are you planning for the weekend?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geplant"
     }
   },
   {
@@ -6393,6 +6631,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wer organisiert das Fest (AKK)?",
       "en": "Who's organizing the festival?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "organisiert"
     }
   },
   {
@@ -6419,6 +6661,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du das (AKK) bitte wiederholen?",
       "en": "Can you please repeat that?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "wiederholt"
     }
   },
   {
@@ -6445,6 +6691,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Übst du jeden Tag Deutsch (AKK)?",
       "en": "Do you practice German every day?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geübt"
     }
   },
   {
@@ -6471,6 +6721,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du mir (DAT) das (AKK) übersetzen?",
       "en": "Can you translate that for me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "übersetzt"
     }
   },
   {
@@ -6497,6 +6751,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du den Mann (AKK) beschreiben?",
       "en": "Can you describe the man?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beschrieben"
     }
   },
   {
@@ -6523,6 +6781,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du die Preise (AKK) verglichen?",
       "en": "Did you compare the prices?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verglichen"
     }
   },
   {
@@ -6549,6 +6811,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) bedeutet das auf Deutsch?",
       "en": "What does that mean in German?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bedeutet"
     }
   },
   {
@@ -6575,6 +6841,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Passt dir (DAT) dieser Pullover?",
       "en": "Does this sweater fit you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gepasst"
     }
   },
   {
@@ -6601,6 +6871,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Gefällt dir (DAT) das Geschenk?",
       "en": "Do you like the gift?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefallen"
     }
   },
   {
@@ -6627,6 +6901,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was fehlt dir (DAT) noch?",
       "en": "What are you still missing?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefehlt"
     }
   },
   {
@@ -6653,6 +6931,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Gehört dir (DAT) dieses Auto?",
       "en": "Does this car belong to you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gehört"
     }
   },
   {
@@ -6679,6 +6961,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Funktioniert dein Handy noch?",
       "en": "Does your phone still work?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "funktioniert"
     }
   },
   {
@@ -6705,6 +6991,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du das (AKK) reparieren?",
       "en": "Can you fix that?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "repariert"
     }
   },
   {
@@ -7366,7 +7656,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Partnerin (partner, f.)",
-      "verheiratet (married)"
+      "verheiratet (married)",
+      "die Beziehung"
     ],
     "exampleSentences": [
       {
@@ -7470,7 +7761,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "heiraten (to marry)",
-      "verheiratet (married)"
+      "verheiratet (married)",
+      "feiern"
     ],
     "exampleSentences": [
       {
@@ -7511,6 +7803,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann wollt ihr heiraten?",
       "en": "When do you want to get married?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geheiratet"
     }
   },
   {
@@ -7589,6 +7885,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du ihm (DAT) schon gratuliert?",
       "en": "Have you already congratulated him?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gratuliert"
     }
   },
   {
@@ -7667,6 +7967,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie feierst du normalerweise deinen Geburtstag (AKK)?",
       "en": "How do you usually celebrate your birthday?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefeiert"
     }
   },
   {
@@ -7745,6 +8049,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Willst du wirklich kündigen?",
       "en": "Do you really want to quit?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gekündigt"
     }
   },
   {
@@ -7756,7 +8064,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Bewerbung (application)",
-      "der Beruf (profession)"
+      "der Beruf (profession)",
+      "die Erfahrung"
     ],
     "exampleSentences": [
       {
@@ -7782,7 +8091,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Bewerbung (application)",
-      "der Lebenslauf (résumé)"
+      "der Lebenslauf (résumé)",
+      "der Arbeitgeber"
     ],
     "exampleSentences": [
       {
@@ -7834,7 +8144,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "können (to be able to)",
-      "lernen (to learn)"
+      "lernen (to learn)",
+      "entwickeln"
     ],
     "exampleSentences": [
       {
@@ -7953,6 +8264,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hat dich (AKK) der Arzt krankgeschrieben?",
       "en": "Did the doctor sign you off sick?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "krankgeschrieben"
     }
   },
   {
@@ -7964,7 +8279,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Arbeit (work)",
-      "sich ausruhen (to rest)"
+      "sich ausruhen (to rest)",
+      "sich erholen"
     ],
     "exampleSentences": [
       {
@@ -8120,7 +8436,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "das Handy (mobile phone)",
-      "die App (app)"
+      "die App (app)",
+      "die Nachricht (message)"
     ],
     "exampleSentences": [
       {
@@ -8146,7 +8463,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "das Internet (internet)",
-      "arbeiten (to work)"
+      "arbeiten (to work)",
+      "die Tastatur (keyboard)"
     ],
     "exampleSentences": [
       {
@@ -8172,7 +8490,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Webseite (website)",
-      "der Computer (computer)"
+      "der Computer (computer)",
+      "die Website (website)"
     ],
     "exampleSentences": [
       {
@@ -8224,7 +8543,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "schicken (to send)",
-      "die E-Mail (email)"
+      "die E-Mail (email)",
+      "schreiben"
     ],
     "exampleSentences": [
       {
@@ -8302,7 +8622,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Computer (computer)",
-      "sich einloggen (to log in)"
+      "sich einloggen (to log in)",
+      "das Konto"
     ],
     "exampleSentences": [
       {
@@ -8328,7 +8649,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "das Internet (internet)",
-      "klicken (to click)"
+      "klicken (to click)",
+      "besuchen"
     ],
     "exampleSentences": [
       {
@@ -8369,6 +8691,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du mir (DAT) die Datei (AKK) herunterladen?",
       "en": "Can you download the file for me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "heruntergeladen"
     }
   },
   {
@@ -8395,6 +8721,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du die Datei (AKK) gespeichert?",
       "en": "Have you saved the file?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gespeichert"
     }
   },
   {
@@ -8421,6 +8751,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du mir (DAT) das (AKK) bitte drucken?",
       "en": "Can you please print this for me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gedruckt"
     }
   },
   {
@@ -8432,7 +8766,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "drucken (to print)",
-      "das Papier (paper)"
+      "das Papier (paper)",
+      "der Computer"
     ],
     "exampleSentences": [
       {
@@ -8525,6 +8860,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du schon gesaugt?",
       "en": "Have you already vacuumed?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesaugt"
     }
   },
   {
@@ -8551,6 +8890,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wer putzt bei euch (DAT) die Wohnung (AKK)?",
       "en": "Who cleans the apartment at your place?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geputzt"
     }
   },
   {
@@ -8603,6 +8946,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Bügelst du deine Kleidung (AKK) selbst?",
       "en": "Do you iron your own clothes?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebügelt"
     }
   },
   {
@@ -8629,6 +8976,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wer spült heute Abend?",
       "en": "Who's washing the dishes tonight?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gespült"
     }
   },
   {
@@ -8640,7 +8991,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Müll (trash)",
-      "wegwerfen (to throw away)"
+      "wegwerfen (to throw away)",
+      "recyceln"
     ],
     "exampleSentences": [
       {
@@ -8681,6 +9033,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du das (AKK) bitte wegwerfen?",
       "en": "Can you throw that away please?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "weggeworfen"
     }
   },
   {
@@ -8707,6 +9063,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du die Tassen (AKK) abgespült?",
       "en": "Have you rinsed off the cups?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgespült"
     }
   },
   {
@@ -8759,6 +9119,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kümmerst du dich (AKK) oft um deine Großeltern (AKK)?",
       "en": "Do you often take care of your grandparents?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gekümmert"
     }
   },
   {
@@ -10241,6 +10605,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Vermisst du deine Heimat (AKK)?",
       "en": "Do you miss your homeland?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vermisst"
     }
   },
   {
@@ -10267,6 +10635,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du deinen Schlüssel (AKK) vergessen?",
       "en": "Did you forget your key?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vergessen"
     }
   },
   {
@@ -10278,7 +10650,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "sich entscheiden (to decide)",
-      "wählen (to choose)"
+      "wählen (to choose)",
+      "entscheiden"
     ],
     "exampleSentences": [
       {
@@ -10319,6 +10692,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Welches Gericht (AKK) wählst du?",
       "en": "Which dish do you choose?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewählt"
     }
   },
   {
@@ -10400,168 +10777,6 @@ const VOCAB_A2_EXTRA = [
     }
   },
   {
-    "german": "der Computer",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Computer",
-    "english": "computer",
-    "level": "A2",
-    "related": [
-      "die Tastatur (keyboard)",
-      "die Maus (mouse)",
-      "arbeiten (to work)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Der Computer ist schnell.",
-        "en": "The computer is fast."
-      },
-      {
-        "de": "Ich arbeite am Computer (DAT).",
-        "en": "I work at the computer."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Hast du einen Computer (AKK) zu Hause?",
-      "en": "Do you have a computer at home?"
-    }
-  },
-  {
-    "german": "der Sport",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Sportarten",
-    "english": "sport",
-    "level": "A2",
-    "related": [
-      "spielen (to play)",
-      "das Spiel (game)",
-      "fit (fit)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Sport (NOM) ist wichtig für die Gesundheit (AKK).",
-        "en": "Sport is important for health."
-      },
-      {
-        "de": "Ich mag Sport (AKK) sehr.",
-        "en": "I like sport very much."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welchen Sport (AKK) machst du gerne?",
-      "en": "What sport do you like to do?"
-    }
-  },
-  {
-    "german": "der Computer",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Computer",
-    "english": "computer",
-    "level": "A2",
-    "related": [
-      "die Tastatur (keyboard)",
-      "die Maus (mouse)",
-      "arbeiten (to work)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Der Computer ist schnell.",
-        "en": "The computer is fast."
-      },
-      {
-        "de": "Ich arbeite am Computer (DAT).",
-        "en": "I work at the computer."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Hast du einen Computer (AKK) zu Hause?",
-      "en": "Do you have a computer at home?"
-    }
-  },
-  {
-    "german": "der Sport",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Sportarten",
-    "english": "sport",
-    "level": "A2",
-    "related": [
-      "spielen (to play)",
-      "das Spiel (game)",
-      "fit (fit)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Sport (NOM) ist wichtig für die Gesundheit (AKK).",
-        "en": "Sport is important for health."
-      },
-      {
-        "de": "Ich mag Sport (AKK) sehr.",
-        "en": "I like sport very much."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welchen Sport (AKK) machst du gerne?",
-      "en": "What sport do you like to do?"
-    }
-  },
-  {
-    "german": "der Computer",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Computer",
-    "english": "computer",
-    "level": "A2",
-    "related": [
-      "die Tastatur (keyboard)",
-      "die Maus (mouse)",
-      "arbeiten (to work)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Der Computer ist schnell.",
-        "en": "The computer is fast."
-      },
-      {
-        "de": "Ich arbeite am Computer (DAT).",
-        "en": "I work at the computer."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Hast du einen Computer (AKK) zu Hause?",
-      "en": "Do you have a computer at home?"
-    }
-  },
-  {
-    "german": "das Smartphone",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Smartphones",
-    "english": "smartphone",
-    "level": "A2",
-    "related": [
-      "die Nachricht (message)",
-      "das Internet (internet)",
-      "telefonieren (to call)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Mein Smartphone ist neu.",
-        "en": "My smartphone is new."
-      },
-      {
-        "de": "Ich benutze mein Smartphone (AKK) jeden Tag.",
-        "en": "I use my smartphone every day."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wo ist dein Smartphone (NOM)?",
-      "en": "Where is your smartphone?"
-    }
-  },
-  {
     "german": "die Tastatur",
     "wordType": "noun",
     "article": "die",
@@ -10589,222 +10804,6 @@ const VOCAB_A2_EXTRA = [
     }
   },
   {
-    "german": "die Maus",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Mäuse",
-    "english": "mouse (computer) / mouse (animal)",
-    "level": "A2",
-    "related": [
-      "der Computer (computer)",
-      "klicken (to click)",
-      "bewegen (to move)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Maus (AKK) funktioniert nicht.",
-        "en": "The mouse doesn't work."
-      },
-      {
-        "de": "Ich klicke mit der Maus (DAT).",
-        "en": "I click with the mouse."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Brauchst du eine neue Maus (AKK)?",
-      "en": "Do you need a new mouse?"
-    }
-  },
-  {
-    "german": "das Internet",
-    "wordType": "noun",
-    "article": "das",
-    "plural": null,
-    "english": "internet",
-    "level": "A2",
-    "related": [
-      "die Website (website)",
-      "das Netzwerk (network)",
-      "online (online)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das Internet (NOM) ist langsam heute.",
-        "en": "The internet is slow today."
-      },
-      {
-        "de": "Ich surfe im Internet (DAT).",
-        "en": "I surf on the internet."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie oft benutzt du das Internet (AKK)?",
-      "en": "How often do you use the internet?"
-    }
-  },
-  {
-    "german": "das Brot",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Brote",
-    "english": "bread",
-    "level": "A2",
-    "related": [
-      "die Butter (butter)",
-      "das Brötchen (roll)",
-      "backen (to bake)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das Brot ist frisch.",
-        "en": "The bread is fresh."
-      },
-      {
-        "de": "Ich schneide das Brot (AKK) in Scheiben (DAT).",
-        "en": "I cut the bread into slices."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Magst du Brot (AKK) zum Frühstück?",
-      "en": "Do you like bread for breakfast?"
-    }
-  },
-  {
-    "german": "die Butter",
-    "wordType": "noun",
-    "article": "die",
-    "plural": null,
-    "english": "butter",
-    "level": "A2",
-    "related": [
-      "das Brot (bread)",
-      "die Marmelade (jam)",
-      "gelb (yellow)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Butter (AKK) ist kalt.",
-        "en": "The butter is cold."
-      },
-      {
-        "de": "Ich streiche Butter (AKK) auf das Brot (AKK).",
-        "en": "I spread butter on the bread."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Hast du noch Butter (AKK) im Kühlschrank (DAT)?",
-      "en": "Do you have any butter left in the refrigerator?"
-    }
-  },
-  {
-    "german": "die Marmelade",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Marmeladen",
-    "english": "jam",
-    "level": "A2",
-    "related": [
-      "die Erdbeere (strawberry)",
-      "das Brot (bread)",
-      "süß (sweet)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Marmelade schmeckt lecker.",
-        "en": "The jam tastes delicious."
-      },
-      {
-        "de": "Ich mag Erdbeeren-Marmelade (AKK).",
-        "en": "I like strawberry jam."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welche Marmelade (AKK) magst du am liebsten?",
-      "en": "Which jam do you like the most?"
-    }
-  },
-  {
-    "german": "der Käse",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Käsesorten",
-    "english": "cheese",
-    "level": "A2",
-    "related": [
-      "die Milch (milk)",
-      "gelb (yellow)",
-      "das Brot (bread)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Der Käse (NOM) schmeckt gut.",
-        "en": "The cheese tastes good."
-      },
-      {
-        "de": "Magst du Käse (AKK) auf deinem Sandwich (DAT)?",
-        "en": "Do you like cheese on your sandwich?"
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie viel Käse (AKK) brauchst du?",
-      "en": "How much cheese do you need?"
-    }
-  },
-  {
-    "german": "das Fleisch",
-    "wordType": "noun",
-    "article": "das",
-    "plural": null,
-    "english": "meat",
-    "level": "A2",
-    "related": [
-      "das Huhn (chicken)",
-      "das Rind (beef)",
-      "kochen (to cook)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das Fleisch (NOM) ist zart.",
-        "en": "The meat is tender."
-      },
-      {
-        "de": "Ich esse nicht viel Fleisch (AKK).",
-        "en": "I don't eat much meat."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Isst du gerne Fleisch (AKK)?",
-      "en": "Do you like to eat meat?"
-    }
-  },
-  {
-    "german": "das Gemüse",
-    "wordType": "noun",
-    "article": "das",
-    "plural": null,
-    "english": "vegetables",
-    "level": "A2",
-    "related": [
-      "die Karotte (carrot)",
-      "der Salat (salad)",
-      "frisch (fresh)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das Gemüse (NOM) ist frisch vom Markt (DAT).",
-        "en": "The vegetables are fresh from the market."
-      },
-      {
-        "de": "Meine Mutter (NOM) kocht gern Gemüse (AKK).",
-        "en": "My mother likes to cook vegetables."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welches Gemüse (AKK) magst du?",
-      "en": "Which vegetables do you like?"
-    }
-  },
-  {
     "german": "die Karotte",
     "wordType": "noun",
     "article": "die",
@@ -10829,114 +10828,6 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Magst du Karotten (AKK) in der Suppe (DAT)?",
       "en": "Do you like carrots in the soup?"
-    }
-  },
-  {
-    "german": "die Kartoffel",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Kartoffeln",
-    "english": "potato",
-    "level": "A2",
-    "related": [
-      "das Gemüse (vegetables)",
-      "braun (brown)",
-      "kochen (to cook)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Kartoffeln (NOM) sind gekocht.",
-        "en": "The potatoes are cooked."
-      },
-      {
-        "de": "Ich mag Kartoffeln (AKK) mit Butter (DAT).",
-        "en": "I like potatoes with butter."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Schälst du die Kartoffeln (AKK) gerne?",
-      "en": "Do you like to peel the potatoes?"
-    }
-  },
-  {
-    "german": "die Tomate",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Tomaten",
-    "english": "tomato",
-    "level": "A2",
-    "related": [
-      "rot (red)",
-      "das Gemüse (vegetables)",
-      "der Salat (salad)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Tomate (AKK) ist rot und rund.",
-        "en": "The tomato is red and round."
-      },
-      {
-        "de": "Tomaten (NOM) sind gesund.",
-        "en": "Tomatoes are healthy."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Isst du gerne Tomaten (AKK) im Salat (DAT)?",
-      "en": "Do you like to eat tomatoes in the salad?"
-    }
-  },
-  {
-    "german": "der Sport",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Sportarten",
-    "english": "sport",
-    "level": "A2",
-    "related": [
-      "spielen (to play)",
-      "das Spiel (game)",
-      "fit (fit)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Sport (NOM) ist wichtig für die Gesundheit (AKK).",
-        "en": "Sport is important for health."
-      },
-      {
-        "de": "Ich mag Sport (AKK) sehr.",
-        "en": "I like sport very much."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welchen Sport (AKK) machst du gerne?",
-      "en": "What sport do you like to do?"
-    }
-  },
-  {
-    "german": "das Fußball",
-    "wordType": "noun",
-    "article": "das",
-    "plural": null,
-    "english": "football/soccer",
-    "level": "A2",
-    "related": [
-      "der Ball (ball)",
-      "spielen (to play)",
-      "der Sport (sport)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Fußball (AKK) ist ein beliebtes Spiel (NOM).",
-        "en": "Football is a popular game."
-      },
-      {
-        "de": "Mein Bruder (NOM) spielt Fußball (AKK).",
-        "en": "My brother plays football."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Spielst du gerne Fußball (AKK)?",
-      "en": "Do you like to play football?"
     }
   },
   {
@@ -10994,195 +10885,6 @@ const VOCAB_A2_EXTRA = [
     }
   },
   {
-    "german": "glücklich",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "happy",
-    "level": "A2",
-    "related": [
-      "froh (glad)",
-      "das Glück (luck)",
-      "lächeln (to smile)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich bin glücklich (ADJ).",
-        "en": "I am happy."
-      },
-      {
-        "de": "Sie sieht glücklich (ADJ) aus.",
-        "en": "She looks happy."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Bist du heute glücklich (ADJ)?",
-      "en": "Are you happy today?"
-    }
-  },
-  {
-    "german": "traurig",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "sad",
-    "level": "A2",
-    "related": [
-      "weinen (to cry)",
-      "betrübt (gloomy)",
-      "das Leid (sorrow)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Sie ist traurig (ADJ), weil sie allein ist.",
-        "en": "She is sad because she is alone."
-      },
-      {
-        "de": "Der Film (NOM) war traurig (ADJ).",
-        "en": "The film was sad."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Warum bist du traurig (ADJ)?",
-      "en": "Why are you sad?"
-    }
-  },
-  {
-    "german": "nervös",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "nervous",
-    "level": "A2",
-    "related": [
-      "angespannt (tense)",
-      "die Angst (fear)",
-      "besorgt (worried)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich bin nervös (ADJ) vor der Prüfung (DAT).",
-        "en": "I am nervous before the exam."
-      },
-      {
-        "de": "Sie wirkt nervös (ADJ).",
-        "en": "She seems nervous."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Bist du nervös (ADJ), wenn du eine Rede hältst?",
-      "en": "Are you nervous when you give a speech?"
-    }
-  },
-  {
-    "german": "aufgeregt",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "excited",
-    "level": "A2",
-    "related": [
-      "froh (glad)",
-      "begeistert (enthusiastic)",
-      "die Freude (joy)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Kinder sind aufgeregt (ADJ).",
-        "en": "The children are excited."
-      },
-      {
-        "de": "Ich bin aufgeregt (ADJ) über die Reise (AKK).",
-        "en": "I am excited about the trip."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Bist du aufgeregt (ADJ) über deine Reise (AKK)?",
-      "en": "Are you excited about your trip?"
-    }
-  },
-  {
-    "german": "müde",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "tired",
-    "level": "A2",
-    "related": [
-      "ermattet (exhausted)",
-      "der Schlaf (sleep)",
-      "schlafen (to sleep)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich bin sehr müde (ADJ).",
-        "en": "I am very tired."
-      },
-      {
-        "de": "Er sieht müde (ADJ) aus.",
-        "en": "He looks tired."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Bist du müde (ADJ) am Morgen (DAT)?",
-      "en": "Are you tired in the morning?"
-    }
-  },
-  {
-    "german": "die Stadt",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Städte",
-    "english": "city/town",
-    "level": "A2",
-    "related": [
-      "das Dorf (village)",
-      "groß (big)",
-      "das Rathaus (town hall)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Stadt (NOM) ist groß.",
-        "en": "The city is big."
-      },
-      {
-        "de": "Ich wohne in einer Stadt (DAT).",
-        "en": "I live in a city."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welche Stadt (AKK) besuchst du gerne?",
-      "en": "Which city do you like to visit?"
-    }
-  },
-  {
-    "german": "der Markt",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Märkte",
-    "english": "market",
-    "level": "A2",
-    "related": [
-      "kaufen (to buy)",
-      "verkaufen (to sell)",
-      "das Gemüse (vegetables)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Der Markt (NOM) ist samstags offen.",
-        "en": "The market is open on Saturdays."
-      },
-      {
-        "de": "Ich gehe auf den Markt (AKK).",
-        "en": "I go to the market."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wo ist der Markt (NOM) in deiner Stadt (DAT)?",
-      "en": "Where is the market in your city?"
-    }
-  },
-  {
     "german": "die Kirche",
     "wordType": "noun",
     "article": "die",
@@ -11237,60 +10939,6 @@ const VOCAB_A2_EXTRA = [
     }
   },
   {
-    "german": "das Restaurant",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Restaurants",
-    "english": "restaurant",
-    "level": "A2",
-    "related": [
-      "das Essen (food)",
-      "essen (to eat)",
-      "der Tisch (table)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das Restaurant (NOM) ist sehr gut.",
-        "en": "The restaurant is very good."
-      },
-      {
-        "de": "Wir gehen ins Restaurant (AKK).",
-        "en": "We go to the restaurant."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Darf ich dich ins Restaurant (AKK) einladen?",
-      "en": "May I invite you to the restaurant?"
-    }
-  },
-  {
-    "german": "der Bahnhof",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Bahnhöfe",
-    "english": "train station",
-    "level": "A2",
-    "related": [
-      "der Zug (train)",
-      "fahren (to travel)",
-      "das Gleis (platform)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Der Bahnhof (NOM) ist zentral.",
-        "en": "The train station is central."
-      },
-      {
-        "de": "Ich treffe dich am Bahnhof (DAT).",
-        "en": "I'll meet you at the train station."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wo ist der nächste Bahnhof (NOM)?",
-      "en": "Where is the nearest train station?"
-    }
-  },
-  {
     "german": "der Park",
     "wordType": "noun",
     "article": "der",
@@ -11318,34 +10966,7 @@ const VOCAB_A2_EXTRA = [
     }
   },
   {
-    "german": "das Krankenhaus",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Krankenhäuser",
-    "english": "hospital",
-    "level": "A2",
-    "related": [
-      "der Arzt (doctor)",
-      "krank (sick)",
-      "helfen (to help)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das Krankenhaus (NOM) ist modern.",
-        "en": "The hospital is modern."
-      },
-      {
-        "de": "Sie arbeitet im Krankenhaus (DAT).",
-        "en": "She works in the hospital."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Warst du schon im Krankenhaus (DAT)?",
-      "en": "Have you ever been in a hospital?"
-    }
-  },
-  {
-    "german": "Arbeitsvertrag",
+    "german": "der Arbeitsvertrag",
     "wordType": "noun",
     "article": "der",
     "plural": "die Arbeitsverträge",
@@ -11357,99 +10978,48 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Arbeitsvertrag (AKK) für den Alltag.",
-        "en": "I need Arbeitsvertrag for everyday life."
+        "de": "Ich unterschreibe morgen den Arbeitsvertrag (AKK).",
+        "en": "I'm signing the employment contract tomorrow."
       },
       {
-        "de": "Arbeitsvertrag hilft dem Menschen (DAT) im Alltag.",
-        "en": "Arbeitsvertrag helps people in everyday life."
+        "de": "Im Arbeitsvertrag (DAT) stehen 30 Urlaubstage.",
+        "en": "The employment contract states 30 days of holiday."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Arbeitsvertrag (AKK) regelmäßig?",
-      "en": "Do you use Arbeitsvertrag regularly?"
+      "de": "Hast du den Arbeitsvertrag schon gelesen?",
+      "en": "Have you read the employment contract yet?"
     }
   },
   {
-    "german": "Bewerbung",
+    "german": "die Bewerbung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Bewerbungen",
-    "english": "application",
+    "english": "job application",
     "level": "A2",
     "related": [
-      "sich bewerben",
-      "der Lebenslauf"
+      "Job (job)",
+      "Lebenslauf (CV)",
+      "Interview (interview)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Bewerbung (AKK) für den Alltag.",
-        "en": "I need Bewerbung for everyday life."
+        "de": "Ich schreibe eine Bewerbung (AKK) für die neue Stelle (AKK).",
+        "en": "I am writing an application for the new position."
       },
       {
-        "de": "Bewerbung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Bewerbung helps people in everyday life."
+        "de": "Die Bewerbung muss bis Freitag (AKK) fertig sein.",
+        "en": "The application must be ready by Friday."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Bewerbung (AKK) regelmäßig?",
-      "en": "Do you use Bewerbung regularly?"
+      "de": "Hast du schon eine Bewerbung (AKK) geschrieben?",
+      "en": "Have you already written an application?"
     }
   },
   {
-    "german": "Lebenslauf",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Lebensläufe",
-    "english": "CV/resume",
-    "level": "A2",
-    "related": [
-      "die Bewerbung",
-      "die Erfahrung"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Lebenslauf (AKK) für den Alltag.",
-        "en": "I need Lebenslauf for everyday life."
-      },
-      {
-        "de": "Lebenslauf hilft dem Menschen (DAT) im Alltag.",
-        "en": "Lebenslauf helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Lebenslauf (AKK) regelmäßig?",
-      "en": "Do you use Lebenslauf regularly?"
-    }
-  },
-  {
-    "german": "Vorstellungsgespräch",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Vorstellungsgespräche",
-    "english": "job interview",
-    "level": "A2",
-    "related": [
-      "der Arbeitgeber",
-      "antworten"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Vorstellungsgespräch (AKK) für den Alltag.",
-        "en": "I need Vorstellungsgespräch for everyday life."
-      },
-      {
-        "de": "Vorstellungsgespräch hilft dem Menschen (DAT) im Alltag.",
-        "en": "Vorstellungsgespräch helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Vorstellungsgespräch (AKK) regelmäßig?",
-      "en": "Do you use Vorstellungsgespräch regularly?"
-    }
-  },
-  {
-    "german": "Arbeitszeit",
+    "german": "die Arbeitszeit",
     "wordType": "noun",
     "article": "die",
     "plural": "die Arbeitszeiten",
@@ -11461,21 +11031,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Arbeitszeit (AKK) für den Alltag.",
-        "en": "I need Arbeitszeit for everyday life."
+        "de": "Meine Arbeitszeit (NOM) ist von acht bis fünf Uhr.",
+        "en": "My working hours are from eight to five."
       },
       {
-        "de": "Arbeitszeit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Arbeitszeit helps people in everyday life."
+        "de": "Die Firma hat flexible Arbeitszeiten (AKK).",
+        "en": "The company has flexible working hours."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Arbeitszeit (AKK) regelmäßig?",
-      "en": "Do you use Arbeitszeit regularly?"
+      "de": "Wie sind deine Arbeitszeiten?",
+      "en": "What are your working hours?"
     }
   },
   {
-    "german": "Feierabend",
+    "german": "der Feierabend",
     "wordType": "noun",
     "article": "der",
     "plural": "die Feierabende",
@@ -11487,125 +11057,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Feierabend (AKK) für den Alltag.",
-        "en": "I need Feierabend for everyday life."
+        "de": "Um 17 Uhr habe ich Feierabend.",
+        "en": "I finish work at 5 p.m."
       },
       {
-        "de": "Feierabend hilft dem Menschen (DAT) im Alltag.",
-        "en": "Feierabend helps people in everyday life."
+        "de": "Nach dem Feierabend (DAT) gehe ich ins Fitnessstudio (AKK).",
+        "en": "After work I go to the gym."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Feierabend (AKK) regelmäßig?",
-      "en": "Do you use Feierabend regularly?"
+      "de": "Wann hast du heute Feierabend?",
+      "en": "When do you finish work today?"
     }
   },
   {
-    "german": "Kollege",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Kollegen",
-    "english": "colleague",
-    "level": "A2",
-    "related": [
-      "die Kollegin",
-      "das Team"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Kollege (AKK) für den Alltag.",
-        "en": "I need Kollege for everyday life."
-      },
-      {
-        "de": "Kollege hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kollege helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Kollege (AKK) regelmäßig?",
-      "en": "Do you use Kollege regularly?"
-    }
-  },
-  {
-    "german": "Kollegin",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Kolleginnen",
-    "english": "female colleague",
-    "level": "A2",
-    "related": [
-      "der Kollege",
-      "zusammenarbeiten"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Kollegin (AKK) für den Alltag.",
-        "en": "I need Kollegin for everyday life."
-      },
-      {
-        "de": "Kollegin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kollegin helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Kollegin (AKK) regelmäßig?",
-      "en": "Do you use Kollegin regularly?"
-    }
-  },
-  {
-    "german": "Chef",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Chefs",
-    "english": "boss",
-    "level": "A2",
-    "related": [
-      "die Chefin",
-      "führen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Chef (AKK) für den Alltag.",
-        "en": "I need Chef for everyday life."
-      },
-      {
-        "de": "Chef hilft dem Menschen (DAT) im Alltag.",
-        "en": "Chef helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Chef (AKK) regelmäßig?",
-      "en": "Do you use Chef regularly?"
-    }
-  },
-  {
-    "german": "Chefin",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Chefinnen",
-    "english": "female boss",
-    "level": "A2",
-    "related": [
-      "der Chef",
-      "leiten"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Chefin (AKK) für den Alltag.",
-        "en": "I need Chefin for everyday life."
-      },
-      {
-        "de": "Chefin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Chefin helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Chefin (AKK) regelmäßig?",
-      "en": "Do you use Chefin regularly?"
-    }
-  },
-  {
-    "german": "Ausbildung",
+    "german": "die Ausbildung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Ausbildungen",
@@ -11613,25 +11079,26 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Beruf",
-      "lernen"
+      "lernen",
+      "ausbilden (to train)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Ausbildung (AKK) für den Alltag.",
-        "en": "I need Ausbildung for everyday life."
+        "de": "Sie macht eine Ausbildung (AKK) als Krankenpflegerin.",
+        "en": "She's training as a nurse."
       },
       {
-        "de": "Ausbildung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ausbildung helps people in everyday life."
+        "de": "Die Ausbildung (NOM) dauert drei Jahre.",
+        "en": "The training takes three years."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Ausbildung (AKK) regelmäßig?",
-      "en": "Do you use Ausbildung regularly?"
+      "de": "Welche Ausbildung hast du gemacht?",
+      "en": "What training did you do?"
     }
   },
   {
-    "german": "Berufserfahrung",
+    "german": "die Berufserfahrung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Berufserfahrungen",
@@ -11643,47 +11110,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Berufserfahrung (AKK) für den Alltag.",
-        "en": "I need Berufserfahrung for everyday life."
+        "de": "Ich habe fünf Jahre Berufserfahrung im Verkauf (DAT).",
+        "en": "I have five years of professional experience in sales."
       },
       {
-        "de": "Berufserfahrung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Berufserfahrung helps people in everyday life."
+        "de": "Für die Stelle (AKK) braucht man Berufserfahrung.",
+        "en": "You need professional experience for the job."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Berufserfahrung (AKK) regelmäßig?",
-      "en": "Do you use Berufserfahrung regularly?"
+      "de": "Wie viel Berufserfahrung hast du?",
+      "en": "How much professional experience do you have?"
     }
   },
   {
-    "german": "Gehalt",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Gehälter",
-    "english": "salary",
-    "level": "A2",
-    "related": [
-      "verdienen",
-      "das Geld"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Gehalt (AKK) für den Alltag.",
-        "en": "I need Gehalt for everyday life."
-      },
-      {
-        "de": "Gehalt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gehalt helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Gehalt (AKK) regelmäßig?",
-      "en": "Do you use Gehalt regularly?"
-    }
-  },
-  {
-    "german": "Urlaubstag",
+    "german": "der Urlaubstag",
     "wordType": "noun",
     "article": "der",
     "plural": "die Urlaubstage",
@@ -11695,21 +11136,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Urlaubstag (AKK) für den Alltag.",
-        "en": "I need Urlaubstag for everyday life."
+        "de": "Ich habe noch fünf Urlaubstage (AKK) in diesem Jahr (DAT).",
+        "en": "I have five days off left this year."
       },
       {
-        "de": "Urlaubstag hilft dem Menschen (DAT) im Alltag.",
-        "en": "Urlaubstag helps people in everyday life."
+        "de": "Am Freitag (DAT) nehme ich einen Urlaubstag (AKK).",
+        "en": "I'm taking a day off on Friday."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Urlaubstag (AKK) regelmäßig?",
-      "en": "Do you use Urlaubstag regularly?"
+      "de": "Wie viele Urlaubstage hast du im Jahr?",
+      "en": "How many days off do you have a year?"
     }
   },
   {
-    "german": "Schicht",
+    "german": "die Schicht",
     "wordType": "noun",
     "article": "die",
     "plural": "die Schichten",
@@ -11721,69 +11162,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schicht (AKK) für den Alltag.",
-        "en": "I need Schicht for everyday life."
+        "de": "Diese Woche arbeite ich in der Nachtschicht (DAT).",
+        "en": "This week I'm working the night shift."
       },
       {
-        "de": "Schicht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schicht helps people in everyday life."
+        "de": "Die Schicht (NOM) beginnt um sechs Uhr.",
+        "en": "The shift starts at six o'clock."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schicht (AKK) regelmäßig?",
-      "en": "Do you use Schicht regularly?"
-    }
-  },
-  {
-    "german": "Pause",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Pausen",
-    "english": "break",
-    "level": "A2",
-    "related": [
-      "sich erholen",
-      "die Arbeit"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Pause (AKK) für den Alltag.",
-        "en": "I need Pause for everyday life."
-      },
-      {
-        "de": "Pause hilft dem Menschen (DAT) im Alltag.",
-        "en": "Pause helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Pause (AKK) regelmäßig?",
-      "en": "Do you use Pause regularly?"
-    }
-  },
-  {
-    "german": "aufhören",
-    "wordType": "verb",
-    "article": "",
-    "plural": "",
-    "english": "to stop/quit",
-    "level": "A2",
-    "related": [
-      "der Vertrag",
-      "die Kündigung"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich möchte aufhören heute üben (AKK).",
-        "en": "I would like to practise aufhören today."
-      },
-      {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Kannst du aufhören heute (AKK) erklären?",
-      "en": "Can you explain aufhören today?"
+      "de": "Arbeitest du lieber die Früh- oder die Spätschicht?",
+      "en": "Do you prefer the early or the late shift?"
     }
   },
   {
@@ -11799,99 +11188,79 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte verdienen heute üben (AKK).",
-        "en": "I would like to practise verdienen today."
+        "de": "Sie verdient 2.500 Euro im Monat (DAT).",
+        "en": "She earns 2,500 euros a month."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Als Student verdiene ich Geld (AKK) im Café (DAT).",
+        "en": "As a student I earn money in a café."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du verdienen heute (AKK) erklären?",
-      "en": "Can you explain verdienen today?"
+      "de": "Wie viel verdient man als Krankenpfleger?",
+      "en": "How much does a nurse earn?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verdient"
     }
   },
   {
     "german": "zuverlässig",
     "wordType": "adjective",
-    "article": "",
-    "plural": "",
+    "article": null,
+    "plural": null,
     "english": "reliable",
     "level": "A2",
     "related": [
-      "pünktlich",
+      "die Zuverlässigkeit (reliability)",
+      "pünktlich (punctual)",
       "die Verantwortung"
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders zuverlässig (NOM).",
-        "en": "That is particularly zuverlässig."
+        "de": "Er ist ein sehr zuverlässiger Kollege.",
+        "en": "He is a very reliable colleague."
       },
       {
-        "de": "Viele Menschen finden diese Idee zuverlässig (AKK).",
-        "en": "Many people find this idea zuverlässig."
+        "de": "Sie suchen eine zuverlässige Babysitterin (AKK) für ihre Kinder (AKK).",
+        "en": "They are looking for a reliable babysitter for their children."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das zuverlässig (NOM)?",
-      "en": "Do you find that zuverlässig?"
+      "de": "Würdest du dich (AKK) selbst als zuverlässig bezeichnen?",
+      "en": "Would you describe yourself as reliable?"
     }
   },
   {
     "german": "selbstständig",
     "wordType": "adjective",
-    "article": "",
-    "plural": "",
-    "english": "independent/self-employed",
+    "article": null,
+    "plural": null,
+    "english": "independent / self-employed",
     "level": "A2",
     "related": [
-      "der Beruf",
-      "entscheiden"
+      "die Selbstständigkeit (independence)",
+      "unabhängig (independent)",
+      "der Beruf"
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders selbstständig (NOM).",
-        "en": "That is particularly selbstständig."
+        "de": "Seit drei Jahren (DAT) arbeitet er selbstständig als Fotograf.",
+        "en": "He has been working independently as a photographer for three years."
       },
       {
-        "de": "Viele Menschen finden diese Idee selbstständig (AKK).",
-        "en": "Many people find this idea selbstständig."
+        "de": "Die Kinder sollten lernen, selbstständig Entscheidungen (AKK) zu treffen.",
+        "en": "Children should learn to make decisions independently."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das selbstständig (NOM)?",
-      "en": "Do you find that selbstständig?"
+      "de": "Könntest du dir (DAT) vorstellen, selbstständig zu arbeiten?",
+      "en": "Could you imagine working independently/self-employed?"
     }
   },
   {
-    "german": "Fahrkarte",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Fahrkarten",
-    "english": "ticket",
-    "level": "A2",
-    "related": [
-      "der Fahrplan",
-      "kaufen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Fahrkarte (AKK) für den Alltag.",
-        "en": "I need Fahrkarte for everyday life."
-      },
-      {
-        "de": "Fahrkarte hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fahrkarte helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Fahrkarte (AKK) regelmäßig?",
-      "en": "Do you use Fahrkarte regularly?"
-    }
-  },
-  {
-    "german": "Fahrplan",
+    "german": "der Fahrplan",
     "wordType": "noun",
     "article": "der",
     "plural": "die Fahrpläne",
@@ -11903,47 +11272,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Fahrplan (AKK) für den Alltag.",
-        "en": "I need Fahrplan for everyday life."
+        "de": "Laut Fahrplan (DAT) kommt der Bus um 8:15 Uhr.",
+        "en": "According to the timetable the bus comes at 8:15."
       },
       {
-        "de": "Fahrplan hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fahrplan helps people in everyday life."
+        "de": "Ich schaue in der App auf den Fahrplan (AKK).",
+        "en": "I check the timetable in the app."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Fahrplan (AKK) regelmäßig?",
-      "en": "Do you use Fahrplan regularly?"
+      "de": "Wo finde ich den Fahrplan?",
+      "en": "Where can I find the timetable?"
     }
   },
   {
-    "german": "Haltestelle",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Haltestellen",
-    "english": "stop",
-    "level": "A2",
-    "related": [
-      "der Bus",
-      "warten"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Haltestelle (AKK) für den Alltag.",
-        "en": "I need Haltestelle for everyday life."
-      },
-      {
-        "de": "Haltestelle hilft dem Menschen (DAT) im Alltag.",
-        "en": "Haltestelle helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Haltestelle (AKK) regelmäßig?",
-      "en": "Do you use Haltestelle regularly?"
-    }
-  },
-  {
-    "german": "Fahrzeugwechsel",
+    "german": "der Fahrzeugwechsel",
     "wordType": "noun",
     "article": "der",
     "plural": "die Fahrzeugwechsel",
@@ -11955,21 +11298,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Fahrzeugwechsel (AKK) für den Alltag.",
-        "en": "I need Fahrzeugwechsel for everyday life."
+        "de": "In Mannheim gibt es einen Fahrzeugwechsel.",
+        "en": "There is a change of vehicle in Mannheim."
       },
       {
-        "de": "Fahrzeugwechsel hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fahrzeugwechsel helps people in everyday life."
+        "de": "Wegen eines Fahrzeugwechsels (GEN) müssen alle Fahrgäste umsteigen.",
+        "en": "Because of a change of vehicle all passengers have to change."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Fahrzeugwechsel (AKK) regelmäßig?",
-      "en": "Do you use Fahrzeugwechsel regularly?"
+      "de": "Gibt es auf der Strecke einen Fahrzeugwechsel?",
+      "en": "Is there a change of vehicle on the route?"
     }
   },
   {
-    "german": "Verspätung",
+    "german": "die Verspätung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Verspätungen",
@@ -11977,25 +11320,26 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Zug",
-      "pünktlich"
+      "pünktlich",
+      "sich verspäten (to be late)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Verspätung (AKK) für den Alltag.",
-        "en": "I need Verspätung for everyday life."
+        "de": "Der Zug hat 20 Minuten Verspätung.",
+        "en": "The train is 20 minutes late."
       },
       {
-        "de": "Verspätung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Verspätung helps people in everyday life."
+        "de": "Entschuldigen Sie bitte die Verspätung (AKK).",
+        "en": "Please excuse the delay."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Verspätung (AKK) regelmäßig?",
-      "en": "Do you use Verspätung regularly?"
+      "de": "Hat dein Flug Verspätung?",
+      "en": "Is your flight delayed?"
     }
   },
   {
-    "german": "Abfahrt",
+    "german": "die Abfahrt",
     "wordType": "noun",
     "article": "die",
     "plural": "die Abfahrten",
@@ -12007,21 +11351,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Abfahrt (AKK) für den Alltag.",
-        "en": "I need Abfahrt for everyday life."
+        "de": "Die Abfahrt (NOM) ist um 9:30 Uhr.",
+        "en": "Departure is at 9:30."
       },
       {
-        "de": "Abfahrt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Abfahrt helps people in everyday life."
+        "de": "Bitte seien Sie zehn Minuten vor der Abfahrt (DAT) da.",
+        "en": "Please be there ten minutes before departure."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Abfahrt (AKK) regelmäßig?",
-      "en": "Do you use Abfahrt regularly?"
+      "de": "Wann ist die Abfahrt?",
+      "en": "When is the departure?"
     }
   },
   {
-    "german": "Ankunft",
+    "german": "die Ankunft",
     "wordType": "noun",
     "article": "die",
     "plural": "die Ankünfte",
@@ -12033,21 +11377,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Ankunft (AKK) für den Alltag.",
-        "en": "I need Ankunft for everyday life."
+        "de": "Die Ankunft (NOM) in Berlin ist um 14 Uhr.",
+        "en": "Arrival in Berlin is at 2 p.m."
       },
       {
-        "de": "Ankunft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ankunft helps people in everyday life."
+        "de": "Nach der Ankunft (DAT) fahren wir direkt ins Hotel (AKK).",
+        "en": "After arrival we'll go straight to the hotel."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Ankunft (AKK) regelmäßig?",
-      "en": "Do you use Ankunft regularly?"
+      "de": "Wann ist die Ankunft in München?",
+      "en": "When is the arrival in Munich?"
     }
   },
   {
-    "german": "Gepäckstück",
+    "german": "das Gepäckstück",
     "wordType": "noun",
     "article": "das",
     "plural": "die Gepäckstücke",
@@ -12059,47 +11403,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gepäckstück (AKK) für den Alltag.",
-        "en": "I need Gepäckstück for everyday life."
+        "de": "Jeder Fluggast darf ein Gepäckstück (AKK) mitnehmen.",
+        "en": "Each passenger may take one piece of luggage."
       },
       {
-        "de": "Gepäckstück hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gepäckstück helps people in everyday life."
+        "de": "Ein Gepäckstück (NOM) ist leider nicht angekommen.",
+        "en": "Unfortunately one piece of luggage didn't arrive."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gepäckstück (AKK) regelmäßig?",
-      "en": "Do you use Gepäckstück regularly?"
+      "de": "Wie viele Gepäckstücke hast du?",
+      "en": "How many pieces of luggage do you have?"
     }
   },
   {
-    "german": "Rucksack",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Rucksäcke",
-    "english": "backpack",
-    "level": "A2",
-    "related": [
-      "wandern",
-      "das Gepäck"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Rucksack (AKK) für den Alltag.",
-        "en": "I need Rucksack for everyday life."
-      },
-      {
-        "de": "Rucksack hilft dem Menschen (DAT) im Alltag.",
-        "en": "Rucksack helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Rucksack (AKK) regelmäßig?",
-      "en": "Do you use Rucksack regularly?"
-    }
-  },
-  {
-    "german": "Reiseführer",
+    "german": "der Reiseführer",
     "wordType": "noun",
     "article": "der",
     "plural": "die Reiseführer",
@@ -12111,47 +11429,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Reiseführer (AKK) für den Alltag.",
-        "en": "I need Reiseführer for everyday life."
+        "de": "Im Reiseführer (DAT) stehen gute Restaurants.",
+        "en": "The guidebook lists good restaurants."
       },
       {
-        "de": "Reiseführer hilft dem Menschen (DAT) im Alltag.",
-        "en": "Reiseführer helps people in everyday life."
+        "de": "Der Reiseführer (NOM) erklärt uns die Geschichte der Stadt (GEN).",
+        "en": "The tour guide explains the history of the city to us."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Reiseführer (AKK) regelmäßig?",
-      "en": "Do you use Reiseführer regularly?"
+      "de": "Hast du einen Reiseführer für Wien?",
+      "en": "Do you have a guidebook for Vienna?"
     }
   },
   {
-    "german": "Sehenswürdigkeit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Sehenswürdigkeiten",
-    "english": "sight",
-    "level": "A2",
-    "related": [
-      "besichtigen",
-      "das Museum"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Sehenswürdigkeit (AKK) für den Alltag.",
-        "en": "I need Sehenswürdigkeit for everyday life."
-      },
-      {
-        "de": "Sehenswürdigkeit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Sehenswürdigkeit helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Sehenswürdigkeit (AKK) regelmäßig?",
-      "en": "Do you use Sehenswürdigkeit regularly?"
-    }
-  },
-  {
-    "german": "Unterkunft",
+    "german": "die Unterkunft",
     "wordType": "noun",
     "article": "die",
     "plural": "die Unterkünfte",
@@ -12163,21 +11455,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Unterkunft (AKK) für den Alltag.",
-        "en": "I need Unterkunft for everyday life."
+        "de": "Wir suchen eine günstige Unterkunft (AKK) in Hamburg.",
+        "en": "We're looking for cheap accommodation in Hamburg."
       },
       {
-        "de": "Unterkunft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Unterkunft helps people in everyday life."
+        "de": "Die Unterkunft (NOM) war sauber und ruhig.",
+        "en": "The accommodation was clean and quiet."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Unterkunft (AKK) regelmäßig?",
-      "en": "Do you use Unterkunft regularly?"
+      "de": "Hast du schon eine Unterkunft gebucht?",
+      "en": "Have you booked accommodation yet?"
     }
   },
   {
-    "german": "Reisebüro",
+    "german": "das Reisebüro",
     "wordType": "noun",
     "article": "das",
     "plural": "die Reisebüros",
@@ -12189,47 +11481,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Reisebüro (AKK) für den Alltag.",
-        "en": "I need Reisebüro for everyday life."
+        "de": "Wir buchen die Reise (AKK) im Reisebüro (DAT).",
+        "en": "We're booking the trip at the travel agency."
       },
       {
-        "de": "Reisebüro hilft dem Menschen (DAT) im Alltag.",
-        "en": "Reisebüro helps people in everyday life."
+        "de": "Das Reisebüro (NOM) hat ein gutes Angebot (AKK).",
+        "en": "The travel agency has a good offer."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Reisebüro (AKK) regelmäßig?",
-      "en": "Do you use Reisebüro regularly?"
+      "de": "Buchst du online oder im Reisebüro?",
+      "en": "Do you book online or at a travel agency?"
     }
   },
   {
-    "german": "Fähre",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Fähren",
-    "english": "ferry",
-    "level": "A2",
-    "related": [
-      "das Schiff",
-      "übersetzen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Fähre (AKK) für den Alltag.",
-        "en": "I need Fähre for everyday life."
-      },
-      {
-        "de": "Fähre hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fähre helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Fähre (AKK) regelmäßig?",
-      "en": "Do you use Fähre regularly?"
-    }
-  },
-  {
-    "german": "Bahnsteig",
+    "german": "der Bahnsteig",
     "wordType": "noun",
     "article": "der",
     "plural": "die Bahnsteige",
@@ -12241,21 +11507,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Bahnsteig (AKK) für den Alltag.",
-        "en": "I need Bahnsteig for everyday life."
+        "de": "Der Zug fährt heute vom Bahnsteig 3 ab.",
+        "en": "Today the train departs from platform 3."
       },
       {
-        "de": "Bahnsteig hilft dem Menschen (DAT) im Alltag.",
-        "en": "Bahnsteig helps people in everyday life."
+        "de": "Ich warte auf dem Bahnsteig (DAT) auf dich (AKK).",
+        "en": "I'll wait for you on the platform."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Bahnsteig (AKK) regelmäßig?",
-      "en": "Do you use Bahnsteig regularly?"
+      "de": "Auf welchem Bahnsteig kommt der Zug an?",
+      "en": "Which platform does the train arrive at?"
     }
   },
   {
-    "german": "Autobahn",
+    "german": "die Autobahn",
     "wordType": "noun",
     "article": "die",
     "plural": "die Autobahnen",
@@ -12267,17 +11533,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Autobahn (AKK) für den Alltag.",
-        "en": "I need Autobahn for everyday life."
+        "de": "Auf der Autobahn (DAT) gibt es oft Stau.",
+        "en": "There are often traffic jams on the motorway."
       },
       {
-        "de": "Autobahn hilft dem Menschen (DAT) im Alltag.",
-        "en": "Autobahn helps people in everyday life."
+        "de": "Wir fahren über die Autobahn (AKK) nach Köln.",
+        "en": "We're taking the motorway to Cologne."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Autobahn (AKK) regelmäßig?",
-      "en": "Do you use Autobahn regularly?"
+      "de": "Fährst du gern auf der Autobahn?",
+      "en": "Do you like driving on the motorway?"
     }
   },
   {
@@ -12293,43 +11559,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte abfahren heute üben (AKK).",
-        "en": "I would like to practise abfahren today."
+        "de": "Der Zug fährt um 7:45 Uhr von Gleis 3 ab.",
+        "en": "The train departs from platform 3 at 7:45."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Wir sind pünktlich in Berlin (DAT) abgefahren.",
+        "en": "We departed from Berlin on time."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du abfahren heute (AKK) erklären?",
-      "en": "Can you explain abfahren today?"
-    }
-  },
-  {
-    "german": "ankommen",
-    "wordType": "verb",
-    "article": "",
-    "plural": "",
-    "english": "to arrive",
-    "level": "A2",
-    "related": [
-      "die Ankunft",
-      "der Bahnhof"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich möchte ankommen heute üben (AKK).",
-        "en": "I would like to practise ankommen today."
-      },
-      {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Kannst du ankommen heute (AKK) erklären?",
-      "en": "Can you explain ankommen today?"
+      "de": "Wann fährt der Bus ab?",
+      "en": "When does the bus leave?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "abgefahren"
     }
   },
   {
@@ -12345,17 +11589,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders geräumig (NOM).",
-        "en": "That is particularly geräumig."
+        "de": "Die Wohnung ist hell und geräumig.",
+        "en": "The flat is bright and spacious."
       },
       {
-        "de": "Viele Menschen finden diese Idee geräumig (AKK).",
-        "en": "Many people find this idea geräumig."
+        "de": "Wir suchen ein geräumiges Auto (AKK) für die Familie (AKK).",
+        "en": "We're looking for a spacious car for the family."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das geräumig (NOM)?",
-      "en": "Do you find that geräumig?"
+      "de": "Ist dein Zimmer geräumig?",
+      "en": "Is your room spacious?"
     }
   },
   {
@@ -12371,47 +11615,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders direkt (NOM).",
-        "en": "That is particularly direkt."
+        "de": "Gibt es eine direkte Verbindung (AKK) nach München?",
+        "en": "Is there a direct connection to Munich?"
       },
       {
-        "de": "Viele Menschen finden diese Idee direkt (AKK).",
-        "en": "Many people find this idea direkt."
+        "de": "Das Hotel liegt direkt am Bahnhof (DAT).",
+        "en": "The hotel is right by the station."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das direkt (NOM)?",
-      "en": "Do you find that direkt?"
+      "de": "Fährt der Bus direkt zum Flughafen?",
+      "en": "Does the bus go directly to the airport?"
     }
   },
   {
-    "german": "Speisekarte",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Speisekarten",
-    "english": "menu",
-    "level": "A2",
-    "related": [
-      "bestellen",
-      "das Gericht"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Speisekarte (AKK) für den Alltag.",
-        "en": "I need Speisekarte for everyday life."
-      },
-      {
-        "de": "Speisekarte hilft dem Menschen (DAT) im Alltag.",
-        "en": "Speisekarte helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Speisekarte (AKK) regelmäßig?",
-      "en": "Do you use Speisekarte regularly?"
-    }
-  },
-  {
-    "german": "Gericht",
+    "german": "das Gericht",
     "wordType": "noun",
     "article": "das",
     "plural": "die Gerichte",
@@ -12423,21 +11641,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gericht (AKK) für den Alltag.",
-        "en": "I need Gericht for everyday life."
+        "de": "Das Gericht (NOM) des Tages ist Gulasch mit Nudeln.",
+        "en": "The dish of the day is goulash with pasta."
       },
       {
-        "de": "Gericht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gericht helps people in everyday life."
+        "de": "Ich koche heute ein Gericht (AKK) aus meiner Heimat (DAT).",
+        "en": "Today I'm cooking a dish from my home country."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gericht (AKK) regelmäßig?",
-      "en": "Do you use Gericht regularly?"
+      "de": "Was ist dein Lieblingsgericht?",
+      "en": "What's your favourite dish?"
     }
   },
   {
-    "german": "Vorspeise",
+    "german": "die Vorspeise",
     "wordType": "noun",
     "article": "die",
     "plural": "die Vorspeisen",
@@ -12449,21 +11667,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Vorspeise (AKK) für den Alltag.",
-        "en": "I need Vorspeise for everyday life."
+        "de": "Als Vorspeise (AKK) nehme ich eine Suppe.",
+        "en": "As a starter I'll have a soup."
       },
       {
-        "de": "Vorspeise hilft dem Menschen (DAT) im Alltag.",
-        "en": "Vorspeise helps people in everyday life."
+        "de": "Die Vorspeise (NOM) war sehr lecker.",
+        "en": "The starter was very tasty."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Vorspeise (AKK) regelmäßig?",
-      "en": "Do you use Vorspeise regularly?"
+      "de": "Möchten Sie eine Vorspeise?",
+      "en": "Would you like a starter?"
     }
   },
   {
-    "german": "Hauptgericht",
+    "german": "das Hauptgericht",
     "wordType": "noun",
     "article": "das",
     "plural": "die Hauptgerichte",
@@ -12475,21 +11693,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Hauptgericht (AKK) für den Alltag.",
-        "en": "I need Hauptgericht for everyday life."
+        "de": "Als Hauptgericht (AKK) empfehle ich den Fisch (AKK).",
+        "en": "For the main course I recommend the fish."
       },
       {
-        "de": "Hauptgericht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Hauptgericht helps people in everyday life."
+        "de": "Das Hauptgericht (NOM) kostet 18 Euro.",
+        "en": "The main course costs 18 euros."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Hauptgericht (AKK) regelmäßig?",
-      "en": "Do you use Hauptgericht regularly?"
+      "de": "Welches Hauptgericht nimmst du?",
+      "en": "Which main course are you having?"
     }
   },
   {
-    "german": "Nachspeise",
+    "german": "die Nachspeise",
     "wordType": "noun",
     "article": "die",
     "plural": "die Nachspeisen",
@@ -12501,99 +11719,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Nachspeise (AKK) für den Alltag.",
-        "en": "I need Nachspeise for everyday life."
+        "de": "Zur Nachspeise (DAT) gibt es Apfelstrudel.",
+        "en": "For dessert there is apple strudel."
       },
       {
-        "de": "Nachspeise hilft dem Menschen (DAT) im Alltag.",
-        "en": "Nachspeise helps people in everyday life."
+        "de": "Ich bin satt, ich nehme keine Nachspeise (AKK).",
+        "en": "I'm full, I won't have dessert."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Nachspeise (AKK) regelmäßig?",
-      "en": "Do you use Nachspeise regularly?"
+      "de": "Was gibt es als Nachspeise?",
+      "en": "What is there for dessert?"
     }
   },
   {
-    "german": "Rechnung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Rechnungen",
-    "english": "bill",
-    "level": "A2",
-    "related": [
-      "bezahlen",
-      "das Restaurant"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Rechnung (AKK) für den Alltag.",
-        "en": "I need Rechnung for everyday life."
-      },
-      {
-        "de": "Rechnung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Rechnung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Rechnung (AKK) regelmäßig?",
-      "en": "Do you use Rechnung regularly?"
-    }
-  },
-  {
-    "german": "Trinkgeld",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Trinkgelder",
-    "english": "tip",
-    "level": "A2",
-    "related": [
-      "die Rechnung",
-      "geben"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Trinkgeld (AKK) für den Alltag.",
-        "en": "I need Trinkgeld for everyday life."
-      },
-      {
-        "de": "Trinkgeld hilft dem Menschen (DAT) im Alltag.",
-        "en": "Trinkgeld helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Trinkgeld (AKK) regelmäßig?",
-      "en": "Do you use Trinkgeld regularly?"
-    }
-  },
-  {
-    "german": "Kellner",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Kellner",
-    "english": "waiter",
-    "level": "A2",
-    "related": [
-      "das Restaurant",
-      "bedienen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Kellner (AKK) für den Alltag.",
-        "en": "I need Kellner for everyday life."
-      },
-      {
-        "de": "Kellner hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kellner helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Kellner (AKK) regelmäßig?",
-      "en": "Do you use Kellner regularly?"
-    }
-  },
-  {
-    "german": "Kellnerin",
+    "german": "die Kellnerin",
     "wordType": "noun",
     "article": "die",
     "plural": "die Kellnerinnen",
@@ -12605,21 +11745,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Kellnerin (AKK) für den Alltag.",
-        "en": "I need Kellnerin for everyday life."
+        "de": "Die Kellnerin (NOM) empfiehlt uns den Wein (AKK).",
+        "en": "The waitress recommends the wine to us."
       },
       {
-        "de": "Kellnerin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kellnerin helps people in everyday life."
+        "de": "Ich frage die Kellnerin (AKK) nach der Rechnung (DAT).",
+        "en": "I ask the waitress for the bill."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Kellnerin (AKK) regelmäßig?",
-      "en": "Do you use Kellnerin regularly?"
+      "de": "Ist die Kellnerin freundlich?",
+      "en": "Is the waitress friendly?"
     }
   },
   {
-    "german": "Zutat",
+    "german": "die Zutat",
     "wordType": "noun",
     "article": "die",
     "plural": "die Zutaten",
@@ -12631,21 +11771,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Zutat (AKK) für den Alltag.",
-        "en": "I need Zutat for everyday life."
+        "de": "Für den Kuchen (AKK) brauchen wir nur fünf Zutaten.",
+        "en": "We only need five ingredients for the cake."
       },
       {
-        "de": "Zutat hilft dem Menschen (DAT) im Alltag.",
-        "en": "Zutat helps people in everyday life."
+        "de": "Die wichtigste Zutat (NOM) ist frisches Gemüse.",
+        "en": "The most important ingredient is fresh vegetables."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Zutat (AKK) regelmäßig?",
-      "en": "Do you use Zutat regularly?"
+      "de": "Welche Zutaten brauchst du für die Suppe?",
+      "en": "What ingredients do you need for the soup?"
     }
   },
   {
-    "german": "Kochanleitung",
+    "german": "die Kochanleitung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Kochanleitungen",
@@ -12657,21 +11797,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Kochanleitung (AKK) für den Alltag.",
-        "en": "I need Kochanleitung for everyday life."
+        "de": "Lies zuerst die Kochanleitung (AKK) auf der Packung (DAT).",
+        "en": "First read the cooking instructions on the packet."
       },
       {
-        "de": "Kochanleitung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kochanleitung helps people in everyday life."
+        "de": "Laut Kochanleitung (DAT) kochen die Nudeln zehn Minuten.",
+        "en": "According to the instructions the pasta cooks for ten minutes."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Kochanleitung (AKK) regelmäßig?",
-      "en": "Do you use Kochanleitung regularly?"
+      "de": "Folgst du immer der Kochanleitung?",
+      "en": "Do you always follow the cooking instructions?"
     }
   },
   {
-    "german": "Geschmack",
+    "german": "der Geschmack",
     "wordType": "noun",
     "article": "der",
     "plural": "die Geschmäcker",
@@ -12683,21 +11823,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Geschmack (AKK) für den Alltag.",
-        "en": "I need Geschmack for everyday life."
+        "de": "Die Suppe hat einen intensiven Geschmack (AKK).",
+        "en": "The soup has an intense taste."
       },
       {
-        "de": "Geschmack hilft dem Menschen (DAT) im Alltag.",
-        "en": "Geschmack helps people in everyday life."
+        "de": "Über Geschmack kann man nicht streiten.",
+        "en": "There's no accounting for taste."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Geschmack (AKK) regelmäßig?",
-      "en": "Do you use Geschmack regularly?"
+      "de": "Ist das Kleid nach deinem Geschmack?",
+      "en": "Is the dress to your taste?"
     }
   },
   {
-    "german": "Getränk",
+    "german": "das Getränk",
     "wordType": "noun",
     "article": "das",
     "plural": "die Getränke",
@@ -12709,21 +11849,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Getränk (AKK) für den Alltag.",
-        "en": "I need Getränk for everyday life."
+        "de": "Was möchten Sie als Getränk (AKK)?",
+        "en": "What would you like to drink?"
       },
       {
-        "de": "Getränk hilft dem Menschen (DAT) im Alltag.",
-        "en": "Getränk helps people in everyday life."
+        "de": "Die Getränke (NOM) stehen im Kühlschrank (DAT).",
+        "en": "The drinks are in the fridge."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Getränk (AKK) regelmäßig?",
-      "en": "Do you use Getränk regularly?"
+      "de": "Welches Getränk magst du am liebsten?",
+      "en": "Which drink do you like best?"
     }
   },
   {
-    "german": "Flasche",
+    "german": "die Flasche",
     "wordType": "noun",
     "article": "die",
     "plural": "die Flaschen",
@@ -12735,21 +11875,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Flasche (AKK) für den Alltag.",
-        "en": "I need Flasche for everyday life."
+        "de": "Ich kaufe eine Flasche (AKK) Wasser.",
+        "en": "I'm buying a bottle of water."
       },
       {
-        "de": "Flasche hilft dem Menschen (DAT) im Alltag.",
-        "en": "Flasche helps people in everyday life."
+        "de": "Bring die leeren Flaschen (AKK) zum Supermarkt (DAT) zurück.",
+        "en": "Take the empty bottles back to the supermarket."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Flasche (AKK) regelmäßig?",
-      "en": "Do you use Flasche regularly?"
+      "de": "Wie viel kostet eine Flasche Wein?",
+      "en": "How much does a bottle of wine cost?"
     }
   },
   {
-    "german": "Serviette",
+    "german": "die Serviette",
     "wordType": "noun",
     "article": "die",
     "plural": "die Servietten",
@@ -12761,69 +11901,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Serviette (AKK) für den Alltag.",
-        "en": "I need Serviette for everyday life."
+        "de": "Kann ich bitte eine Serviette (AKK) haben?",
+        "en": "Can I have a napkin, please?"
       },
       {
-        "de": "Serviette hilft dem Menschen (DAT) im Alltag.",
-        "en": "Serviette helps people in everyday life."
+        "de": "Die Servietten (NOM) liegen neben den Tellern (DAT).",
+        "en": "The napkins are next to the plates."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Serviette (AKK) regelmäßig?",
-      "en": "Do you use Serviette regularly?"
-    }
-  },
-  {
-    "german": "Teller",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Teller",
-    "english": "plate",
-    "level": "A2",
-    "related": [
-      "das Besteck",
-      "essen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Teller (AKK) für den Alltag.",
-        "en": "I need Teller for everyday life."
-      },
-      {
-        "de": "Teller hilft dem Menschen (DAT) im Alltag.",
-        "en": "Teller helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Teller (AKK) regelmäßig?",
-      "en": "Do you use Teller regularly?"
-    }
-  },
-  {
-    "german": "Besteck",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Bestecke",
-    "english": "cutlery",
-    "level": "A2",
-    "related": [
-      "der Teller",
-      "schneiden"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Besteck (AKK) für den Alltag.",
-        "en": "I need Besteck for everyday life."
-      },
-      {
-        "de": "Besteck hilft dem Menschen (DAT) im Alltag.",
-        "en": "Besteck helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Besteck (AKK) regelmäßig?",
-      "en": "Do you use Besteck regularly?"
+      "de": "Brauchst du eine Serviette?",
+      "en": "Do you need a napkin?"
     }
   },
   {
@@ -12839,17 +11927,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte vorbestellen heute üben (AKK).",
-        "en": "I would like to practise vorbestellen today."
+        "de": "Ich möchte einen Tisch (AKK) für vier Personen vorbestellen.",
+        "en": "I'd like to reserve a table for four people."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Das Buch kann man schon jetzt vorbestellen.",
+        "en": "You can already pre-order the book."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du vorbestellen heute (AKK) erklären?",
-      "en": "Can you explain vorbestellen today?"
+      "de": "Muss man das Essen vorbestellen?",
+      "en": "Do you have to order the food in advance?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vorbestellt"
     }
   },
   {
@@ -12865,17 +11957,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders satt (NOM).",
-        "en": "That is particularly satt."
+        "de": "Danke, ich bin satt.",
+        "en": "Thanks, I'm full."
       },
       {
-        "de": "Viele Menschen finden diese Idee satt (AKK).",
-        "en": "Many people find this idea satt."
+        "de": "Nach der Pizza (DAT) waren alle satt.",
+        "en": "After the pizza everyone was full."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das satt (NOM)?",
-      "en": "Do you find that satt?"
+      "de": "Bist du schon satt?",
+      "en": "Are you full already?"
     }
   },
   {
@@ -12891,21 +11983,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders lecker (NOM).",
-        "en": "That is particularly lecker."
+        "de": "Die Suppe schmeckt sehr lecker!",
+        "en": "The soup tastes delicious!"
       },
       {
-        "de": "Viele Menschen finden diese Idee lecker (AKK).",
-        "en": "Many people find this idea lecker."
+        "de": "Meine Oma backt einen leckeren Kuchen (AKK).",
+        "en": "My grandma bakes a delicious cake."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das lecker (NOM)?",
-      "en": "Do you find that lecker?"
+      "de": "Was ist dein leckerstes Gericht?",
+      "en": "What's your tastiest dish?"
     }
   },
   {
-    "german": "Einkaufszentrum",
+    "german": "das Einkaufszentrum",
     "wordType": "noun",
     "article": "das",
     "plural": "die Einkaufszentren",
@@ -12917,47 +12009,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Einkaufszentrum (AKK) für den Alltag.",
-        "en": "I need Einkaufszentrum for everyday life."
+        "de": "Am Samstag gehen wir ins Einkaufszentrum (AKK).",
+        "en": "On Saturday we're going to the shopping centre."
       },
       {
-        "de": "Einkaufszentrum hilft dem Menschen (DAT) im Alltag.",
-        "en": "Einkaufszentrum helps people in everyday life."
+        "de": "Im Einkaufszentrum (DAT) gibt es über hundert Geschäfte.",
+        "en": "There are over a hundred shops in the shopping centre."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Einkaufszentrum (AKK) regelmäßig?",
-      "en": "Do you use Einkaufszentrum regularly?"
+      "de": "Wie komme ich zum Einkaufszentrum?",
+      "en": "How do I get to the shopping centre?"
     }
   },
   {
-    "german": "Kaufhaus",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Kaufhäuser",
-    "english": "department store",
-    "level": "A2",
-    "related": [
-      "einkaufen",
-      "die Abteilung"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Kaufhaus (AKK) für den Alltag.",
-        "en": "I need Kaufhaus for everyday life."
-      },
-      {
-        "de": "Kaufhaus hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kaufhaus helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Kaufhaus (AKK) regelmäßig?",
-      "en": "Do you use Kaufhaus regularly?"
-    }
-  },
-  {
-    "german": "Abteilung",
+    "german": "die Abteilung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Abteilungen",
@@ -12969,99 +12035,48 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Abteilung (AKK) für den Alltag.",
-        "en": "I need Abteilung for everyday life."
+        "de": "Die Abteilung (NOM) für Kinderkleidung ist im ersten Stock (DAT).",
+        "en": "The children's clothing department is on the first floor."
       },
       {
-        "de": "Abteilung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Abteilung helps people in everyday life."
+        "de": "Sie arbeitet in der Abteilung (DAT) für Marketing.",
+        "en": "She works in the marketing department."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Abteilung (AKK) regelmäßig?",
-      "en": "Do you use Abteilung regularly?"
+      "de": "In welcher Abteilung arbeitest du?",
+      "en": "Which department do you work in?"
     }
   },
   {
-    "german": "Kasse",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Kassen",
-    "english": "checkout/cash desk",
-    "level": "A2",
-    "related": [
-      "bezahlen",
-      "der Preis"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Kasse (AKK) für den Alltag.",
-        "en": "I need Kasse for everyday life."
-      },
-      {
-        "de": "Kasse hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kasse helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Kasse (AKK) regelmäßig?",
-      "en": "Do you use Kasse regularly?"
-    }
-  },
-  {
-    "german": "Quittung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Quittungen",
-    "english": "receipt",
-    "level": "A2",
-    "related": [
-      "die Kasse",
-      "zurückgeben"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Quittung (AKK) für den Alltag.",
-        "en": "I need Quittung for everyday life."
-      },
-      {
-        "de": "Quittung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Quittung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Quittung (AKK) regelmäßig?",
-      "en": "Do you use Quittung regularly?"
-    }
-  },
-  {
-    "german": "Rabatt",
+    "german": "der Rabatt",
     "wordType": "noun",
     "article": "der",
     "plural": "die Rabatte",
     "english": "discount",
     "level": "A2",
     "related": [
-      "billig",
-      "sparen"
+      "Preis (price)",
+      "billig (cheap)",
+      "kaufen (to buy)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Rabatt (AKK) für den Alltag.",
-        "en": "I need Rabatt for everyday life."
+        "de": "Heute gibt es zwanzig Prozent Rabatt (AKK).",
+        "en": "Today there is a twenty percent discount."
       },
       {
-        "de": "Rabatt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Rabatt helps people in everyday life."
+        "de": "Mit diesem Code (DAT) bekommst du einen Rabatt (AKK).",
+        "en": "With this code you get a discount."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Rabatt (AKK) regelmäßig?",
-      "en": "Do you use Rabatt regularly?"
+      "de": "Hast du schon einmal einen Rabatt (AKK) bekommen?",
+      "en": "Have you ever gotten a discount?"
     }
   },
   {
-    "german": "Angebot",
+    "german": "das Angebot",
     "wordType": "noun",
     "article": "das",
     "plural": "die Angebote",
@@ -13073,47 +12088,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Angebot (AKK) für den Alltag.",
-        "en": "I need Angebot for everyday life."
+        "de": "Die Äpfel sind diese Woche im Angebot (DAT).",
+        "en": "The apples are on special offer this week."
       },
       {
-        "de": "Angebot hilft dem Menschen (DAT) im Alltag.",
-        "en": "Angebot helps people in everyday life."
+        "de": "Ich habe ein gutes Angebot (AKK) im Internet (DAT) gefunden.",
+        "en": "I found a good offer online."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Angebot (AKK) regelmäßig?",
-      "en": "Do you use Angebot regularly?"
+      "de": "Gibt es heute ein Angebot?",
+      "en": "Is there a special offer today?"
     }
   },
   {
-    "german": "Größe",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Größen",
-    "english": "size",
-    "level": "A2",
-    "related": [
-      "passen",
-      "anprobieren"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Größe (AKK) für den Alltag.",
-        "en": "I need Größe for everyday life."
-      },
-      {
-        "de": "Größe hilft dem Menschen (DAT) im Alltag.",
-        "en": "Größe helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Größe (AKK) regelmäßig?",
-      "en": "Do you use Größe regularly?"
-    }
-  },
-  {
-    "german": "Umkleidekabine",
+    "german": "die Umkleidekabine",
     "wordType": "noun",
     "article": "die",
     "plural": "die Umkleidekabinen",
@@ -13125,21 +12114,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Umkleidekabine (AKK) für den Alltag.",
-        "en": "I need Umkleidekabine for everyday life."
+        "de": "Die Umkleidekabinen (NOM) sind hinten links.",
+        "en": "The changing rooms are at the back on the left."
       },
       {
-        "de": "Umkleidekabine hilft dem Menschen (DAT) im Alltag.",
-        "en": "Umkleidekabine helps people in everyday life."
+        "de": "Ich probiere den Pullover (AKK) in der Umkleidekabine (DAT) an.",
+        "en": "I'm trying on the sweater in the changing room."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Umkleidekabine (AKK) regelmäßig?",
-      "en": "Do you use Umkleidekabine regularly?"
+      "de": "Ist die Umkleidekabine frei?",
+      "en": "Is the changing room free?"
     }
   },
   {
-    "german": "Schaufenster",
+    "german": "das Schaufenster",
     "wordType": "noun",
     "article": "das",
     "plural": "die Schaufenster",
@@ -13151,47 +12140,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schaufenster (AKK) für den Alltag.",
-        "en": "I need Schaufenster for everyday life."
+        "de": "Im Schaufenster (DAT) hängt ein schönes Kleid.",
+        "en": "There's a nice dress in the shop window."
       },
       {
-        "de": "Schaufenster hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schaufenster helps people in everyday life."
+        "de": "Wir schauen uns die Schaufenster (AKK) an.",
+        "en": "We're looking at the shop windows."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schaufenster (AKK) regelmäßig?",
-      "en": "Do you use Schaufenster regularly?"
+      "de": "Hast du das Angebot im Schaufenster gesehen?",
+      "en": "Did you see the offer in the shop window?"
     }
   },
   {
-    "german": "Verkäufer",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Verkäufer",
-    "english": "salesperson",
-    "level": "A2",
-    "related": [
-      "die Kundin",
-      "beraten"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Verkäufer (AKK) für den Alltag.",
-        "en": "I need Verkäufer for everyday life."
-      },
-      {
-        "de": "Verkäufer hilft dem Menschen (DAT) im Alltag.",
-        "en": "Verkäufer helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Verkäufer (AKK) regelmäßig?",
-      "en": "Do you use Verkäufer regularly?"
-    }
-  },
-  {
-    "german": "Kundin",
+    "german": "die Kundin",
     "wordType": "noun",
     "article": "die",
     "plural": "die Kundinnen",
@@ -13203,47 +12166,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Kundin (AKK) für den Alltag.",
-        "en": "I need Kundin for everyday life."
+        "de": "Die Kundin (NOM) möchte die Schuhe (AKK) umtauschen.",
+        "en": "The customer wants to exchange the shoes."
       },
       {
-        "de": "Kundin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kundin helps people in everyday life."
+        "de": "Die Verkäuferin berät die Kundin (AKK).",
+        "en": "The saleswoman advises the customer."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Kundin (AKK) regelmäßig?",
-      "en": "Do you use Kundin regularly?"
+      "de": "Was möchte die Kundin kaufen?",
+      "en": "What does the customer want to buy?"
     }
   },
   {
-    "german": "Kunde",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Kunden",
-    "english": "customer",
-    "level": "A2",
-    "related": [
-      "die Verkäuferin",
-      "bezahlen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Kunde (AKK) für den Alltag.",
-        "en": "I need Kunde for everyday life."
-      },
-      {
-        "de": "Kunde hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kunde helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Kunde (AKK) regelmäßig?",
-      "en": "Do you use Kunde regularly?"
-    }
-  },
-  {
-    "german": "Marke",
+    "german": "die Marke",
     "wordType": "noun",
     "article": "die",
     "plural": "die Marken",
@@ -13255,21 +12192,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Marke (AKK) für den Alltag.",
-        "en": "I need Marke for everyday life."
+        "de": "Welche Marke (AKK) trinkst du am liebsten?",
+        "en": "Which brand do you like to drink most?"
       },
       {
-        "de": "Marke hilft dem Menschen (DAT) im Alltag.",
-        "en": "Marke helps people in everyday life."
+        "de": "Diese Marke (NOM) ist teuer, aber gut.",
+        "en": "This brand is expensive but good."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Marke (AKK) regelmäßig?",
-      "en": "Do you use Marke regularly?"
+      "de": "Kaufst du lieber Marken oder günstige Produkte?",
+      "en": "Do you prefer buying brands or cheap products?"
     }
   },
   {
-    "german": "Produkt",
+    "german": "das Produkt",
     "wordType": "noun",
     "article": "das",
     "plural": "die Produkte",
@@ -13281,21 +12218,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Produkt (AKK) für den Alltag.",
-        "en": "I need Produkt for everyday life."
+        "de": "Das Produkt (NOM) ist neu auf dem Markt (DAT).",
+        "en": "The product is new on the market."
       },
       {
-        "de": "Produkt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Produkt helps people in everyday life."
+        "de": "Wir verkaufen nur regionale Produkte (AKK).",
+        "en": "We only sell regional products."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Produkt (AKK) regelmäßig?",
-      "en": "Do you use Produkt regularly?"
+      "de": "Bist du mit dem Produkt zufrieden?",
+      "en": "Are you happy with the product?"
     }
   },
   {
-    "german": "Garantie",
+    "german": "die Garantie",
     "wordType": "noun",
     "article": "die",
     "plural": "die Garantien",
@@ -13307,17 +12244,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Garantie (AKK) für den Alltag.",
-        "en": "I need Garantie for everyday life."
+        "de": "Der Fernseher hat zwei Jahre Garantie.",
+        "en": "The TV has a two-year guarantee."
       },
       {
-        "de": "Garantie hilft dem Menschen (DAT) im Alltag.",
-        "en": "Garantie helps people in everyday life."
+        "de": "Die Reparatur (NOM) ist noch in der Garantie (DAT).",
+        "en": "The repair is still under guarantee."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Garantie (AKK) regelmäßig?",
-      "en": "Do you use Garantie regularly?"
+      "de": "Wie lange hat das Handy Garantie?",
+      "en": "How long is the guarantee on the phone?"
     }
   },
   {
@@ -13333,17 +12270,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte retournieren heute üben (AKK).",
-        "en": "I would like to practise retournieren today."
+        "de": "Ich retourniere die Schuhe (AKK), sie sind zu klein.",
+        "en": "I'm returning the shoes, they're too small."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Online gekaufte Ware kann man innerhalb von 14 Tagen retournieren.",
+        "en": "Goods bought online can be returned within 14 days."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du retournieren heute (AKK) erklären?",
-      "en": "Can you explain retournieren today?"
+      "de": "Hast du das Paket schon retourniert?",
+      "en": "Have you returned the parcel yet?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "retourniert"
     }
   },
   {
@@ -13359,43 +12300,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte ausprobieren heute üben (AKK).",
-        "en": "I would like to practise ausprobieren today."
+        "de": "Ich probiere heute ein neues Rezept (AKK) aus.",
+        "en": "Today I'm trying out a new recipe."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Darf ich die Jacke (AKK) mal ausprobieren?",
+        "en": "May I try the jacket on?"
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du ausprobieren heute (AKK) erklären?",
-      "en": "Can you explain ausprobieren today?"
-    }
-  },
-  {
-    "german": "teuer",
-    "wordType": "adjective",
-    "article": "",
-    "plural": "",
-    "english": "expensive",
-    "level": "A2",
-    "related": [
-      "billig",
-      "der Preis"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das ist besonders teuer (NOM).",
-        "en": "That is particularly teuer."
-      },
-      {
-        "de": "Viele Menschen finden diese Idee teuer (AKK).",
-        "en": "Many people find this idea teuer."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Findest du das teuer (NOM)?",
-      "en": "Do you find that teuer?"
+      "de": "Was möchtest du gern mal ausprobieren?",
+      "en": "What would you like to try out?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausprobiert"
     }
   },
   {
@@ -13411,21 +12330,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders passend (NOM).",
-        "en": "That is particularly passend."
+        "de": "Ich suche passende Schuhe (AKK) zum Kleid (DAT).",
+        "en": "I'm looking for shoes to match the dress."
       },
       {
-        "de": "Viele Menschen finden diese Idee passend (AKK).",
-        "en": "Many people find this idea passend."
+        "de": "Haben Sie es passend? – Ja, hier sind genau zehn Euro.",
+        "en": "Do you have the exact money? – Yes, here's exactly ten euros."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das passend (NOM)?",
-      "en": "Do you find that passend?"
+      "de": "Hast du ein passendes Geschenk gefunden?",
+      "en": "Have you found a suitable present?"
     }
   },
   {
-    "german": "Mannschaft",
+    "german": "die Mannschaft",
     "wordType": "noun",
     "article": "die",
     "plural": "die Mannschaften",
@@ -13433,25 +12352,26 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "spielen",
-      "der Sport"
+      "der Sport",
+      "das Team (team)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Mannschaft (AKK) für den Alltag.",
-        "en": "I need Mannschaft for everyday life."
+        "de": "Unsere Mannschaft (NOM) hat das Spiel gewonnen.",
+        "en": "Our team won the match."
       },
       {
-        "de": "Mannschaft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Mannschaft helps people in everyday life."
+        "de": "Er spielt in der Mannschaft (DAT) seiner Schule.",
+        "en": "He plays in his school team."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Mannschaft (AKK) regelmäßig?",
-      "en": "Do you use Mannschaft regularly?"
+      "de": "Für welche Mannschaft bist du?",
+      "en": "Which team do you support?"
     }
   },
   {
-    "german": "Wettkampf",
+    "german": "der Wettkampf",
     "wordType": "noun",
     "article": "der",
     "plural": "die Wettkämpfe",
@@ -13463,21 +12383,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Wettkampf (AKK) für den Alltag.",
-        "en": "I need Wettkampf for everyday life."
+        "de": "Am Sonntag hat sie einen Wettkampf (AKK) im Schwimmen.",
+        "en": "On Sunday she has a swimming competition."
       },
       {
-        "de": "Wettkampf hilft dem Menschen (DAT) im Alltag.",
-        "en": "Wettkampf helps people in everyday life."
+        "de": "Er hat den Wettkampf (AKK) gewonnen.",
+        "en": "He won the competition."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Wettkampf (AKK) regelmäßig?",
-      "en": "Do you use Wettkampf regularly?"
+      "de": "Nimmst du an dem Wettkampf teil?",
+      "en": "Are you taking part in the competition?"
     }
   },
   {
-    "german": "Training",
+    "german": "das Training",
     "wordType": "noun",
     "article": "das",
     "plural": "die Trainings",
@@ -13489,21 +12409,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Training (AKK) für den Alltag.",
-        "en": "I need Training for everyday life."
+        "de": "Das Training (NOM) beginnt um 18 Uhr.",
+        "en": "Training starts at 6 p.m."
       },
       {
-        "de": "Training hilft dem Menschen (DAT) im Alltag.",
-        "en": "Training helps people in everyday life."
+        "de": "Nach dem Training (DAT) bin ich immer müde.",
+        "en": "I'm always tired after training."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Training (AKK) regelmäßig?",
-      "en": "Do you use Training regularly?"
+      "de": "Wie oft hast du Training?",
+      "en": "How often do you have training?"
     }
   },
   {
-    "german": "Trainer",
+    "german": "der Trainer",
     "wordType": "noun",
     "article": "der",
     "plural": "die Trainer",
@@ -13515,21 +12435,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Trainer (AKK) für den Alltag.",
-        "en": "I need Trainer for everyday life."
+        "de": "Der Trainer (NOM) ist mit der Mannschaft (DAT) zufrieden.",
+        "en": "The coach is happy with the team."
       },
       {
-        "de": "Trainer hilft dem Menschen (DAT) im Alltag.",
-        "en": "Trainer helps people in everyday life."
+        "de": "Ich frage den Trainer (AKK), ob ich mitspielen darf.",
+        "en": "I ask the coach if I can play."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Trainer (AKK) regelmäßig?",
-      "en": "Do you use Trainer regularly?"
+      "de": "Wie ist euer neuer Trainer?",
+      "en": "What's your new coach like?"
     }
   },
   {
-    "german": "Sportplatz",
+    "german": "der Sportplatz",
     "wordType": "noun",
     "article": "der",
     "plural": "die Sportplätze",
@@ -13541,21 +12461,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Sportplatz (AKK) für den Alltag.",
-        "en": "I need Sportplatz for everyday life."
+        "de": "Die Kinder spielen auf dem Sportplatz (DAT) Fußball.",
+        "en": "The children are playing football on the sports field."
       },
       {
-        "de": "Sportplatz hilft dem Menschen (DAT) im Alltag.",
-        "en": "Sportplatz helps people in everyday life."
+        "de": "Wir treffen uns am Sportplatz (DAT).",
+        "en": "We'll meet at the sports field."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Sportplatz (AKK) regelmäßig?",
-      "en": "Do you use Sportplatz regularly?"
+      "de": "Gibt es hier einen Sportplatz?",
+      "en": "Is there a sports field here?"
     }
   },
   {
-    "german": "Schwimmbad",
+    "german": "das Schwimmbad",
     "wordType": "noun",
     "article": "das",
     "plural": "die Schwimmbäder",
@@ -13567,21 +12487,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schwimmbad (AKK) für den Alltag.",
-        "en": "I need Schwimmbad for everyday life."
+        "de": "Im Sommer gehen wir oft ins Schwimmbad (AKK).",
+        "en": "In summer we often go to the swimming pool."
       },
       {
-        "de": "Schwimmbad hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schwimmbad helps people in everyday life."
+        "de": "Das Schwimmbad (NOM) ist montags geschlossen.",
+        "en": "The swimming pool is closed on Mondays."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schwimmbad (AKK) regelmäßig?",
-      "en": "Do you use Schwimmbad regularly?"
+      "de": "Wie viel kostet der Eintritt ins Schwimmbad?",
+      "en": "How much is admission to the pool?"
     }
   },
   {
-    "german": "Turnhalle",
+    "german": "die Turnhalle",
     "wordType": "noun",
     "article": "die",
     "plural": "die Turnhallen",
@@ -13593,47 +12513,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Turnhalle (AKK) für den Alltag.",
-        "en": "I need Turnhalle for everyday life."
+        "de": "Der Sportunterricht ist heute in der Turnhalle (DAT).",
+        "en": "PE is in the gym today."
       },
       {
-        "de": "Turnhalle hilft dem Menschen (DAT) im Alltag.",
-        "en": "Turnhalle helps people in everyday life."
+        "de": "Die Turnhalle (NOM) wird renoviert.",
+        "en": "The sports hall is being renovated."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Turnhalle (AKK) regelmäßig?",
-      "en": "Do you use Turnhalle regularly?"
+      "de": "Wo ist die Turnhalle?",
+      "en": "Where is the sports hall?"
     }
   },
   {
-    "german": "Fahrrad",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Fahrräder",
-    "english": "bicycle",
-    "level": "A2",
-    "related": [
-      "fahren",
-      "der Helm"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Fahrrad (AKK) für den Alltag.",
-        "en": "I need Fahrrad for everyday life."
-      },
-      {
-        "de": "Fahrrad hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fahrrad helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Fahrrad (AKK) regelmäßig?",
-      "en": "Do you use Fahrrad regularly?"
-    }
-  },
-  {
-    "german": "Helm",
+    "german": "der Helm",
     "wordType": "noun",
     "article": "der",
     "plural": "die Helme",
@@ -13645,21 +12539,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Helm (AKK) für den Alltag.",
-        "en": "I need Helm for everyday life."
+        "de": "Beim Radfahren (DAT) trage ich immer einen Helm (AKK).",
+        "en": "I always wear a helmet when cycling."
       },
       {
-        "de": "Helm hilft dem Menschen (DAT) im Alltag.",
-        "en": "Helm helps people in everyday life."
+        "de": "Der Helm (NOM) schützt den Kopf (AKK).",
+        "en": "The helmet protects your head."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Helm (AKK) regelmäßig?",
-      "en": "Do you use Helm regularly?"
+      "de": "Trägst du einen Helm?",
+      "en": "Do you wear a helmet?"
     }
   },
   {
-    "german": "Schläger",
+    "german": "der Schläger",
     "wordType": "noun",
     "article": "der",
     "plural": "die Schläger",
@@ -13671,21 +12565,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schläger (AKK) für den Alltag.",
-        "en": "I need Schläger for everyday life."
+        "de": "Ich habe einen neuen Tennisschläger (AKK) gekauft.",
+        "en": "I've bought a new tennis racket."
       },
       {
-        "de": "Schläger hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schläger helps people in everyday life."
+        "de": "Der Schläger (NOM) ist zu schwer für mich.",
+        "en": "The racket is too heavy for me."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schläger (AKK) regelmäßig?",
-      "en": "Do you use Schläger regularly?"
+      "de": "Kann ich deinen Schläger leihen?",
+      "en": "Can I borrow your racket?"
     }
   },
   {
-    "german": "Ball",
+    "german": "der Ball",
     "wordType": "noun",
     "article": "der",
     "plural": "die Bälle",
@@ -13697,21 +12591,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Ball (AKK) für den Alltag.",
-        "en": "I need Ball for everyday life."
+        "de": "Der Junge wirft den Ball (AKK) über den Zaun (AKK).",
+        "en": "The boy throws the ball over the fence."
       },
       {
-        "de": "Ball hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ball helps people in everyday life."
+        "de": "Der Ball (NOM) ist ins Wasser gefallen.",
+        "en": "The ball fell into the water."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Ball (AKK) regelmäßig?",
-      "en": "Do you use Ball regularly?"
+      "de": "Wer hat den Ball?",
+      "en": "Who has the ball?"
     }
   },
   {
-    "german": "Tor",
+    "german": "das Tor",
     "wordType": "noun",
     "article": "das",
     "plural": "die Tore",
@@ -13723,21 +12617,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Tor (AKK) für den Alltag.",
-        "en": "I need Tor for everyday life."
+        "de": "Müller schießt in der letzten Minute ein Tor (AKK).",
+        "en": "Müller scores a goal in the last minute."
       },
       {
-        "de": "Tor hilft dem Menschen (DAT) im Alltag.",
-        "en": "Tor helps people in everyday life."
+        "de": "Der Torwart steht im Tor (DAT).",
+        "en": "The goalkeeper stands in the goal."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Tor (AKK) regelmäßig?",
-      "en": "Do you use Tor regularly?"
+      "de": "Wie viele Tore hat er geschossen?",
+      "en": "How many goals did he score?"
     }
   },
   {
-    "german": "Punkt",
+    "german": "der Punkt",
     "wordType": "noun",
     "article": "der",
     "plural": "die Punkte",
@@ -13749,21 +12643,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Punkt (AKK) für den Alltag.",
-        "en": "I need Punkt for everyday life."
+        "de": "Unsere Mannschaft hat drei Punkte (AKK) geholt.",
+        "en": "Our team got three points."
       },
       {
-        "de": "Punkt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Punkt helps people in everyday life."
+        "de": "Am Ende des Satzes (GEN) steht ein Punkt.",
+        "en": "There is a full stop at the end of the sentence."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Punkt (AKK) regelmäßig?",
-      "en": "Do you use Punkt regularly?"
+      "de": "Wie viele Punkte hast du im Test?",
+      "en": "How many points did you get in the test?"
     }
   },
   {
-    "german": "Medaille",
+    "german": "die Medaille",
     "wordType": "noun",
     "article": "die",
     "plural": "die Medaillen",
@@ -13775,21 +12669,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Medaille (AKK) für den Alltag.",
-        "en": "I need Medaille for everyday life."
+        "de": "Sie hat bei den Olympischen Spielen eine Goldmedaille (AKK) gewonnen.",
+        "en": "She won a gold medal at the Olympic Games."
       },
       {
-        "de": "Medaille hilft dem Menschen (DAT) im Alltag.",
-        "en": "Medaille helps people in everyday life."
+        "de": "Die Medaille (NOM) hängt an der Wand (DAT).",
+        "en": "The medal hangs on the wall."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Medaille (AKK) regelmäßig?",
-      "en": "Do you use Medaille regularly?"
+      "de": "Hast du schon mal eine Medaille gewonnen?",
+      "en": "Have you ever won a medal?"
     }
   },
   {
-    "german": "Sieger",
+    "german": "der Sieger",
     "wordType": "noun",
     "article": "der",
     "plural": "die Sieger",
@@ -13801,21 +12695,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Sieger (AKK) für den Alltag.",
-        "en": "I need Sieger for everyday life."
+        "de": "Der Sieger (NOM) bekommt einen Pokal.",
+        "en": "The winner gets a trophy."
       },
       {
-        "de": "Sieger hilft dem Menschen (DAT) im Alltag.",
-        "en": "Sieger helps people in everyday life."
+        "de": "Wir gratulieren dem Sieger (DAT).",
+        "en": "We congratulate the winner."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Sieger (AKK) regelmäßig?",
-      "en": "Do you use Sieger regularly?"
+      "de": "Wer ist der Sieger?",
+      "en": "Who is the winner?"
     }
   },
   {
-    "german": "Wanderung",
+    "german": "die Wanderung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Wanderungen",
@@ -13823,21 +12717,22 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "wandern",
-      "die Natur"
+      "die Natur",
+      "der Berg (mountain)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Wanderung (AKK) für den Alltag.",
-        "en": "I need Wanderung for everyday life."
+        "de": "Am Wochenende machen wir eine Wanderung (AKK) in den Bergen (DAT).",
+        "en": "At the weekend we're going on a hike in the mountains."
       },
       {
-        "de": "Wanderung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Wanderung helps people in everyday life."
+        "de": "Die Wanderung (NOM) dauert vier Stunden.",
+        "en": "The hike takes four hours."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Wanderung (AKK) regelmäßig?",
-      "en": "Do you use Wanderung regularly?"
+      "de": "Wie lang ist die Wanderung?",
+      "en": "How long is the hike?"
     }
   },
   {
@@ -13853,17 +12748,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte spazieren gehen heute üben (AKK).",
-        "en": "I would like to practise spazieren gehen today."
+        "de": "Am Abend gehe ich mit dem Hund (DAT) spazieren.",
+        "en": "In the evening I go for a walk with the dog."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Wir sind am Sonntag im Wald (DAT) spazieren gegangen.",
+        "en": "On Sunday we went for a walk in the forest."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du spazieren gehen heute (AKK) erklären?",
-      "en": "Can you explain spazieren gehen today?"
+      "de": "Wollen wir nach dem Essen spazieren gehen?",
+      "en": "Shall we go for a walk after the meal?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "spazieren gegangen"
     }
   },
   {
@@ -13879,17 +12778,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte sich anmelden heute üben (AKK).",
-        "en": "I would like to practise sich anmelden today."
+        "de": "Ich melde mich (AKK) für den Deutschkurs (AKK) an.",
+        "en": "I'm registering for the German course."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Nach dem Umzug muss man sich beim Bürgeramt (DAT) anmelden.",
+        "en": "After moving you have to register at the citizens' office."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du sich anmelden heute (AKK) erklären?",
-      "en": "Can you explain sich anmelden today?"
+      "de": "Hast du dich schon für die Prüfung angemeldet?",
+      "en": "Have you registered for the exam yet?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angemeldet"
     }
   },
   {
@@ -13905,73 +12808,48 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders sportlich (NOM).",
-        "en": "That is particularly sportlich."
+        "de": "Mein Bruder ist sehr sportlich, er spielt Tennis und Fußball.",
+        "en": "My brother is very sporty; he plays tennis and football."
       },
       {
-        "de": "Viele Menschen finden diese Idee sportlich (AKK).",
-        "en": "Many people find this idea sportlich."
+        "de": "Zum Wandern trage ich sportliche Kleidung (AKK).",
+        "en": "I wear sporty clothes for hiking."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das sportlich (NOM)?",
-      "en": "Do you find that sportlich?"
+      "de": "Bist du sportlich?",
+      "en": "Are you sporty?"
     }
   },
   {
     "german": "anstrengend",
     "wordType": "adjective",
-    "article": "",
-    "plural": "",
-    "english": "strenuous",
+    "article": null,
+    "plural": null,
+    "english": "strenuous / exhausting",
     "level": "A2",
     "related": [
-      "das Training",
-      "müde"
+      "sich anstrengen (to make an effort)",
+      "erschöpft (exhausted)",
+      "das Training"
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders anstrengend (NOM).",
-        "en": "That is particularly anstrengend."
+        "de": "Der Umzug war körperlich sehr anstrengend.",
+        "en": "The move was physically very exhausting."
       },
       {
-        "de": "Viele Menschen finden diese Idee anstrengend (AKK).",
-        "en": "Many people find this idea anstrengend."
+        "de": "Lange Besprechungen (AKK) findet er besonders anstrengend.",
+        "en": "He finds long meetings particularly tiring."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das anstrengend (NOM)?",
-      "en": "Do you find that anstrengend?"
+      "de": "Welche Aufgabe (AKK) findest du bei der Arbeit (DAT) am anstrengendsten?",
+      "en": "Which task do you find most exhausting at work?"
     }
   },
   {
-    "german": "Unterricht",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Unterrichte",
-    "english": "lesson/classes",
-    "level": "A2",
-    "related": [
-      "lernen",
-      "die Schule"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Unterricht (AKK) für den Alltag.",
-        "en": "I need Unterricht for everyday life."
-      },
-      {
-        "de": "Unterricht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Unterricht helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Unterricht (AKK) regelmäßig?",
-      "en": "Do you use Unterricht regularly?"
-    }
-  },
-  {
-    "german": "Schulhof",
+    "german": "der Schulhof",
     "wordType": "noun",
     "article": "der",
     "plural": "die Schulhöfe",
@@ -13983,21 +12861,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schulhof (AKK) für den Alltag.",
-        "en": "I need Schulhof for everyday life."
+        "de": "In der Pause spielen die Kinder auf dem Schulhof (DAT).",
+        "en": "At break the children play in the schoolyard."
       },
       {
-        "de": "Schulhof hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schulhof helps people in everyday life."
+        "de": "Der Schulhof (NOM) ist sehr groß.",
+        "en": "The schoolyard is very big."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schulhof (AKK) regelmäßig?",
-      "en": "Do you use Schulhof regularly?"
+      "de": "Was macht ihr auf dem Schulhof?",
+      "en": "What do you do in the schoolyard?"
     }
   },
   {
-    "german": "Klassenraum",
+    "german": "der Klassenraum",
     "wordType": "noun",
     "article": "der",
     "plural": "die Klassenräume",
@@ -14009,125 +12887,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Klassenraum (AKK) für den Alltag.",
-        "en": "I need Klassenraum for everyday life."
+        "de": "Unser Klassenraum (NOM) ist im zweiten Stock.",
+        "en": "Our classroom is on the second floor."
       },
       {
-        "de": "Klassenraum hilft dem Menschen (DAT) im Alltag.",
-        "en": "Klassenraum helps people in everyday life."
+        "de": "Bitte geht leise in den Klassenraum (AKK).",
+        "en": "Please go quietly into the classroom."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Klassenraum (AKK) regelmäßig?",
-      "en": "Do you use Klassenraum regularly?"
+      "de": "Wo ist euer Klassenraum?",
+      "en": "Where is your classroom?"
     }
   },
   {
-    "german": "Hausaufgabe",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Hausaufgaben",
-    "english": "homework",
-    "level": "A2",
-    "related": [
-      "lernen",
-      "machen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Hausaufgabe (AKK) für den Alltag.",
-        "en": "I need Hausaufgabe for everyday life."
-      },
-      {
-        "de": "Hausaufgabe hilft dem Menschen (DAT) im Alltag.",
-        "en": "Hausaufgabe helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Hausaufgabe (AKK) regelmäßig?",
-      "en": "Do you use Hausaufgabe regularly?"
-    }
-  },
-  {
-    "german": "Prüfung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Prüfungen",
-    "english": "exam",
-    "level": "A2",
-    "related": [
-      "bestehen",
-      "lernen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Prüfung (AKK) für den Alltag.",
-        "en": "I need Prüfung for everyday life."
-      },
-      {
-        "de": "Prüfung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Prüfung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Prüfung (AKK) regelmäßig?",
-      "en": "Do you use Prüfung regularly?"
-    }
-  },
-  {
-    "german": "Note",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Noten",
-    "english": "grade",
-    "level": "A2",
-    "related": [
-      "die Prüfung",
-      "bekommen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Note (AKK) für den Alltag.",
-        "en": "I need Note for everyday life."
-      },
-      {
-        "de": "Note hilft dem Menschen (DAT) im Alltag.",
-        "en": "Note helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Note (AKK) regelmäßig?",
-      "en": "Do you use Note regularly?"
-    }
-  },
-  {
-    "german": "Zeugnis",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Zeugnisse",
-    "english": "report card/certificate",
-    "level": "A2",
-    "related": [
-      "die Note",
-      "die Schule"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Zeugnis (AKK) für den Alltag.",
-        "en": "I need Zeugnis for everyday life."
-      },
-      {
-        "de": "Zeugnis hilft dem Menschen (DAT) im Alltag.",
-        "en": "Zeugnis helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Zeugnis (AKK) regelmäßig?",
-      "en": "Do you use Zeugnis regularly?"
-    }
-  },
-  {
-    "german": "Fach",
+    "german": "das Fach",
     "wordType": "noun",
     "article": "das",
     "plural": "die Fächer",
@@ -14139,21 +12913,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Fach (AKK) für den Alltag.",
-        "en": "I need Fach for everyday life."
+        "de": "Mathe ist mein Lieblingsfach.",
+        "en": "Maths is my favourite subject."
       },
       {
-        "de": "Fach hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fach helps people in everyday life."
+        "de": "In welchem Fach (DAT) hast du die beste Note?",
+        "en": "In which subject do you have the best grade?"
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Fach (AKK) regelmäßig?",
-      "en": "Do you use Fach regularly?"
+      "de": "Welches Fach findest du schwierig?",
+      "en": "Which subject do you find difficult?"
     }
   },
   {
-    "german": "Lehrbuch",
+    "german": "das Lehrbuch",
     "wordType": "noun",
     "article": "das",
     "plural": "die Lehrbücher",
@@ -14165,99 +12939,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Lehrbuch (AKK) für den Alltag.",
-        "en": "I need Lehrbuch for everyday life."
+        "de": "Öffnet bitte das Lehrbuch (AKK) auf Seite 12.",
+        "en": "Please open the textbook at page 12."
       },
       {
-        "de": "Lehrbuch hilft dem Menschen (DAT) im Alltag.",
-        "en": "Lehrbuch helps people in everyday life."
+        "de": "Im Lehrbuch (DAT) gibt es viele Übungen.",
+        "en": "There are lots of exercises in the textbook."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Lehrbuch (AKK) regelmäßig?",
-      "en": "Do you use Lehrbuch regularly?"
+      "de": "Welches Lehrbuch benutzt ihr im Kurs?",
+      "en": "Which textbook do you use in the course?"
     }
   },
   {
-    "german": "Heft",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Hefte",
-    "english": "notebook",
-    "level": "A2",
-    "related": [
-      "schreiben",
-      "der Stift"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Heft (AKK) für den Alltag.",
-        "en": "I need Heft for everyday life."
-      },
-      {
-        "de": "Heft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Heft helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Heft (AKK) regelmäßig?",
-      "en": "Do you use Heft regularly?"
-    }
-  },
-  {
-    "german": "Tafel",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Tafeln",
-    "english": "board",
-    "level": "A2",
-    "related": [
-      "der Klassenraum",
-      "schreiben"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Tafel (AKK) für den Alltag.",
-        "en": "I need Tafel for everyday life."
-      },
-      {
-        "de": "Tafel hilft dem Menschen (DAT) im Alltag.",
-        "en": "Tafel helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Tafel (AKK) regelmäßig?",
-      "en": "Do you use Tafel regularly?"
-    }
-  },
-  {
-    "german": "Stift",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Stifte",
-    "english": "pen",
-    "level": "A2",
-    "related": [
-      "das Heft",
-      "schreiben"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Stift (AKK) für den Alltag.",
-        "en": "I need Stift for everyday life."
-      },
-      {
-        "de": "Stift hilft dem Menschen (DAT) im Alltag.",
-        "en": "Stift helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Stift (AKK) regelmäßig?",
-      "en": "Do you use Stift regularly?"
-    }
-  },
-  {
-    "german": "Klassenkamerad",
+    "german": "der Klassenkamerad",
     "wordType": "noun",
     "article": "der",
     "plural": "die Klassenkameraden",
@@ -14269,21 +12965,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Klassenkamerad (AKK) für den Alltag.",
-        "en": "I need Klassenkamerad for everyday life."
+        "de": "Ich mache die Hausaufgaben (AKK) mit einem Klassenkameraden (DAT).",
+        "en": "I do my homework with a classmate."
       },
       {
-        "de": "Klassenkamerad hilft dem Menschen (DAT) im Alltag.",
-        "en": "Klassenkamerad helps people in everyday life."
+        "de": "Mein Klassenkamerad (NOM) wohnt in meiner Straße.",
+        "en": "My classmate lives on my street."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Klassenkamerad (AKK) regelmäßig?",
-      "en": "Do you use Klassenkamerad regularly?"
+      "de": "Triffst du deine Klassenkameraden auch privat?",
+      "en": "Do you also meet your classmates outside school?"
     }
   },
   {
-    "german": "Freistunde",
+    "german": "die Freistunde",
     "wordType": "noun",
     "article": "die",
     "plural": "die Freistunden",
@@ -14295,21 +12991,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Freistunde (AKK) für den Alltag.",
-        "en": "I need Freistunde for everyday life."
+        "de": "In der Freistunde (DAT) gehen wir in die Bibliothek.",
+        "en": "In the free period we go to the library."
       },
       {
-        "de": "Freistunde hilft dem Menschen (DAT) im Alltag.",
-        "en": "Freistunde helps people in everyday life."
+        "de": "Am Dienstag habe ich zwei Freistunden (AKK).",
+        "en": "I have two free periods on Tuesday."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Freistunde (AKK) regelmäßig?",
-      "en": "Do you use Freistunde regularly?"
+      "de": "Was machst du in der Freistunde?",
+      "en": "What do you do in your free period?"
     }
   },
   {
-    "german": "Schuljahr",
+    "german": "das Schuljahr",
     "wordType": "noun",
     "article": "das",
     "plural": "die Schuljahre",
@@ -14321,43 +13017,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schuljahr (AKK) für den Alltag.",
-        "en": "I need Schuljahr for everyday life."
+        "de": "Das neue Schuljahr (NOM) beginnt im September.",
+        "en": "The new school year starts in September."
       },
       {
-        "de": "Schuljahr hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schuljahr helps people in everyday life."
+        "de": "In diesem Schuljahr (DAT) lernen wir Französisch.",
+        "en": "This school year we're learning French."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schuljahr (AKK) regelmäßig?",
-      "en": "Do you use Schuljahr regularly?"
-    }
-  },
-  {
-    "german": "Stunde",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Stunden",
-    "english": "lesson/hour",
-    "level": "A2",
-    "related": [
-      "der Unterricht",
-      "dauern"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Stunde (AKK) für den Alltag.",
-        "en": "I need Stunde for everyday life."
-      },
-      {
-        "de": "Stunde hilft dem Menschen (DAT) im Alltag.",
-        "en": "Stunde helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Stunde (AKK) regelmäßig?",
-      "en": "Do you use Stunde regularly?"
+      "de": "Wann endet das Schuljahr?",
+      "en": "When does the school year end?"
     }
   },
   {
@@ -14373,17 +13043,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte bestehen heute üben (AKK).",
-        "en": "I would like to practise bestehen today."
+        "de": "Sie hat die Prüfung (AKK) mit „gut“ bestanden.",
+        "en": "She passed the exam with a \"good\"."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Ich hoffe, ich bestehe den Führerschein (AKK) beim ersten Mal.",
+        "en": "I hope I pass my driving test the first time."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du bestehen heute (AKK) erklären?",
-      "en": "Can you explain bestehen today?"
+      "de": "Hast du den Test bestanden?",
+      "en": "Did you pass the test?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bestanden"
     }
   },
   {
@@ -14399,17 +13073,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte nachholen heute üben (AKK).",
-        "en": "I would like to practise nachholen today."
+        "de": "Ich war krank und muss den Unterricht (AKK) nachholen.",
+        "en": "I was ill and have to catch up on the lessons."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Wir holen die Party (AKK) nächste Woche nach.",
+        "en": "We'll make up the party next week."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du nachholen heute (AKK) erklären?",
-      "en": "Can you explain nachholen today?"
+      "de": "Kann man die Prüfung nachholen?",
+      "en": "Can you make up the exam later?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "nachgeholt"
     }
   },
   {
@@ -14425,47 +13103,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders eifrig (NOM).",
-        "en": "That is particularly eifrig."
+        "de": "Die Schüler arbeiten eifrig an ihrem Projekt (DAT).",
+        "en": "The pupils are working hard on their project."
       },
       {
-        "de": "Viele Menschen finden diese Idee eifrig (AKK).",
-        "en": "Many people find this idea eifrig."
+        "de": "Er ist ein eifriger Student.",
+        "en": "He is a diligent student."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das eifrig (NOM)?",
-      "en": "Do you find that eifrig?"
+      "de": "Lernst du eifrig für die Prüfung?",
+      "en": "Are you studying hard for the exam?"
     }
   },
   {
-    "german": "schwierig",
-    "wordType": "adjective",
-    "article": "",
-    "plural": "",
-    "english": "difficult",
-    "level": "A2",
-    "related": [
-      "die Prüfung",
-      "einfach"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das ist besonders schwierig (NOM).",
-        "en": "That is particularly schwierig."
-      },
-      {
-        "de": "Viele Menschen finden diese Idee schwierig (AKK).",
-        "en": "Many people find this idea schwierig."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Findest du das schwierig (NOM)?",
-      "en": "Do you find that schwierig?"
-    }
-  },
-  {
-    "german": "Arzttermin",
+    "german": "der Arzttermin",
     "wordType": "noun",
     "article": "der",
     "plural": "die Arzttermine",
@@ -14477,21 +13129,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Arzttermin (AKK) für den Alltag.",
-        "en": "I need Arzttermin for everyday life."
+        "de": "Ich habe morgen um zehn einen Arzttermin (AKK).",
+        "en": "I have a doctor's appointment at ten tomorrow."
       },
       {
-        "de": "Arzttermin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Arzttermin helps people in everyday life."
+        "de": "Ich muss den Arzttermin (AKK) leider absagen.",
+        "en": "Unfortunately I have to cancel the doctor's appointment."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Arzttermin (AKK) regelmäßig?",
-      "en": "Do you use Arzttermin regularly?"
+      "de": "Wann ist dein Arzttermin?",
+      "en": "When is your doctor's appointment?"
     }
   },
   {
-    "german": "Krankmeldung",
+    "german": "die Krankmeldung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Krankmeldungen",
@@ -14503,25 +13155,25 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Krankmeldung (AKK) für den Alltag.",
-        "en": "I need Krankmeldung for everyday life."
+        "de": "Ich schicke dem Chef (DAT) die Krankmeldung (AKK).",
+        "en": "I'm sending the sick note to the boss."
       },
       {
-        "de": "Krankmeldung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Krankmeldung helps people in everyday life."
+        "de": "Ab dem dritten Tag (DAT) braucht man eine Krankmeldung (AKK).",
+        "en": "From the third day you need a sick note."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Krankmeldung (AKK) regelmäßig?",
-      "en": "Do you use Krankmeldung regularly?"
+      "de": "Hast du die Krankmeldung schon abgegeben?",
+      "en": "Have you handed in the sick note yet?"
     }
   },
   {
-    "german": "Untersuchung",
+    "german": "die Untersuchung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Untersuchungen",
-    "english": "examination",
+    "english": "examination / investigation",
     "level": "A2",
     "related": [
       "der Arzt",
@@ -14529,21 +13181,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Untersuchung (AKK) für den Alltag.",
-        "en": "I need Untersuchung for everyday life."
+        "de": "Die Untersuchung (NOM) dauert nur zehn Minuten.",
+        "en": "The examination only takes ten minutes."
       },
       {
-        "de": "Untersuchung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Untersuchung helps people in everyday life."
+        "de": "Der Arzt macht eine Untersuchung (AKK).",
+        "en": "The doctor does an examination."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Untersuchung (AKK) regelmäßig?",
-      "en": "Do you use Untersuchung regularly?"
+      "de": "Wann ist die nächste Untersuchung?",
+      "en": "When is the next check-up?"
     }
   },
   {
-    "german": "Behandlung",
+    "german": "die Behandlung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Behandlungen",
@@ -14555,21 +13207,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Behandlung (AKK) für den Alltag.",
-        "en": "I need Behandlung for everyday life."
+        "de": "Die Behandlung (NOM) beim Zahnarzt (DAT) war nicht schlimm.",
+        "en": "The treatment at the dentist wasn't bad."
       },
       {
-        "de": "Behandlung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Behandlung helps people in everyday life."
+        "de": "Die Krankenkasse bezahlt die Behandlung (AKK).",
+        "en": "The health insurance pays for the treatment."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Behandlung (AKK) regelmäßig?",
-      "en": "Do you use Behandlung regularly?"
+      "de": "Wie lange dauert die Behandlung?",
+      "en": "How long does the treatment take?"
     }
   },
   {
-    "german": "Medikament",
+    "german": "das Medikament",
     "wordType": "noun",
     "article": "das",
     "plural": "die Medikamente",
@@ -14577,77 +13229,26 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Apotheke",
-      "nehmen"
+      "nehmen",
+      "die Arznei (remedy)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Medikament (AKK) für den Alltag.",
-        "en": "I need Medikament for everyday life."
+        "de": "Nehmen Sie das Medikament (AKK) dreimal am Tag.",
+        "en": "Take the medication three times a day."
       },
       {
-        "de": "Medikament hilft dem Menschen (DAT) im Alltag.",
-        "en": "Medikament helps people in everyday life."
+        "de": "Für dieses Medikament (AKK) braucht man ein Rezept.",
+        "en": "You need a prescription for this medication."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Medikament (AKK) regelmäßig?",
-      "en": "Do you use Medikament regularly?"
+      "de": "Nimmst du regelmäßig Medikamente?",
+      "en": "Do you take medication regularly?"
     }
   },
   {
-    "german": "Apotheke",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Apotheken",
-    "english": "pharmacy",
-    "level": "A2",
-    "related": [
-      "das Medikament",
-      "kaufen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Apotheke (AKK) für den Alltag.",
-        "en": "I need Apotheke for everyday life."
-      },
-      {
-        "de": "Apotheke hilft dem Menschen (DAT) im Alltag.",
-        "en": "Apotheke helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Apotheke (AKK) regelmäßig?",
-      "en": "Do you use Apotheke regularly?"
-    }
-  },
-  {
-    "german": "Rezept",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Rezepte",
-    "english": "prescription",
-    "level": "A2",
-    "related": [
-      "der Arzt",
-      "die Apotheke"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Rezept (AKK) für den Alltag.",
-        "en": "I need Rezept for everyday life."
-      },
-      {
-        "de": "Rezept hilft dem Menschen (DAT) im Alltag.",
-        "en": "Rezept helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Rezept (AKK) regelmäßig?",
-      "en": "Do you use Rezept regularly?"
-    }
-  },
-  {
-    "german": "Krankenversicherung",
+    "german": "die Krankenversicherung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Krankenversicherungen",
@@ -14659,21 +13260,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Krankenversicherung (AKK) für den Alltag.",
-        "en": "I need Krankenversicherung for everyday life."
+        "de": "In Deutschland braucht jeder eine Krankenversicherung (AKK).",
+        "en": "In Germany everyone needs health insurance."
       },
       {
-        "de": "Krankenversicherung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Krankenversicherung helps people in everyday life."
+        "de": "Die Krankenversicherung (NOM) bezahlt den Arztbesuch.",
+        "en": "The health insurance pays for the doctor's visit."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Krankenversicherung (AKK) regelmäßig?",
-      "en": "Do you use Krankenversicherung regularly?"
+      "de": "Bei welcher Krankenversicherung bist du?",
+      "en": "Which health insurance are you with?"
     }
   },
   {
-    "german": "Verletzung",
+    "german": "die Verletzung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Verletzungen",
@@ -14681,129 +13282,26 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Unfall",
-      "heilen"
+      "heilen",
+      "verletzen (to injure)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Verletzung (AKK) für den Alltag.",
-        "en": "I need Verletzung for everyday life."
+        "de": "Er hat eine Verletzung (AKK) am Knie.",
+        "en": "He has a knee injury."
       },
       {
-        "de": "Verletzung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Verletzung helps people in everyday life."
+        "de": "Die Verletzung (NOM) ist nicht schlimm.",
+        "en": "The injury isn't serious."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Verletzung (AKK) regelmäßig?",
-      "en": "Do you use Verletzung regularly?"
+      "de": "Wie ist die Verletzung passiert?",
+      "en": "How did the injury happen?"
     }
   },
   {
-    "german": "Schmerz",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Schmerzen",
-    "english": "pain",
-    "level": "A2",
-    "related": [
-      "weh tun",
-      "der Körper"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Schmerz (AKK) für den Alltag.",
-        "en": "I need Schmerz for everyday life."
-      },
-      {
-        "de": "Schmerz hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schmerz helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Schmerz (AKK) regelmäßig?",
-      "en": "Do you use Schmerz regularly?"
-    }
-  },
-  {
-    "german": "Fieber",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Fieber",
-    "english": "fever",
-    "level": "A2",
-    "related": [
-      "krank",
-      "messen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Fieber (AKK) für den Alltag.",
-        "en": "I need Fieber for everyday life."
-      },
-      {
-        "de": "Fieber hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fieber helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Fieber (AKK) regelmäßig?",
-      "en": "Do you use Fieber regularly?"
-    }
-  },
-  {
-    "german": "Husten",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Husten",
-    "english": "cough",
-    "level": "A2",
-    "related": [
-      "erkältet",
-      "der Hals"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Husten (AKK) für den Alltag.",
-        "en": "I need Husten for everyday life."
-      },
-      {
-        "de": "Husten hilft dem Menschen (DAT) im Alltag.",
-        "en": "Husten helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Husten (AKK) regelmäßig?",
-      "en": "Do you use Husten regularly?"
-    }
-  },
-  {
-    "german": "Erkältung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Erkältungen",
-    "english": "cold",
-    "level": "A2",
-    "related": [
-      "husten",
-      "krank"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Erkältung (AKK) für den Alltag.",
-        "en": "I need Erkältung for everyday life."
-      },
-      {
-        "de": "Erkältung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Erkältung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Erkältung (AKK) regelmäßig?",
-      "en": "Do you use Erkältung regularly?"
-    }
-  },
-  {
-    "german": "Kopfweh",
+    "german": "das Kopfweh",
     "wordType": "noun",
     "article": "das",
     "plural": "die Kopfweh",
@@ -14815,47 +13313,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Kopfweh (AKK) für den Alltag.",
-        "en": "I need Kopfweh for everyday life."
+        "de": "Ich habe Kopfweh und nehme eine Tablette (AKK).",
+        "en": "I have a headache and am taking a tablet."
       },
       {
-        "de": "Kopfweh hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kopfweh helps people in everyday life."
+        "de": "Bei Kopfweh (DAT) trinke ich viel Wasser.",
+        "en": "When I have a headache I drink lots of water."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Kopfweh (AKK) regelmäßig?",
-      "en": "Do you use Kopfweh regularly?"
+      "de": "Hast du oft Kopfweh?",
+      "en": "Do you often get headaches?"
     }
   },
   {
-    "german": "Verband",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Verbände",
-    "english": "bandage",
-    "level": "A2",
-    "related": [
-      "die Verletzung",
-      "verbinden"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Verband (AKK) für den Alltag.",
-        "en": "I need Verband for everyday life."
-      },
-      {
-        "de": "Verband hilft dem Menschen (DAT) im Alltag.",
-        "en": "Verband helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Verband (AKK) regelmäßig?",
-      "en": "Do you use Verband regularly?"
-    }
-  },
-  {
-    "german": "Sprechstunde",
+    "german": "die Sprechstunde",
     "wordType": "noun",
     "article": "die",
     "plural": "die Sprechstunden",
@@ -14867,17 +13339,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Sprechstunde (AKK) für den Alltag.",
-        "en": "I need Sprechstunde for everyday life."
+        "de": "Die Sprechstunde (NOM) ist montags bis freitags von 8 bis 12 Uhr.",
+        "en": "Consultation hours are Monday to Friday from 8 to 12."
       },
       {
-        "de": "Sprechstunde hilft dem Menschen (DAT) im Alltag.",
-        "en": "Sprechstunde helps people in everyday life."
+        "de": "Kommen Sie bitte in die Sprechstunde (AKK).",
+        "en": "Please come during consultation hours."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Sprechstunde (AKK) regelmäßig?",
-      "en": "Do you use Sprechstunde regularly?"
+      "de": "Wann hat der Arzt Sprechstunde?",
+      "en": "When does the doctor have consultation hours?"
     }
   },
   {
@@ -14893,99 +13365,56 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte heilen heute üben (AKK).",
-        "en": "I would like to practise heilen today."
+        "de": "Die Wunde heilt gut.",
+        "en": "The wound is healing well."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Der Arzt kann die Krankheit (AKK) heilen.",
+        "en": "The doctor can cure the illness."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du heilen heute (AKK) erklären?",
-      "en": "Can you explain heilen today?"
+      "de": "Wie lange dauert es, bis der Knochen heilt?",
+      "en": "How long does it take for the bone to heal?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geheilt"
     }
   },
   {
     "german": "untersuchen",
     "wordType": "verb",
-    "article": "",
-    "plural": "",
-    "english": "to examine",
+    "article": null,
+    "plural": null,
+    "english": "to examine / investigate",
     "level": "A2",
     "related": [
-      "der Arzt",
-      "die Untersuchung"
+      "die Untersuchung (examination)",
+      "prüfen (to check)",
+      "der Arzt"
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte untersuchen heute üben (AKK).",
-        "en": "I would like to practise untersuchen today."
+        "de": "Der Arzt untersuchte ihn (AKK) gründlich.",
+        "en": "The doctor examined him thoroughly."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Die Polizei untersucht noch die Ursache (AKK) des Unfalls.",
+        "en": "The police are still investigating the cause of the accident."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du untersuchen heute (AKK) erklären?",
-      "en": "Can you explain untersuchen today?"
+      "de": "Wann wurdest du zuletzt ärztlich untersucht?",
+      "en": "When were you last medically examined?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "untersucht"
     }
   },
   {
-    "german": "gesund",
-    "wordType": "adjective",
-    "article": "",
-    "plural": "",
-    "english": "healthy",
-    "level": "A2",
-    "related": [
-      "krank",
-      "der Körper"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das ist besonders gesund (NOM).",
-        "en": "That is particularly gesund."
-      },
-      {
-        "de": "Viele Menschen finden diese Idee gesund (AKK).",
-        "en": "Many people find this idea gesund."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Findest du das gesund (NOM)?",
-      "en": "Do you find that gesund?"
-    }
-  },
-  {
-    "german": "krank",
-    "wordType": "adjective",
-    "article": "",
-    "plural": "",
-    "english": "ill/sick",
-    "level": "A2",
-    "related": [
-      "der Arzt",
-      "heilen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das ist besonders krank (NOM).",
-        "en": "That is particularly krank."
-      },
-      {
-        "de": "Viele Menschen finden diese Idee krank (AKK).",
-        "en": "Many people find this idea krank."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Findest du das krank (NOM)?",
-      "en": "Do you find that krank?"
-    }
-  },
-  {
-    "german": "Bildschirm",
+    "german": "der Bildschirm",
     "wordType": "noun",
     "article": "der",
     "plural": "die Bildschirme",
@@ -14997,99 +13426,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Bildschirm (AKK) für den Alltag.",
-        "en": "I need Bildschirm for everyday life."
+        "de": "Ich sitze den ganzen Tag vor dem Bildschirm (DAT).",
+        "en": "I sit in front of the screen all day."
       },
       {
-        "de": "Bildschirm hilft dem Menschen (DAT) im Alltag.",
-        "en": "Bildschirm helps people in everyday life."
+        "de": "Der Bildschirm (NOM) ist plötzlich schwarz.",
+        "en": "The screen has suddenly gone black."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Bildschirm (AKK) regelmäßig?",
-      "en": "Do you use Bildschirm regularly?"
+      "de": "Ist der Bildschirm groß genug?",
+      "en": "Is the screen big enough?"
     }
   },
   {
-    "german": "Tastatur",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Tastaturen",
-    "english": "keyboard",
-    "level": "A2",
-    "related": [
-      "tippen",
-      "der Computer"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Tastatur (AKK) für den Alltag.",
-        "en": "I need Tastatur for everyday life."
-      },
-      {
-        "de": "Tastatur hilft dem Menschen (DAT) im Alltag.",
-        "en": "Tastatur helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Tastatur (AKK) regelmäßig?",
-      "en": "Do you use Tastatur regularly?"
-    }
-  },
-  {
-    "german": "Maus",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Mäuse",
-    "english": "computer mouse",
-    "level": "A2",
-    "related": [
-      "klicken",
-      "der Bildschirm"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Maus (AKK) für den Alltag.",
-        "en": "I need Maus for everyday life."
-      },
-      {
-        "de": "Maus hilft dem Menschen (DAT) im Alltag.",
-        "en": "Maus helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Maus (AKK) regelmäßig?",
-      "en": "Do you use Maus regularly?"
-    }
-  },
-  {
-    "german": "Drucker",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Drucker",
-    "english": "printer",
-    "level": "A2",
-    "related": [
-      "drucken",
-      "der Computer"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Drucker (AKK) für den Alltag.",
-        "en": "I need Drucker for everyday life."
-      },
-      {
-        "de": "Drucker hilft dem Menschen (DAT) im Alltag.",
-        "en": "Drucker helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Drucker (AKK) regelmäßig?",
-      "en": "Do you use Drucker regularly?"
-    }
-  },
-  {
-    "german": "Datei",
+    "german": "die Datei",
     "wordType": "noun",
     "article": "die",
     "plural": "die Dateien",
@@ -15101,21 +13452,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Datei (AKK) für den Alltag.",
-        "en": "I need Datei for everyday life."
+        "de": "Ich schicke dir die Datei (AKK) per E-Mail.",
+        "en": "I'll send you the file by email."
       },
       {
-        "de": "Datei hilft dem Menschen (DAT) im Alltag.",
-        "en": "Datei helps people in everyday life."
+        "de": "Die Datei (NOM) ist zu groß.",
+        "en": "The file is too big."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Datei (AKK) regelmäßig?",
-      "en": "Do you use Datei regularly?"
+      "de": "Wo hast du die Datei gespeichert?",
+      "en": "Where did you save the file?"
     }
   },
   {
-    "german": "Ordner",
+    "german": "der Ordner",
     "wordType": "noun",
     "article": "der",
     "plural": "die Ordner",
@@ -15127,47 +13478,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Ordner (AKK) für den Alltag.",
-        "en": "I need Ordner for everyday life."
+        "de": "Ich speichere alle Fotos (AKK) in einem Ordner (DAT).",
+        "en": "I save all the photos in one folder."
       },
       {
-        "de": "Ordner hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ordner helps people in everyday life."
+        "de": "Die Rechnungen (NOM) sind im blauen Ordner (DAT).",
+        "en": "The invoices are in the blue folder."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Ordner (AKK) regelmäßig?",
-      "en": "Do you use Ordner regularly?"
+      "de": "In welchem Ordner ist das Dokument?",
+      "en": "Which folder is the document in?"
     }
   },
   {
-    "german": "Passwort",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Passwörter",
-    "english": "password",
-    "level": "A2",
-    "related": [
-      "das Konto",
-      "schützen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Passwort (AKK) für den Alltag.",
-        "en": "I need Passwort for everyday life."
-      },
-      {
-        "de": "Passwort hilft dem Menschen (DAT) im Alltag.",
-        "en": "Passwort helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Passwort (AKK) regelmäßig?",
-      "en": "Do you use Passwort regularly?"
-    }
-  },
-  {
-    "german": "Benutzername",
+    "german": "der Benutzername",
     "wordType": "noun",
     "article": "der",
     "plural": "die Benutzernamen",
@@ -15179,73 +13504,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Benutzername (AKK) für den Alltag.",
-        "en": "I need Benutzername for everyday life."
+        "de": "Geben Sie Ihren Benutzernamen (AKK) und Ihr Passwort (AKK) ein.",
+        "en": "Enter your username and password."
       },
       {
-        "de": "Benutzername hilft dem Menschen (DAT) im Alltag.",
-        "en": "Benutzername helps people in everyday life."
+        "de": "Der Benutzername (NOM) ist schon vergeben.",
+        "en": "The username is already taken."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Benutzername (AKK) regelmäßig?",
-      "en": "Do you use Benutzername regularly?"
+      "de": "Was ist dein Benutzername?",
+      "en": "What is your username?"
     }
   },
   {
-    "german": "Webseite",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Webseiten",
-    "english": "website",
-    "level": "A2",
-    "related": [
-      "das Internet",
-      "besuchen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Webseite (AKK) für den Alltag.",
-        "en": "I need Webseite for everyday life."
-      },
-      {
-        "de": "Webseite hilft dem Menschen (DAT) im Alltag.",
-        "en": "Webseite helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Webseite (AKK) regelmäßig?",
-      "en": "Do you use Webseite regularly?"
-    }
-  },
-  {
-    "german": "Nachricht",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Nachrichten",
-    "english": "message",
-    "level": "A2",
-    "related": [
-      "schreiben",
-      "das Handy"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Nachricht (AKK) für den Alltag.",
-        "en": "I need Nachricht for everyday life."
-      },
-      {
-        "de": "Nachricht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Nachricht helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Nachricht (AKK) regelmäßig?",
-      "en": "Do you use Nachricht regularly?"
-    }
-  },
-  {
-    "german": "Lautsprecher",
+    "german": "der Lautsprecher",
     "wordType": "noun",
     "article": "der",
     "plural": "die Lautsprecher",
@@ -15257,21 +13530,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Lautsprecher (AKK) für den Alltag.",
-        "en": "I need Lautsprecher for everyday life."
+        "de": "Die Musik kommt aus dem Lautsprecher (DAT).",
+        "en": "The music comes out of the speaker."
       },
       {
-        "de": "Lautsprecher hilft dem Menschen (DAT) im Alltag.",
-        "en": "Lautsprecher helps people in everyday life."
+        "de": "Ich verbinde das Handy (AKK) mit dem Lautsprecher (DAT).",
+        "en": "I'm connecting the phone to the speaker."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Lautsprecher (AKK) regelmäßig?",
-      "en": "Do you use Lautsprecher regularly?"
+      "de": "Hast du einen Bluetooth-Lautsprecher?",
+      "en": "Do you have a Bluetooth speaker?"
     }
   },
   {
-    "german": "Kopfhörer",
+    "german": "der Kopfhörer",
     "wordType": "noun",
     "article": "der",
     "plural": "die Kopfhörer",
@@ -15283,21 +13556,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Kopfhörer (AKK) für den Alltag.",
-        "en": "I need Kopfhörer for everyday life."
+        "de": "Im Zug höre ich Musik mit Kopfhörern (DAT).",
+        "en": "On the train I listen to music with headphones."
       },
       {
-        "de": "Kopfhörer hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kopfhörer helps people in everyday life."
+        "de": "Meine Kopfhörer (NOM) sind kaputt.",
+        "en": "My headphones are broken."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Kopfhörer (AKK) regelmäßig?",
-      "en": "Do you use Kopfhörer regularly?"
+      "de": "Kann ich deine Kopfhörer leihen?",
+      "en": "Can I borrow your headphones?"
     }
   },
   {
-    "german": "Ladegerät",
+    "german": "das Ladegerät",
     "wordType": "noun",
     "article": "das",
     "plural": "die Ladegeräte",
@@ -15309,21 +13582,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Ladegerät (AKK) für den Alltag.",
-        "en": "I need Ladegerät for everyday life."
+        "de": "Ich habe mein Ladegerät (AKK) im Hotel vergessen.",
+        "en": "I forgot my charger at the hotel."
       },
       {
-        "de": "Ladegerät hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ladegerät helps people in everyday life."
+        "de": "Das Ladegerät (NOM) passt nicht zu meinem Handy (DAT).",
+        "en": "The charger doesn't fit my phone."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Ladegerät (AKK) regelmäßig?",
-      "en": "Do you use Ladegerät regularly?"
+      "de": "Hast du ein Ladegerät für mich?",
+      "en": "Do you have a charger for me?"
     }
   },
   {
-    "german": "Steckdose",
+    "german": "die Steckdose",
     "wordType": "noun",
     "article": "die",
     "plural": "die Steckdosen",
@@ -15335,21 +13608,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Steckdose (AKK) für den Alltag.",
-        "en": "I need Steckdose for everyday life."
+        "de": "Die Steckdose (NOM) ist neben dem Bett (DAT).",
+        "en": "The socket is next to the bed."
       },
       {
-        "de": "Steckdose hilft dem Menschen (DAT) im Alltag.",
-        "en": "Steckdose helps people in everyday life."
+        "de": "Steck das Kabel (AKK) in die Steckdose (AKK).",
+        "en": "Plug the cable into the socket."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Steckdose (AKK) regelmäßig?",
-      "en": "Do you use Steckdose regularly?"
+      "de": "Gibt es hier eine Steckdose?",
+      "en": "Is there a socket here?"
     }
   },
   {
-    "german": "Verbindung",
+    "german": "die Verbindung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Verbindungen",
@@ -15357,25 +13630,26 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "das Internet",
-      "verbinden"
+      "verbinden",
+      "der Kontakt (contact)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Verbindung (AKK) für den Alltag.",
-        "en": "I need Verbindung for everyday life."
+        "de": "Die Internetverbindung (NOM) ist heute sehr langsam.",
+        "en": "The internet connection is very slow today."
       },
       {
-        "de": "Verbindung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Verbindung helps people in everyday life."
+        "de": "Es gibt eine direkte Verbindung (AKK) nach Wien.",
+        "en": "There's a direct connection to Vienna."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Verbindung (AKK) regelmäßig?",
-      "en": "Do you use Verbindung regularly?"
+      "de": "Ist die Verbindung gut?",
+      "en": "Is the connection good?"
     }
   },
   {
-    "german": "Anwendung",
+    "german": "die Anwendung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Anwendungen",
@@ -15387,43 +13661,48 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Anwendung (AKK) für den Alltag.",
-        "en": "I need Anwendung for everyday life."
+        "de": "Die Anwendung (NOM) läuft auf jedem Handy.",
+        "en": "The app runs on every phone."
       },
       {
-        "de": "Anwendung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Anwendung helps people in everyday life."
+        "de": "Ich lade die Anwendung (AKK) kostenlos herunter.",
+        "en": "I download the app for free."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Anwendung (AKK) regelmäßig?",
-      "en": "Do you use Anwendung regularly?"
+      "de": "Welche Anwendung benutzt du für E-Mails?",
+      "en": "Which app do you use for email?"
     }
   },
   {
     "german": "hochladen",
     "wordType": "verb",
-    "article": "",
-    "plural": "",
+    "article": null,
+    "plural": null,
     "english": "to upload",
     "level": "A2",
     "related": [
-      "die Datei",
-      "das Internet"
+      "herunterladen (to download)",
+      "das Internet (internet)",
+      "die Datei"
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte hochladen heute üben (AKK).",
-        "en": "I would like to practise hochladen today."
+        "de": "Er lädt jede Woche (AKK) ein neues Video (AKK) hoch.",
+        "en": "He uploads a new video every week."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Nachdem sie die Fotos (AKK) hochgeladen hatte, teilte sie den Link (AKK) mit Freunden (DAT).",
+        "en": "After she had uploaded the photos, she shared the link with friends."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du hochladen heute (AKK) erklären?",
-      "en": "Can you explain hochladen today?"
+      "de": "Wie oft lädst du Fotos (AKK) in sozialen Netzwerken (DAT) hoch?",
+      "en": "How often do you upload photos on social media?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "hochgeladen"
     }
   },
   {
@@ -15439,73 +13718,79 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte ablegen heute üben (AKK).",
-        "en": "I would like to practise ablegen today."
+        "de": "Ich lege die Datei (AKK) im Ordner (DAT) „Rechnungen“ ab.",
+        "en": "I'm saving the file in the \"Invoices\" folder."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Bitte legen Sie Ihren Mantel (AKK) hier ab.",
+        "en": "Please take off your coat and leave it here."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du ablegen heute (AKK) erklären?",
-      "en": "Can you explain ablegen today?"
+      "de": "Wo hast du das Dokument abgelegt?",
+      "en": "Where did you file the document?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgelegt"
     }
   },
   {
     "german": "digital",
     "wordType": "adjective",
-    "article": "",
-    "plural": "",
+    "article": null,
+    "plural": null,
     "english": "digital",
     "level": "A2",
     "related": [
-      "die Technik",
-      "online"
+      "die Digitalisierung (digitalization)",
+      "analog (analog)",
+      "die Technik"
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders digital (NOM).",
-        "en": "That is particularly digital."
+        "de": "Viele Behördengänge (AKK) kann man mittlerweile digital erledigen.",
+        "en": "Many administrative tasks can now be done digitally."
       },
       {
-        "de": "Viele Menschen finden diese Idee digital (AKK).",
-        "en": "Many people find this idea digital."
+        "de": "Der Unterricht fand während der Pandemie digital statt.",
+        "en": "The lessons took place digitally during the pandemic."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das digital (NOM)?",
-      "en": "Do you find that digital?"
+      "de": "Was (AKK) erledigst du lieber digital statt auf Papier (DAT)?",
+      "en": "What do you prefer to do digitally rather than on paper?"
     }
   },
   {
     "german": "nützlich",
     "wordType": "adjective",
-    "article": "",
-    "plural": "",
+    "article": null,
+    "plural": null,
     "english": "useful",
     "level": "A2",
     "related": [
-      "benutzen",
-      "das Gerät"
+      "der Nutzen (benefit)",
+      "praktisch (practical)",
+      "benutzen"
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders nützlich (NOM).",
-        "en": "That is particularly nützlich."
+        "de": "Dieses Werkzeug ist im Haushalt (DAT) sehr nützlich.",
+        "en": "This tool is very useful around the house."
       },
       {
-        "de": "Viele Menschen finden diese Idee nützlich (AKK).",
-        "en": "Many people find this idea nützlich."
+        "de": "Die App ist nützlich, um Vokabeln (AKK) zu lernen.",
+        "en": "The app is useful for learning vocabulary."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das nützlich (NOM)?",
-      "en": "Do you find that nützlich?"
+      "de": "Welche App (AKK) findest du im Alltag (DAT) am nützlichsten?",
+      "en": "Which app do you find most useful in everyday life?"
     }
   },
   {
-    "german": "Briefmarke",
+    "german": "die Briefmarke",
     "wordType": "noun",
     "article": "die",
     "plural": "die Briefmarken",
@@ -15517,21 +13802,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Briefmarke (AKK) für den Alltag.",
-        "en": "I need Briefmarke for everyday life."
+        "de": "Ich brauche eine Briefmarke (AKK) für den Brief (AKK).",
+        "en": "I need a stamp for the letter."
       },
       {
-        "de": "Briefmarke hilft dem Menschen (DAT) im Alltag.",
-        "en": "Briefmarke helps people in everyday life."
+        "de": "Mein Opa sammelt Briefmarken (AKK).",
+        "en": "My grandpa collects stamps."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Briefmarke (AKK) regelmäßig?",
-      "en": "Do you use Briefmarke regularly?"
+      "de": "Was kostet eine Briefmarke nach England?",
+      "en": "How much is a stamp to England?"
     }
   },
   {
-    "german": "Sammlung",
+    "german": "die Sammlung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Sammlungen",
@@ -15543,21 +13828,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Sammlung (AKK) für den Alltag.",
-        "en": "I need Sammlung for everyday life."
+        "de": "Er hat eine große Sammlung (AKK) von alten Münzen.",
+        "en": "He has a big collection of old coins."
       },
       {
-        "de": "Sammlung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Sammlung helps people in everyday life."
+        "de": "Die Sammlung (NOM) ist im Museum zu sehen.",
+        "en": "The collection can be seen at the museum."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Sammlung (AKK) regelmäßig?",
-      "en": "Do you use Sammlung regularly?"
+      "de": "Hast du eine Sammlung?",
+      "en": "Do you have a collection?"
     }
   },
   {
-    "german": "Gitarre",
+    "german": "die Gitarre",
     "wordType": "noun",
     "article": "die",
     "plural": "die Gitarren",
@@ -15569,21 +13854,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gitarre (AKK) für den Alltag.",
-        "en": "I need Gitarre for everyday life."
+        "de": "Mein Bruder spielt seit fünf Jahren Gitarre.",
+        "en": "My brother has been playing the guitar for five years."
       },
       {
-        "de": "Gitarre hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gitarre helps people in everyday life."
+        "de": "Die Gitarre (NOM) steht in der Ecke (DAT).",
+        "en": "The guitar is in the corner."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gitarre (AKK) regelmäßig?",
-      "en": "Do you use Gitarre regularly?"
+      "de": "Kannst du Gitarre spielen?",
+      "en": "Can you play the guitar?"
     }
   },
   {
-    "german": "Flöte",
+    "german": "die Flöte",
     "wordType": "noun",
     "article": "die",
     "plural": "die Flöten",
@@ -15595,21 +13880,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Flöte (AKK) für den Alltag.",
-        "en": "I need Flöte for everyday life."
+        "de": "Meine Tochter lernt Flöte in der Musikschule (DAT).",
+        "en": "My daughter is learning the flute at music school."
       },
       {
-        "de": "Flöte hilft dem Menschen (DAT) im Alltag.",
-        "en": "Flöte helps people in everyday life."
+        "de": "Die Flöte (NOM) klingt sehr schön.",
+        "en": "The flute sounds very nice."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Flöte (AKK) regelmäßig?",
-      "en": "Do you use Flöte regularly?"
+      "de": "Spielst du ein Instrument, zum Beispiel Flöte?",
+      "en": "Do you play an instrument, like the flute?"
     }
   },
   {
-    "german": "Chor",
+    "german": "der Chor",
     "wordType": "noun",
     "article": "der",
     "plural": "die Chöre",
@@ -15621,21 +13906,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Chor (AKK) für den Alltag.",
-        "en": "I need Chor for everyday life."
+        "de": "Ich singe jeden Mittwoch im Chor (DAT).",
+        "en": "I sing in the choir every Wednesday."
       },
       {
-        "de": "Chor hilft dem Menschen (DAT) im Alltag.",
-        "en": "Chor helps people in everyday life."
+        "de": "Der Chor (NOM) gibt an Weihnachten ein Konzert.",
+        "en": "The choir gives a concert at Christmas."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Chor (AKK) regelmäßig?",
-      "en": "Do you use Chor regularly?"
+      "de": "Singst du in einem Chor?",
+      "en": "Do you sing in a choir?"
     }
   },
   {
-    "german": "Konzert",
+    "german": "das Konzert",
     "wordType": "noun",
     "article": "das",
     "plural": "die Konzerte",
@@ -15647,21 +13932,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Konzert (AKK) für den Alltag.",
-        "en": "I need Konzert for everyday life."
+        "de": "Am Samstag gehen wir ins Konzert (AKK).",
+        "en": "On Saturday we're going to a concert."
       },
       {
-        "de": "Konzert hilft dem Menschen (DAT) im Alltag.",
-        "en": "Konzert helps people in everyday life."
+        "de": "Das Konzert (NOM) war fantastisch.",
+        "en": "The concert was fantastic."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Konzert (AKK) regelmäßig?",
-      "en": "Do you use Konzert regularly?"
+      "de": "Welches Konzert möchtest du besuchen?",
+      "en": "Which concert would you like to go to?"
     }
   },
   {
-    "german": "Roman",
+    "german": "der Roman",
     "wordType": "noun",
     "article": "der",
     "plural": "die Romane",
@@ -15673,21 +13958,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Roman (AKK) für den Alltag.",
-        "en": "I need Roman for everyday life."
+        "de": "Ich lese gerade einen spannenden Roman (AKK).",
+        "en": "I'm reading an exciting novel at the moment."
       },
       {
-        "de": "Roman hilft dem Menschen (DAT) im Alltag.",
-        "en": "Roman helps people in everyday life."
+        "de": "Der Roman (NOM) hat 500 Seiten.",
+        "en": "The novel has 500 pages."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Roman (AKK) regelmäßig?",
-      "en": "Do you use Roman regularly?"
+      "de": "Wie heißt dein Lieblingsroman?",
+      "en": "What is your favourite novel?"
     }
   },
   {
-    "german": "Krimi",
+    "german": "der Krimi",
     "wordType": "noun",
     "article": "der",
     "plural": "die Krimis",
@@ -15699,21 +13984,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Krimi (AKK) für den Alltag.",
-        "en": "I need Krimi for everyday life."
+        "de": "Am Sonntagabend sehen wir einen Krimi (AKK) im Fernsehen.",
+        "en": "On Sunday evening we watch a crime drama on TV."
       },
       {
-        "de": "Krimi hilft dem Menschen (DAT) im Alltag.",
-        "en": "Krimi helps people in everyday life."
+        "de": "Der Krimi (NOM) war so spannend, dass ich nicht schlafen konnte.",
+        "en": "The crime novel was so exciting I couldn't sleep."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Krimi (AKK) regelmäßig?",
-      "en": "Do you use Krimi regularly?"
+      "de": "Liest du gern Krimis?",
+      "en": "Do you like reading crime novels?"
     }
   },
   {
-    "german": "Fotografie",
+    "german": "die Fotografie",
     "wordType": "noun",
     "article": "die",
     "plural": "die Fotografien",
@@ -15725,47 +14010,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Fotografie (AKK) für den Alltag.",
-        "en": "I need Fotografie for everyday life."
+        "de": "Sie interessiert sich sehr für Fotografie.",
+        "en": "She's very interested in photography."
       },
       {
-        "de": "Fotografie hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fotografie helps people in everyday life."
+        "de": "Die Ausstellung zeigt Fotografien (AKK) aus Afrika.",
+        "en": "The exhibition shows photographs from Africa."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Fotografie (AKK) regelmäßig?",
-      "en": "Do you use Fotografie regularly?"
+      "de": "Ist Fotografie dein Hobby?",
+      "en": "Is photography your hobby?"
     }
   },
   {
-    "german": "Kamera",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Kameras",
-    "english": "camera",
-    "level": "A2",
-    "related": [
-      "fotografieren",
-      "das Foto"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Kamera (AKK) für den Alltag.",
-        "en": "I need Kamera for everyday life."
-      },
-      {
-        "de": "Kamera hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kamera helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Kamera (AKK) regelmäßig?",
-      "en": "Do you use Kamera regularly?"
-    }
-  },
-  {
-    "german": "Gartenarbeit",
+    "german": "die Gartenarbeit",
     "wordType": "noun",
     "article": "die",
     "plural": "die Gartenarbeiten",
@@ -15777,47 +14036,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gartenarbeit (AKK) für den Alltag.",
-        "en": "I need Gartenarbeit for everyday life."
+        "de": "Am Wochenende mache ich Gartenarbeit.",
+        "en": "At the weekend I do gardening."
       },
       {
-        "de": "Gartenarbeit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gartenarbeit helps people in everyday life."
+        "de": "Die Gartenarbeit (NOM) macht mir viel Spaß.",
+        "en": "I really enjoy gardening."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gartenarbeit (AKK) regelmäßig?",
-      "en": "Do you use Gartenarbeit regularly?"
+      "de": "Magst du Gartenarbeit?",
+      "en": "Do you like gardening?"
     }
   },
   {
-    "german": "Pflanze",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Pflanzen",
-    "english": "plant",
-    "level": "A2",
-    "related": [
-      "der Garten",
-      "wachsen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Pflanze (AKK) für den Alltag.",
-        "en": "I need Pflanze for everyday life."
-      },
-      {
-        "de": "Pflanze hilft dem Menschen (DAT) im Alltag.",
-        "en": "Pflanze helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Pflanze (AKK) regelmäßig?",
-      "en": "Do you use Pflanze regularly?"
-    }
-  },
-  {
-    "german": "Brettspiel",
+    "german": "das Brettspiel",
     "wordType": "noun",
     "article": "das",
     "plural": "die Brettspiele",
@@ -15829,21 +14062,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Brettspiel (AKK) für den Alltag.",
-        "en": "I need Brettspiel for everyday life."
+        "de": "Am Abend spielen wir ein Brettspiel (AKK) mit der Familie (DAT).",
+        "en": "In the evening we play a board game with the family."
       },
       {
-        "de": "Brettspiel hilft dem Menschen (DAT) im Alltag.",
-        "en": "Brettspiel helps people in everyday life."
+        "de": "Das Brettspiel (NOM) ist für zwei bis sechs Personen.",
+        "en": "The board game is for two to six people."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Brettspiel (AKK) regelmäßig?",
-      "en": "Do you use Brettspiel regularly?"
+      "de": "Welches Brettspiel spielst du gern?",
+      "en": "Which board game do you like playing?"
     }
   },
   {
-    "german": "Kochkurs",
+    "german": "der Kochkurs",
     "wordType": "noun",
     "article": "der",
     "plural": "die Kochkurse",
@@ -15855,21 +14088,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Kochkurs (AKK) für den Alltag.",
-        "en": "I need Kochkurs for everyday life."
+        "de": "Ich mache einen Kochkurs (AKK) für italienische Küche.",
+        "en": "I'm doing a cookery course for Italian cuisine."
       },
       {
-        "de": "Kochkurs hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kochkurs helps people in everyday life."
+        "de": "Der Kochkurs (NOM) findet jeden Donnerstag statt.",
+        "en": "The cookery course takes place every Thursday."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Kochkurs (AKK) regelmäßig?",
-      "en": "Do you use Kochkurs regularly?"
+      "de": "Hast du schon mal einen Kochkurs gemacht?",
+      "en": "Have you ever done a cookery course?"
     }
   },
   {
-    "german": "Töpfern",
+    "german": "das Töpfern",
     "wordType": "noun",
     "article": "das",
     "plural": "die Töpferarbeiten",
@@ -15881,17 +14114,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Töpfern (AKK) für den Alltag.",
-        "en": "I need Töpfern for everyday life."
+        "de": "Töpfern ist ein entspannendes Hobby.",
+        "en": "Pottery is a relaxing hobby."
       },
       {
-        "de": "Töpfern hilft dem Menschen (DAT) im Alltag.",
-        "en": "Töpfern helps people in everyday life."
+        "de": "Beim Töpfern (DAT) mache ich Tassen und Teller.",
+        "en": "When doing pottery I make cups and plates."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Töpfern (AKK) regelmäßig?",
-      "en": "Do you use Töpfern regularly?"
+      "de": "Hast du schon mal Töpfern ausprobiert?",
+      "en": "Have you ever tried pottery?"
     }
   },
   {
@@ -15907,125 +14140,79 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte basteln heute üben (AKK).",
-        "en": "I would like to practise basteln today."
+        "de": "Die Kinder basteln Sterne (AKK) für Weihnachten.",
+        "en": "The children are making stars for Christmas."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Am Wochenende bastle ich gern mit Papier (DAT).",
+        "en": "At the weekend I like doing crafts with paper."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du basteln heute (AKK) erklären?",
-      "en": "Can you explain basteln today?"
-    }
-  },
-  {
-    "german": "fotografieren",
-    "wordType": "verb",
-    "article": "",
-    "plural": "",
-    "english": "to photograph",
-    "level": "A2",
-    "related": [
-      "die Kamera",
-      "das Bild"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich möchte fotografieren heute üben (AKK).",
-        "en": "I would like to practise fotografieren today."
-      },
-      {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Kannst du fotografieren heute (AKK) erklären?",
-      "en": "Can you explain fotografieren today?"
-    }
-  },
-  {
-    "german": "singen",
-    "wordType": "verb",
-    "article": "",
-    "plural": "",
-    "english": "to sing",
-    "level": "A2",
-    "related": [
-      "der Chor",
-      "die Musik"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich möchte singen heute üben (AKK).",
-        "en": "I would like to practise singen today."
-      },
-      {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Kannst du singen heute (AKK) erklären?",
-      "en": "Can you explain singen today?"
+      "de": "Hast du als Kind gern gebastelt?",
+      "en": "Did you like doing crafts as a child?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebastelt"
     }
   },
   {
     "german": "kreativ",
     "wordType": "adjective",
-    "article": "",
-    "plural": "",
+    "article": null,
+    "plural": null,
     "english": "creative",
     "level": "A2",
     "related": [
-      "die Kunst",
-      "basteln"
+      "die Kreativität (creativity)",
+      "einfallsreich (resourceful)",
+      "die Kunst"
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders kreativ (NOM).",
-        "en": "That is particularly kreativ."
+        "de": "Sie findet immer kreative Lösungen (AKK) für Probleme (AKK).",
+        "en": "She always finds creative solutions to problems."
       },
       {
-        "de": "Viele Menschen finden diese Idee kreativ (AKK).",
-        "en": "Many people find this idea kreativ."
+        "de": "Der Unterricht soll kreativer und abwechslungsreicher werden.",
+        "en": "The lessons are meant to become more creative and varied."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das kreativ (NOM)?",
-      "en": "Do you find that kreativ?"
+      "de": "Bei welcher Aufgabe (DAT) fühlst du dich (AKK) besonders kreativ?",
+      "en": "With which task do you feel particularly creative?"
     }
   },
   {
     "german": "spannend",
     "wordType": "adjective",
-    "article": "",
-    "plural": "",
+    "article": null,
+    "plural": null,
     "english": "exciting",
     "level": "A2",
     "related": [
-      "der Roman",
-      "lesen"
+      "die Spannung (suspense/excitement)",
+      "interessant (interesting)",
+      "der Roman"
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders spannend (NOM).",
-        "en": "That is particularly spannend."
+        "de": "Das Buch wird gegen Ende (AKK) immer spannender.",
+        "en": "The book gets more and more exciting towards the end."
       },
       {
-        "de": "Viele Menschen finden diese Idee spannend (AKK).",
-        "en": "Many people find this idea spannend."
+        "de": "Sie findet ihre neue Arbeit (AKK) sehr spannend.",
+        "en": "She finds her new job very exciting."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das spannend (NOM)?",
-      "en": "Do you find that spannend?"
+      "de": "Was war das Spannendste, das (AKK) du in letzter Zeit (DAT) erlebt hast?",
+      "en": "What was the most exciting thing you've experienced recently?"
     }
   },
   {
-    "german": "Freundschaft",
+    "german": "die Freundschaft",
     "wordType": "noun",
     "article": "die",
     "plural": "die Freundschaften",
@@ -16033,25 +14220,26 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Freund",
-      "vertrauen"
+      "vertrauen",
+      "freundlich (friendly)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Freundschaft (AKK) für den Alltag.",
-        "en": "I need Freundschaft for everyday life."
+        "de": "Unsere Freundschaft (NOM) ist mir sehr wichtig.",
+        "en": "Our friendship is very important to me."
       },
       {
-        "de": "Freundschaft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Freundschaft helps people in everyday life."
+        "de": "Die Freundschaft (NOM) begann in der Schule.",
+        "en": "The friendship started at school."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Freundschaft (AKK) regelmäßig?",
-      "en": "Do you use Freundschaft regularly?"
+      "de": "Was ist für dich wichtig in einer Freundschaft?",
+      "en": "What is important to you in a friendship?"
     }
   },
   {
-    "german": "Beziehung",
+    "german": "die Beziehung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Beziehungen",
@@ -16059,51 +14247,26 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "lieben",
-      "der Partner"
+      "der Partner",
+      "die Freundschaft (friendship)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Beziehung (AKK) für den Alltag.",
-        "en": "I need Beziehung for everyday life."
+        "de": "Sie haben eine gute Beziehung (AKK) zu ihren Eltern (DAT).",
+        "en": "They have a good relationship with their parents."
       },
       {
-        "de": "Beziehung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Beziehung helps people in everyday life."
+        "de": "Die Beziehung (NOM) ist nach drei Jahren zu Ende.",
+        "en": "The relationship ended after three years."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Beziehung (AKK) regelmäßig?",
-      "en": "Do you use Beziehung regularly?"
+      "de": "Bist du in einer Beziehung?",
+      "en": "Are you in a relationship?"
     }
   },
   {
-    "german": "Partner",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Partner",
-    "english": "partner",
-    "level": "A2",
-    "related": [
-      "die Beziehung",
-      "zusammenleben"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Partner (AKK) für den Alltag.",
-        "en": "I need Partner for everyday life."
-      },
-      {
-        "de": "Partner hilft dem Menschen (DAT) im Alltag.",
-        "en": "Partner helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Partner (AKK) regelmäßig?",
-      "en": "Do you use Partner regularly?"
-    }
-  },
-  {
-    "german": "Partnerin",
+    "german": "die Partnerin",
     "wordType": "noun",
     "article": "die",
     "plural": "die Partnerinnen",
@@ -16115,21 +14278,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Partnerin (AKK) für den Alltag.",
-        "en": "I need Partnerin for everyday life."
+        "de": "Er stellt uns seine Partnerin (AKK) vor.",
+        "en": "He introduces his partner to us."
       },
       {
-        "de": "Partnerin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Partnerin helps people in everyday life."
+        "de": "Seine Partnerin (NOM) kommt aus Spanien.",
+        "en": "His partner comes from Spain."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Partnerin (AKK) regelmäßig?",
-      "en": "Do you use Partnerin regularly?"
+      "de": "Kommt deine Partnerin auch zur Party?",
+      "en": "Is your partner coming to the party too?"
     }
   },
   {
-    "german": "Bekanntschaft",
+    "german": "die Bekanntschaft",
     "wordType": "noun",
     "article": "die",
     "plural": "die Bekanntschaften",
@@ -16141,21 +14304,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Bekanntschaft (AKK) für den Alltag.",
-        "en": "I need Bekanntschaft for everyday life."
+        "de": "Im Urlaub habe ich eine nette Bekanntschaft (AKK) gemacht.",
+        "en": "I met a nice person on holiday."
       },
       {
-        "de": "Bekanntschaft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Bekanntschaft helps people in everyday life."
+        "de": "Die Bekanntschaft (NOM) mit ihm hat mir geholfen.",
+        "en": "Getting to know him helped me."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Bekanntschaft (AKK) regelmäßig?",
-      "en": "Do you use Bekanntschaft regularly?"
+      "de": "Wo hast du diese Bekanntschaft gemacht?",
+      "en": "Where did you meet this person?"
     }
   },
   {
-    "german": "Nachbar",
+    "german": "der Nachbar",
     "wordType": "noun",
     "article": "der",
     "plural": "die Nachbarn",
@@ -16163,25 +14326,26 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Nachbarschaft",
-      "helfen"
+      "helfen",
+      "wohnen (to live/reside)"
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Nachbar (AKK) für den Alltag.",
-        "en": "I need Nachbar for everyday life."
+        "de": "Unser Nachbar (NOM) gießt die Blumen, wenn wir im Urlaub sind.",
+        "en": "Our neighbour waters the flowers when we're on holiday."
       },
       {
-        "de": "Nachbar hilft dem Menschen (DAT) im Alltag.",
-        "en": "Nachbar helps people in everyday life."
+        "de": "Ich lade die Nachbarn (AKK) zur Party ein.",
+        "en": "I'm inviting the neighbours to the party."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Nachbar (AKK) regelmäßig?",
-      "en": "Do you use Nachbar regularly?"
+      "de": "Kennst du deine Nachbarn?",
+      "en": "Do you know your neighbours?"
     }
   },
   {
-    "german": "Nachbarin",
+    "german": "die Nachbarin",
     "wordType": "noun",
     "article": "die",
     "plural": "die Nachbarinnen",
@@ -16193,47 +14357,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Nachbarin (AKK) für den Alltag.",
-        "en": "I need Nachbarin for everyday life."
+        "de": "Meine Nachbarin (NOM) hat einen kleinen Hund.",
+        "en": "My neighbour has a little dog."
       },
       {
-        "de": "Nachbarin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Nachbarin helps people in everyday life."
+        "de": "Ich helfe der Nachbarin (DAT) mit den Einkäufen (DAT).",
+        "en": "I help my neighbour with her shopping."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Nachbarin (AKK) regelmäßig?",
-      "en": "Do you use Nachbarin regularly?"
+      "de": "Ist deine Nachbarin nett?",
+      "en": "Is your neighbour nice?"
     }
   },
   {
-    "german": "Einladung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Einladungen",
-    "english": "invitation",
-    "level": "A2",
-    "related": [
-      "einladen",
-      "die Party"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Einladung (AKK) für den Alltag.",
-        "en": "I need Einladung for everyday life."
-      },
-      {
-        "de": "Einladung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Einladung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Einladung (AKK) regelmäßig?",
-      "en": "Do you use Einladung regularly?"
-    }
-  },
-  {
-    "german": "Besuch",
+    "german": "der Besuch",
     "wordType": "noun",
     "article": "der",
     "plural": "die Besuche",
@@ -16245,21 +14383,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Besuch (AKK) für den Alltag.",
-        "en": "I need Besuch for everyday life."
+        "de": "Am Wochenende bekommen wir Besuch von meinen Eltern (DAT).",
+        "en": "At the weekend my parents are visiting us."
       },
       {
-        "de": "Besuch hilft dem Menschen (DAT) im Alltag.",
-        "en": "Besuch helps people in everyday life."
+        "de": "Der Besuch (NOM) im Museum war interessant.",
+        "en": "The visit to the museum was interesting."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Besuch (AKK) regelmäßig?",
-      "en": "Do you use Besuch regularly?"
+      "de": "Hast du oft Besuch?",
+      "en": "Do you often have visitors?"
     }
   },
   {
-    "german": "Gast",
+    "german": "der Gast",
     "wordType": "noun",
     "article": "der",
     "plural": "die Gäste",
@@ -16271,99 +14409,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gast (AKK) für den Alltag.",
-        "en": "I need Gast for everyday life."
+        "de": "Wir haben heute Abend Gäste (AKK).",
+        "en": "We have guests this evening."
       },
       {
-        "de": "Gast hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gast helps people in everyday life."
+        "de": "Der Gast (NOM) möchte noch ein Glas Wein.",
+        "en": "The guest would like another glass of wine."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gast (AKK) regelmäßig?",
-      "en": "Do you use Gast regularly?"
+      "de": "Wie viele Gäste kommen zur Party?",
+      "en": "How many guests are coming to the party?"
     }
   },
   {
-    "german": "Geschenk",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Geschenke",
-    "english": "present/gift",
-    "level": "A2",
-    "related": [
-      "schenken",
-      "der Geburtstag"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Geschenk (AKK) für den Alltag.",
-        "en": "I need Geschenk for everyday life."
-      },
-      {
-        "de": "Geschenk hilft dem Menschen (DAT) im Alltag.",
-        "en": "Geschenk helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Geschenk (AKK) regelmäßig?",
-      "en": "Do you use Geschenk regularly?"
-    }
-  },
-  {
-    "german": "Geburtstag",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Geburtstage",
-    "english": "birthday",
-    "level": "A2",
-    "related": [
-      "feiern",
-      "das Geschenk"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Geburtstag (AKK) für den Alltag.",
-        "en": "I need Geburtstag for everyday life."
-      },
-      {
-        "de": "Geburtstag hilft dem Menschen (DAT) im Alltag.",
-        "en": "Geburtstag helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Geburtstag (AKK) regelmäßig?",
-      "en": "Do you use Geburtstag regularly?"
-    }
-  },
-  {
-    "german": "Hochzeit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Hochzeiten",
-    "english": "wedding",
-    "level": "A2",
-    "related": [
-      "heiraten",
-      "feiern"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Hochzeit (AKK) für den Alltag.",
-        "en": "I need Hochzeit for everyday life."
-      },
-      {
-        "de": "Hochzeit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Hochzeit helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Hochzeit (AKK) regelmäßig?",
-      "en": "Do you use Hochzeit regularly?"
-    }
-  },
-  {
-    "german": "Streit",
+    "german": "der Streit",
     "wordType": "noun",
     "article": "der",
     "plural": "die Streite",
@@ -16375,21 +14435,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Streit (AKK) für den Alltag.",
-        "en": "I need Streit for everyday life."
+        "de": "Ich hatte gestern einen Streit (AKK) mit meinem Bruder (DAT).",
+        "en": "I had an argument with my brother yesterday."
       },
       {
-        "de": "Streit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Streit helps people in everyday life."
+        "de": "Der Streit (NOM) war schnell vorbei.",
+        "en": "The argument was soon over."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Streit (AKK) regelmäßig?",
-      "en": "Do you use Streit regularly?"
+      "de": "Worum ging es bei dem Streit?",
+      "en": "What was the argument about?"
     }
   },
   {
-    "german": "Entschuldigung",
+    "german": "die Entschuldigung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Entschuldigungen",
@@ -16401,21 +14461,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Entschuldigung (AKK) für den Alltag.",
-        "en": "I need Entschuldigung for everyday life."
+        "de": "Entschuldigung, können Sie mir bitte helfen?",
+        "en": "Excuse me, could you help me, please?"
       },
       {
-        "de": "Entschuldigung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Entschuldigung helps people in everyday life."
+        "de": "Er schreibt ihr eine Entschuldigung (AKK) für den Streit.",
+        "en": "He writes her an apology for the argument."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Entschuldigung (AKK) regelmäßig?",
-      "en": "Do you use Entschuldigung regularly?"
+      "de": "Wann sagt man auf Deutsch „Entschuldigung“?",
+      "en": "When do you say \"Entschuldigung\" in German?"
     }
   },
   {
-    "german": "Vertrauen",
+    "german": "das Vertrauen",
     "wordType": "noun",
     "article": "das",
     "plural": "die Vertrauen",
@@ -16427,17 +14487,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Vertrauen (AKK) für den Alltag.",
-        "en": "I need Vertrauen for everyday life."
+        "de": "Vertrauen ist in einer Beziehung sehr wichtig.",
+        "en": "Trust is very important in a relationship."
       },
       {
-        "de": "Vertrauen hilft dem Menschen (DAT) im Alltag.",
-        "en": "Vertrauen helps people in everyday life."
+        "de": "Ich habe großes Vertrauen (AKK) zu meiner Ärztin (DAT).",
+        "en": "I have great trust in my doctor."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Vertrauen (AKK) regelmäßig?",
-      "en": "Do you use Vertrauen regularly?"
+      "de": "Wem schenkst du dein Vertrauen?",
+      "en": "Who do you trust?"
     }
   },
   {
@@ -16453,17 +14513,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders gemeinsam (NOM).",
-        "en": "That is particularly gemeinsam."
+        "de": "Wir kochen am Wochenende gemeinsam.",
+        "en": "We cook together at the weekend."
       },
       {
-        "de": "Viele Menschen finden diese Idee gemeinsam (AKK).",
-        "en": "Many people find this idea gemeinsam."
+        "de": "Wir haben viele gemeinsame Interessen (AKK).",
+        "en": "We have many interests in common."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das gemeinsam (NOM)?",
-      "en": "Do you find that gemeinsam?"
+      "de": "Was macht ihr gemeinsam in der Freizeit?",
+      "en": "What do you do together in your free time?"
     }
   },
   {
@@ -16479,43 +14539,17 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders hilfsbereit (NOM).",
-        "en": "That is particularly hilfsbereit."
+        "de": "Unsere Nachbarin ist sehr hilfsbereit.",
+        "en": "Our neighbour is very helpful."
       },
       {
-        "de": "Viele Menschen finden diese Idee hilfsbereit (AKK).",
-        "en": "Many people find this idea hilfsbereit."
+        "de": "Die Kollegen sind freundlich und hilfsbereit.",
+        "en": "The colleagues are friendly and helpful."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das hilfsbereit (NOM)?",
-      "en": "Do you find that hilfsbereit?"
-    }
-  },
-  {
-    "german": "sich treffen",
-    "wordType": "verb",
-    "article": "",
-    "plural": "",
-    "english": "to meet",
-    "level": "A2",
-    "related": [
-      "der Freund",
-      "die Einladung"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich möchte sich treffen heute üben (AKK).",
-        "en": "I would like to practise sich treffen today."
-      },
-      {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Kannst du sich treffen heute (AKK) erklären?",
-      "en": "Can you explain sich treffen today?"
+      "de": "Sind die Menschen in deiner Stadt hilfsbereit?",
+      "en": "Are the people in your town helpful?"
     }
   },
   {
@@ -16531,17 +14565,21 @@ const VOCAB_A2_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte verzeihen heute üben (AKK).",
-        "en": "I would like to practise verzeihen today."
+        "de": "Verzeihen Sie, wo ist der Bahnhof?",
+        "en": "Excuse me, where is the station?"
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Ich habe ihm (DAT) den Fehler (AKK) verziehen.",
+        "en": "I forgave him the mistake."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du verzeihen heute (AKK) erklären?",
-      "en": "Can you explain verzeihen today?"
+      "de": "Kannst du mir verzeihen?",
+      "en": "Can you forgive me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verziehen"
     }
   },
   {
@@ -16672,6 +14710,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann wird das Paket zugestellt?",
       "en": "When will the package be delivered?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zugestellt"
     }
   },
   {
@@ -16724,6 +14766,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wo soll ich unterschreiben?",
       "en": "Where should I sign?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "unterschrieben"
     }
   },
   {
@@ -16776,6 +14822,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du die Rechnung schon überwiesen?",
       "en": "Have you already paid (transferred) the bill?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "überwiesen"
     }
   },
   {
@@ -16802,6 +14852,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wo kann ich Bargeld einzahlen?",
       "en": "Where can I deposit cash?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "eingezahlt"
     }
   },
   {
@@ -16828,6 +14882,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du schon Geld abgehoben?",
       "en": "Have you already withdrawn money?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgehoben"
     }
   },
   {
@@ -17010,6 +15068,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann schickst du die Bewerbung ab?",
       "en": "When are you sending off the application?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgeschickt"
     }
   },
   {
@@ -17322,6 +15384,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Bist du schon am Museum vorbeigegangen?",
       "en": "Have you already walked past the museum?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "vorbeigegangen"
     }
   },
   {
@@ -18102,6 +16168,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann habt ihr die Küche renoviert?",
       "en": "When did you renovate the kitchen?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "renoviert"
     }
   },
   {
@@ -18154,6 +16224,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wo kann ich hier einchecken?",
       "en": "Where can I check in here?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "eingecheckt"
     }
   },
   {
@@ -18284,6 +16358,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann landet euer Flugzeug?",
       "en": "When does your plane land?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gelandet"
     }
   },
   {
@@ -18310,6 +16388,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Um wie viel Uhr startet der Flug?",
       "en": "What time does the flight take off?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gestartet"
     }
   },
   {
@@ -18752,6 +16834,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Bis wann muss man sich (AKK) einschreiben?",
       "en": "By when do you have to enroll?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "eingeschrieben"
     }
   },
   {
@@ -19038,6 +17124,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) schon exmatrikuliert?",
       "en": "Have you already deregistered?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "exmatrikuliert"
     }
   },
   {
@@ -19298,6 +17388,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann wirst du befördert?",
       "en": "When will you be promoted?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "befördert"
     }
   },
   {
@@ -19428,6 +17522,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Warum delegierst du diese Aufgabe nicht?",
       "en": "Why don't you delegate this task?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "delegiert"
     }
   },
   {
@@ -19792,6 +17890,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wen wollt ihr als Nächstes einstellen?",
       "en": "Who do you want to hire next?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "eingestellt"
     }
   },
   {
@@ -19818,6 +17920,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Warum hat man sie entlassen?",
       "en": "Why was she fired?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "entlassen"
     }
   },
   {
@@ -19974,6 +18080,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie bist du in der Firma aufgestiegen?",
       "en": "How did you advance in the company?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "aufgestiegen"
     }
   },
   {
@@ -20208,6 +18318,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Recycelst du regelmäßig?",
       "en": "Do you recycle regularly?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "recycelt"
     }
   },
   {
@@ -20468,6 +18582,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie können wir die Natur (AKK) besser schützen?",
       "en": "How can we better protect nature?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschützt"
     }
   },
   {
@@ -20676,6 +18794,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Welche Tiere sterben heute aus?",
       "en": "Which animals are becoming extinct today?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "ausgestorben"
     }
   },
   {
@@ -20858,6 +18980,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann veröffentlicht ihr die Ergebnisse?",
       "en": "When will you publish the results?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "veröffentlicht"
     }
   },
   {
@@ -20910,6 +19036,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Welche Zeitschrift möchtest du abonnieren?",
       "en": "Which magazine would you like to subscribe to?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abonniert"
     }
   },
   {
@@ -20962,6 +19092,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was streamst du am liebsten?",
       "en": "What do you like to stream the most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gestreamt"
     }
   },
   {
@@ -21196,6 +19330,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Warum zensiert man diese Nachricht?",
       "en": "Why is this news being censored?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zensiert"
     }
   },
   {
@@ -22288,6 +20426,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Mit wem hast du dich (AKK) heute verabredet?",
       "en": "Who did you arrange to meet with today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verabredet"
     }
   },
   {
@@ -22314,6 +20456,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Woran musst du dich (AKK) noch gewöhnen?",
       "en": "What do you still need to get used to?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewöhnt"
     }
   },
   {
@@ -22340,6 +20486,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wofür solltest du dich (AKK) entschuldigen?",
       "en": "What should you apologize for?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "entschuldigt"
     }
   },
   {
@@ -22366,6 +20516,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Auf wen kannst du dich (AKK) am meisten verlassen?",
       "en": "Who can you rely on the most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verlassen"
     }
   },
   {
@@ -22392,6 +20546,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Worüber streitet ihr euch (AKK) am meisten?",
       "en": "What do you argue about most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gestritten"
     }
   },
   {
@@ -22418,6 +20576,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Worüber unterhältst du dich (AKK) gern mit Freunden?",
       "en": "What do you like to chat about with friends?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "unterhalten"
     }
   },
   {
@@ -22429,7 +20591,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Information (information)",
-      "sich erkundigen (to inquire)"
+      "sich erkundigen (to inquire)",
+      "sich informieren (to inform oneself)"
     ],
     "exampleSentences": [
       {
@@ -22444,6 +20607,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie informierst du dich (AKK) über aktuelle Nachrichten?",
       "en": "How do you inform yourself about current news?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "informiert"
     }
   },
   {
@@ -22470,6 +20637,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) schon vom Kurs abgemeldet?",
       "en": "Have you already deregistered from the course?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgemeldet"
     }
   },
   {
@@ -22496,6 +20667,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie orientierst du dich (AKK) in einer fremden Stadt?",
       "en": "How do you orient yourself in an unfamiliar city?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "orientiert"
     }
   },
   {
@@ -22522,6 +20697,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie hast du dich (AKK) seit der Schule verändert?",
       "en": "How have you changed since school?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verändert"
     }
   },
   {
@@ -22548,6 +20727,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie hat sich (AKK) dein Deutsch entwickelt?",
       "en": "How has your German developed?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "entwickelt"
     }
   },
   {
@@ -22574,6 +20757,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wofür engagierst du dich (AKK) in deiner Freizeit?",
       "en": "What do you get involved in during your free time?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "engagiert"
     }
   },
   {
@@ -22585,7 +20772,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "die Bewegung (movement)",
-      "sich fit halten (to stay fit)"
+      "sich fit halten (to stay fit)",
+      "sich bewegen (to move oneself)"
     ],
     "exampleSentences": [
       {
@@ -22600,32 +20788,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie bewegst du dich (AKK) am liebsten?",
       "en": "How do you prefer to move/exercise?"
-    }
-  },
-  {
-    "german": "sich fühlen",
-    "wordType": "verb",
-    "article": null,
-    "plural": null,
-    "english": "to feel",
-    "level": "A2",
-    "related": [
-      "das Gefühl (feeling)",
-      "sich erholen (to recover)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich fühle mich (AKK) heute nicht gut.",
-        "en": "I don't feel well today."
-      },
-      {
-        "de": "Sie fühlt sich (AKK) in der neuen Wohnung sehr wohl.",
-        "en": "She feels very comfortable in the new apartment."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie fühlst du dich (AKK) nach der Arbeit?",
-      "en": "How do you feel after work?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bewegt"
     }
   },
   {
@@ -23874,6 +22040,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie tief sollte man hier bohren?",
       "en": "How deep should one drill here?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebohrt"
     }
   },
   {
@@ -23926,6 +22096,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Welche Farbe willst du für das Zimmer streichen?",
       "en": "What color do you want to paint the room?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gestrichen"
     }
   },
   {
@@ -24004,6 +22178,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was machst du, wenn ein Gerät kaputtgeht?",
       "en": "What do you do when a device breaks?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "kaputtgegangen"
     }
   },
   {
@@ -24056,6 +22234,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie lange dauert es, das Regal zu montieren?",
       "en": "How long does it take to assemble the shelf?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "montiert"
     }
   },
   {
@@ -24472,6 +22654,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Worauf stoßt ihr heute Abend an?",
       "en": "What are you toasting to tonight?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angestoßen"
     }
   },
   {
@@ -24576,6 +22762,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Womit dekorierst du das Zimmer (AKK)?",
       "en": "What are you decorating the room with?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "dekoriert"
     }
   },
   {
@@ -24706,6 +22896,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann packst du deine Geschenke (AKK) aus?",
       "en": "When do you unwrap your presents?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgepackt"
     }
   },
   {
@@ -24992,6 +23186,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wer füttert heute den Hund (AKK)?",
       "en": "Who's feeding the dog today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefüttert"
     }
   },
   {
@@ -25200,6 +23398,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie schneidest du die Tomaten (AKK)?",
       "en": "How do you cut the tomatoes?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschnitten"
     }
   },
   {
@@ -25226,6 +23428,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Schälst du die Karotten (AKK) auch?",
       "en": "Do you peel the carrots too?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschält"
     }
   },
   {
@@ -25252,6 +23458,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie viel Käse (AKK) soll ich reiben?",
       "en": "How much cheese should I grate?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gerieben"
     }
   },
   {
@@ -25278,6 +23488,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie lange brätst du das Ei (AKK)?",
       "en": "How long do you fry the egg?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebraten"
     }
   },
   {
@@ -25304,6 +23518,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Womit würzt du den Salat (AKK)?",
       "en": "What do you season the salad with?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewürzt"
     }
   },
   {
@@ -25434,6 +23652,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie oft musst du die Soße (AKK) umrühren?",
       "en": "How often do you need to stir the sauce?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "umgerührt"
     }
   },
   {
@@ -25590,6 +23812,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was willst du heute grillen?",
       "en": "What do you want to grill today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gegrillt"
     }
   },
   {
@@ -25642,6 +23868,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie lange marinierst du das Fleisch (AKK)?",
       "en": "How long do you marinate the meat?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "mariniert"
     }
   },
   {
@@ -25694,6 +23924,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann wirst du operiert?",
       "en": "When are you having surgery?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "operiert"
     }
   },
   {
@@ -25720,6 +23954,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich schon impfen lassen?",
       "en": "Have you already been vaccinated?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geimpft"
     }
   },
   {
@@ -25835,7 +24073,8 @@ const VOCAB_A2_EXTRA = [
     "level": "A2",
     "related": [
       "der Gips (plaster cast)",
-      "der Unfall (accident)"
+      "der Unfall (accident)",
+      "der Bruch (break/fracture)"
     ],
     "exampleSentences": [
       {
@@ -25850,6 +24089,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dir schon einmal etwas gebrochen?",
       "en": "Have you ever broken a bone?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebrochen"
     }
   },
   {
@@ -26188,6 +24431,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was erwartest du von diesem Treffen (DAT)?",
       "en": "What do you expect from this meeting?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erwartet"
     }
   },
   {
@@ -26214,6 +24461,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Warum bezweifelst du meine Aussage (AKK)?",
       "en": "Why do you doubt my statement?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bezweifelt"
     }
   },
   {
@@ -26240,6 +24491,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Erlaubt dir dein Chef die Reise (AKK)?",
       "en": "Does your boss allow you the trip?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erlaubt"
     }
   },
   {
@@ -26266,6 +24521,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was verbietet dir dein Arzt?",
       "en": "What does your doctor forbid you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verboten"
     }
   },
   {
@@ -26292,6 +24551,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du etwas Ungewöhnliches bemerkt?",
       "en": "Did you notice anything unusual?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bemerkt"
     }
   },
   {
@@ -26318,6 +24581,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Leihst du mir dein Buch (AKK)?",
       "en": "Will you lend me your book?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geliehen"
     }
   },
   {
@@ -26344,6 +24611,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dir schon das Buch (AKK) ausgeliehen?",
       "en": "Have you already borrowed the book?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgeliehen"
     }
   },
   {
@@ -26370,6 +24641,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Möchtest du die Schicht (AKK) mit mir tauschen?",
       "en": "Would you like to swap shifts with me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "getauscht"
     }
   },
   {
@@ -26396,6 +24671,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie erreichst du dein Ziel (AKK)?",
       "en": "How do you reach your goal?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erreicht"
     }
   },
   {
@@ -26422,6 +24701,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was verlangt dein Chef von dir?",
       "en": "What does your boss demand of you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verlangt"
     }
   },
   {
@@ -26448,6 +24731,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du den Satz (AKK) ergänzen?",
       "en": "Can you complete the sentence?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ergänzt"
     }
   },
   {
@@ -26474,6 +24761,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du die Reservierung (AKK) schon bestätigt?",
       "en": "Have you already confirmed the reservation?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bestätigt"
     }
   },
   {
@@ -26500,6 +24791,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Warum lehnst du den Vorschlag (AKK) ab?",
       "en": "Why are you rejecting the proposal?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgelehnt"
     }
   },
   {
@@ -26526,6 +24821,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Stimmst du meiner Idee (DAT) zu?",
       "en": "Do you agree with my idea?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zugestimmt"
     }
   },
   {
@@ -26552,6 +24851,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Warum widersprichst du mir (DAT) ständig?",
       "en": "Why do you keep contradicting me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "widersprochen"
     }
   },
   {
@@ -26578,6 +24881,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wie überzeugst du deine Kollegen (AKK)?",
       "en": "How do you convince your colleagues?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "überzeugt"
     }
   },
   {
@@ -26604,6 +24911,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Gibst du deinen Fehler (AKK) zu?",
       "en": "Do you admit your mistake?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zugegeben"
     }
   },
   {
@@ -26630,6 +24941,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Warum leugnest du das?",
       "en": "Why do you deny that?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geleugnet"
     }
   },
   {
@@ -26656,6 +24971,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Was behauptet er genau?",
       "en": "What exactly does he claim?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "behauptet"
     }
   },
   {
@@ -26864,6 +25183,10 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Warum bist du durch die Prüfung (AKK) gefallen?",
       "en": "Why did you fail the exam?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "durchgefallen"
     }
   },
   {
@@ -26942,6 +25265,8488 @@ const VOCAB_A2_EXTRA = [
     "practiceQuestion": {
       "de": "Wann musst du den Plan (AKK) vorlegen?",
       "en": "When do you have to submit the plan?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vorgelegt"
+    }
+  },
+  {
+    "german": "der Vorname",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Vornamen",
+    "english": "first name",
+    "level": "A2",
+    "related": [
+      "der Nachname (surname)",
+      "das Formular (form)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bitte schreiben Sie Ihren Vornamen (AKK) hier.",
+        "en": "Please write your first name here."
+      },
+      {
+        "de": "Mein Vorname ist Anna, mein Nachname Schulz.",
+        "en": "My first name is Anna, my surname Schulz."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie ist Ihr Vorname?",
+      "en": "What is your first name?"
+    }
+  },
+  {
+    "german": "der Nachname",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Nachnamen",
+    "english": "surname/last name",
+    "level": "A2",
+    "related": [
+      "der Vorname (first name)",
+      "buchstabieren (to spell)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Können Sie Ihren Nachnamen (AKK) buchstabieren?",
+        "en": "Can you spell your surname?"
+      },
+      {
+        "de": "Nach der Hochzeit (DAT) hat sie einen neuen Nachnamen (AKK).",
+        "en": "After the wedding she has a new surname."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie schreibt man Ihren Nachnamen?",
+      "en": "How do you write your surname?"
+    }
+  },
+  {
+    "german": "der Familienname",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Familiennamen",
+    "english": "family name",
+    "level": "A2",
+    "related": [
+      "der Vorname (first name)",
+      "die Familie (family)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Tragen Sie Ihren Familiennamen (AKK) in das Formular (AKK) ein.",
+        "en": "Enter your family name in the form."
+      },
+      {
+        "de": "Unser Familienname kommt aus Polen.",
+        "en": "Our family name comes from Poland."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welcher Familienname steht auf der Klingel (DAT)?",
+      "en": "Which family name is on the doorbell?"
+    }
+  },
+  {
+    "german": "der Familienstand",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "marital status",
+    "level": "A2",
+    "related": [
+      "ledig (single)",
+      "verheiratet (married)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Formular (DAT) fragt man nach dem Familienstand (DAT).",
+        "en": "The form asks about marital status."
+      },
+      {
+        "de": "Familienstand: ledig.",
+        "en": "Marital status: single."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was ist Ihr Familienstand?",
+      "en": "What is your marital status?"
+    }
+  },
+  {
+    "german": "der Geburtsort",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Geburtsorte",
+    "english": "place of birth",
+    "level": "A2",
+    "related": [
+      "das Geburtsdatum (date of birth)",
+      "geboren (born)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Geburtsort ist Hamburg.",
+        "en": "My place of birth is Hamburg."
+      },
+      {
+        "de": "Bitte geben Sie auch den Geburtsort (AKK) an.",
+        "en": "Please also state the place of birth."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist Ihr Geburtsort?",
+      "en": "Where is your place of birth?"
+    }
+  },
+  {
+    "german": "der Ausweis",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Ausweise",
+    "english": "ID card",
+    "level": "A2",
+    "related": [
+      "der Pass (passport)",
+      "zeigen (to show)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Kann ich bitte Ihren Ausweis (AKK) sehen?",
+        "en": "Can I see your ID, please?"
+      },
+      {
+        "de": "Ich habe meinen Ausweis (AKK) zu Hause vergessen.",
+        "en": "I forgot my ID at home."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du deinen Ausweis dabei?",
+      "en": "Do you have your ID with you?"
+    }
+  },
+  {
+    "german": "die Auskunft",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Auskünfte",
+    "english": "information/information desk",
+    "level": "A2",
+    "related": [
+      "die Information (information)",
+      "fragen (to ask)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Fragen Sie bitte an der Auskunft (DAT).",
+        "en": "Please ask at the information desk."
+      },
+      {
+        "de": "Die Frau gibt mir (DAT) eine Auskunft (AKK) über die Züge (AKK).",
+        "en": "The woman gives me information about the trains."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist hier die Auskunft?",
+      "en": "Where is the information desk here?"
+    }
+  },
+  {
+    "german": "der Stempel",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Stempel",
+    "english": "stamp (rubber stamp)",
+    "level": "A2",
+    "related": [
+      "das Amt (office)",
+      "das Formular (form)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Auf dem Formular (DAT) fehlt noch ein Stempel.",
+        "en": "A stamp is still missing on the form."
+      },
+      {
+        "de": "Der Beamte macht einen Stempel (AKK) in meinen Pass (AKK).",
+        "en": "The official puts a stamp in my passport."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Brauche ich dafür einen Stempel?",
+      "en": "Do I need a stamp for that?"
+    }
+  },
+  {
+    "german": "die Vorwahl",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Vorwahlen",
+    "english": "area code/dialling code",
+    "level": "A2",
+    "related": [
+      "die Telefonnummer (phone number)",
+      "anrufen (to call)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Vorwahl von Berlin ist 030.",
+        "en": "The area code for Berlin is 030."
+      },
+      {
+        "de": "Vergiss die Vorwahl (AKK) nicht!",
+        "en": "Don't forget the area code!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie ist die Vorwahl für Deutschland?",
+      "en": "What is the dialling code for Germany?"
+    }
+  },
+  {
+    "german": "der Buchstabe",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Buchstaben",
+    "english": "letter (of the alphabet)",
+    "level": "A2",
+    "related": [
+      "buchstabieren (to spell)",
+      "das Alphabet (alphabet)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das deutsche Alphabet hat 26 Buchstaben und drei Umlaute.",
+        "en": "The German alphabet has 26 letters and three umlauts."
+      },
+      {
+        "de": "Schreib den ersten Buchstaben (AKK) groß.",
+        "en": "Write the first letter in capitals."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Mit welchem Buchstaben beginnt dein Name?",
+      "en": "What letter does your name start with?"
+    }
+  },
+  {
+    "german": "buchstabieren",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to spell",
+    "level": "A2",
+    "related": [
+      "der Buchstabe (letter)",
+      "der Name (name)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Können Sie das bitte buchstabieren?",
+        "en": "Can you spell that, please?"
+      },
+      {
+        "de": "Ich buchstabiere meinen Namen (AKK): M-Ü-L-L-E-R.",
+        "en": "I'll spell my name: M-Ü-L-L-E-R."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie buchstabiert man deine Straße?",
+      "en": "How do you spell your street?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "buchstabiert"
+    }
+  },
+  {
+    "german": "das Ausland",
+    "wordType": "noun",
+    "article": "das",
+    "plural": null,
+    "english": "abroad/foreign countries",
+    "level": "A2",
+    "related": [
+      "die Reise (trip)",
+      "fremd (foreign)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Bruder arbeitet seit zwei Jahren im Ausland (DAT).",
+        "en": "My brother has been working abroad for two years."
+      },
+      {
+        "de": "Fährst du im Sommer ins Ausland (AKK)?",
+        "en": "Are you going abroad in the summer?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warst du schon einmal im Ausland?",
+      "en": "Have you ever been abroad?"
+    }
+  },
+  {
+    "german": "der Ausländer",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Ausländer",
+    "english": "foreigner",
+    "level": "A2",
+    "related": [
+      "die Ausländerin (female foreigner)",
+      "das Ausland (abroad)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Stadt (DAT) leben viele Ausländer.",
+        "en": "Many foreigners live in the city."
+      },
+      {
+        "de": "Als Ausländer braucht man ein Visum (AKK).",
+        "en": "As a foreigner you need a visa."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es in deinem Kurs viele Ausländer?",
+      "en": "Are there many foreigners in your course?"
+    }
+  },
+  {
+    "german": "der Einwohner",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Einwohner",
+    "english": "inhabitant/resident",
+    "level": "A2",
+    "related": [
+      "die Stadt (city)",
+      "wohnen (to live)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Unsere Stadt hat 50.000 Einwohner.",
+        "en": "Our town has 50,000 inhabitants."
+      },
+      {
+        "de": "Alle Einwohner bekommen einen Brief (AKK) von der Stadt (DAT).",
+        "en": "All residents get a letter from the city."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Einwohner hat dein Ort?",
+      "en": "How many inhabitants does your town have?"
+    }
+  },
+  {
+    "german": "der Bürgermeister",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Bürgermeister",
+    "english": "mayor",
+    "level": "A2",
+    "related": [
+      "die Bürgermeisterin (female mayor)",
+      "die Stadt (town)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Bürgermeister eröffnet das Fest (AKK).",
+        "en": "The mayor opens the festival."
+      },
+      {
+        "de": "Wir wählen im Mai einen neuen Bürgermeister (AKK).",
+        "en": "We are electing a new mayor in May."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie heißt der Bürgermeister in deiner Stadt?",
+      "en": "What is the name of the mayor in your town?"
+    }
+  },
+  {
+    "german": "die Polizei",
+    "wordType": "noun",
+    "article": "die",
+    "plural": null,
+    "english": "police",
+    "level": "A2",
+    "related": [
+      "der Polizist (police officer)",
+      "der Unfall (accident)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ruf sofort die Polizei (AKK)!",
+        "en": "Call the police immediately!"
+      },
+      {
+        "de": "Die Polizei kontrolliert den Verkehr (AKK).",
+        "en": "The police are checking the traffic."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie ist die Nummer der Polizei in Deutschland?",
+      "en": "What is the police number in Germany?"
+    }
+  },
+  {
+    "german": "die Feuerwehr",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Feuerwehren",
+    "english": "fire brigade",
+    "level": "A2",
+    "related": [
+      "das Feuer (fire)",
+      "der Notruf (emergency call)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Feuerwehr kommt in fünf Minuten.",
+        "en": "The fire brigade will come in five minutes."
+      },
+      {
+        "de": "Mein Nachbar arbeitet bei der Feuerwehr (DAT).",
+        "en": "My neighbour works for the fire brigade."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Nummer hat die Feuerwehr?",
+      "en": "What number does the fire brigade have?"
+    }
+  },
+  {
+    "german": "die Post",
+    "wordType": "noun",
+    "article": "die",
+    "plural": null,
+    "english": "post office/mail",
+    "level": "A2",
+    "related": [
+      "der Brief (letter)",
+      "das Paket (parcel)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich bringe das Paket (AKK) zur Post (DAT).",
+        "en": "I'm taking the parcel to the post office."
+      },
+      {
+        "de": "Ist heute Post für mich gekommen?",
+        "en": "Has any mail come for me today?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann hat die Post geöffnet?",
+      "en": "When is the post office open?"
+    }
+  },
+  {
+    "german": "das Päckchen",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Päckchen",
+    "english": "small parcel",
+    "level": "A2",
+    "related": [
+      "das Paket (parcel)",
+      "schicken (to send)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich schicke meiner Mutter (DAT) ein Päckchen (AKK).",
+        "en": "I'm sending my mother a small parcel."
+      },
+      {
+        "de": "Das Päckchen kostet weniger als ein Paket.",
+        "en": "The small parcel costs less than a parcel."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du das Päckchen schon abgeholt?",
+      "en": "Have you already picked up the small parcel?"
+    }
+  },
+  {
+    "german": "die Notiz",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Notizen",
+    "english": "note",
+    "level": "A2",
+    "related": [
+      "der Zettel (slip of paper)",
+      "notieren (to note down)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich mache mir (DAT) im Kurs (DAT) viele Notizen (AKK).",
+        "en": "I take a lot of notes in the course."
+      },
+      {
+        "de": "Die Notiz liegt auf dem Schreibtisch (DAT).",
+        "en": "The note is on the desk."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du eine Notiz für mich?",
+      "en": "Do you have a note for me?"
+    }
+  },
+  {
+    "german": "notieren",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to note down",
+    "level": "A2",
+    "related": [
+      "die Notiz (note)",
+      "aufschreiben (to write down)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich notiere die Telefonnummer (AKK) im Handy (DAT).",
+        "en": "I note the phone number in my mobile."
+      },
+      {
+        "de": "Notieren Sie bitte den Termin (AKK).",
+        "en": "Please note down the appointment."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du die Adresse notiert?",
+      "en": "Did you note down the address?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "notiert"
+    }
+  },
+  {
+    "german": "der Zettel",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Zettel",
+    "english": "slip of paper/note",
+    "level": "A2",
+    "related": [
+      "die Notiz (note)",
+      "das Papier (paper)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich schreibe die Einkaufsliste auf einen Zettel (AKK).",
+        "en": "I write the shopping list on a slip of paper."
+      },
+      {
+        "de": "Auf dem Zettel (DAT) steht seine Nummer.",
+        "en": "His number is on the note."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du einen Zettel für mich?",
+      "en": "Do you have a piece of paper for me?"
+    }
+  },
+  {
+    "german": "die Badewanne",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Badewannen",
+    "english": "bathtub",
+    "level": "A2",
+    "related": [
+      "die Dusche (shower)",
+      "baden (to bathe)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Kinder spielen in der Badewanne (DAT).",
+        "en": "The children are playing in the bathtub."
+      },
+      {
+        "de": "Unsere Wohnung hat leider keine Badewanne (AKK).",
+        "en": "Unfortunately our flat has no bathtub."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du lieber eine Badewanne oder eine Dusche?",
+      "en": "Do you prefer a bathtub or a shower?"
+    }
+  },
+  {
+    "german": "baden",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to bathe/take a bath",
+    "level": "A2",
+    "related": [
+      "die Badewanne (bathtub)",
+      "schwimmen (to swim)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Am Abend bade ich gern.",
+        "en": "I like to have a bath in the evening."
+      },
+      {
+        "de": "Im Sommer baden wir im See (DAT).",
+        "en": "In summer we bathe in the lake."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Badest du oder duschst du lieber?",
+      "en": "Do you prefer bathing or showering?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebadet"
+    }
+  },
+  {
+    "german": "der Flur",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Flure",
+    "english": "hallway",
+    "level": "A2",
+    "related": [
+      "die Wohnung (flat)",
+      "die Tür (door)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Stell die Schuhe (AKK) bitte in den Flur (AKK).",
+        "en": "Please put the shoes in the hallway."
+      },
+      {
+        "de": "Im Flur (DAT) hängt ein großer Spiegel.",
+        "en": "There is a big mirror in the hallway."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist der Lichtschalter im Flur?",
+      "en": "Where is the light switch in the hallway?"
+    }
+  },
+  {
+    "german": "das Erdgeschoss",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Erdgeschosse",
+    "english": "ground floor",
+    "level": "A2",
+    "related": [
+      "der Stock (floor)",
+      "die Etage (storey)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir wohnen im Erdgeschoss (DAT).",
+        "en": "We live on the ground floor."
+      },
+      {
+        "de": "Die Rezeption ist im Erdgeschoss (DAT).",
+        "en": "Reception is on the ground floor."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist das Café im Erdgeschoss?",
+      "en": "Is the café on the ground floor?"
+    }
+  },
+  {
+    "german": "die Etage",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Etagen",
+    "english": "floor/storey",
+    "level": "A2",
+    "related": [
+      "das Stockwerk (storey)",
+      "der Aufzug (lift)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Büro ist in der dritten Etage (DAT).",
+        "en": "The office is on the third floor."
+      },
+      {
+        "de": "Wir nehmen den Aufzug (AKK) in die fünfte Etage (AKK).",
+        "en": "We take the lift to the fifth floor."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "In welcher Etage wohnst du?",
+      "en": "Which floor do you live on?"
+    }
+  },
+  {
+    "german": "das Stockwerk",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Stockwerke",
+    "english": "storey/floor",
+    "level": "A2",
+    "related": [
+      "die Etage (floor)",
+      "das Gebäude (building)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Haus hat vier Stockwerke.",
+        "en": "The house has four storeys."
+      },
+      {
+        "de": "Im obersten Stockwerk (DAT) ist ein Restaurant.",
+        "en": "There is a restaurant on the top floor."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Stockwerke hat das Gebäude?",
+      "en": "How many floors does the building have?"
+    }
+  },
+  {
+    "german": "das Gebäude",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Gebäude",
+    "english": "building",
+    "level": "A2",
+    "related": [
+      "das Haus (house)",
+      "das Stockwerk (storey)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Gebäude ist über hundert Jahre alt.",
+        "en": "The building is over a hundred years old."
+      },
+      {
+        "de": "In diesem Gebäude (DAT) arbeiten 300 Menschen.",
+        "en": "300 people work in this building."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welches Gebäude ist das?",
+      "en": "Which building is that?"
+    }
+  },
+  {
+    "german": "die Treppe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Treppen",
+    "english": "stairs/staircase",
+    "level": "A2",
+    "related": [
+      "der Aufzug (lift)",
+      "die Etage (floor)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Aufzug ist kaputt, wir nehmen die Treppe (AKK).",
+        "en": "The lift is broken, we'll take the stairs."
+      },
+      {
+        "de": "Pass auf der Treppe (DAT) auf!",
+        "en": "Be careful on the stairs!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Nimmst du die Treppe oder den Aufzug?",
+      "en": "Are you taking the stairs or the lift?"
+    }
+  },
+  {
+    "german": "die Wand",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Wände",
+    "english": "wall",
+    "level": "A2",
+    "related": [
+      "das Bild (picture)",
+      "hängen (to hang)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich hänge das Bild (AKK) an die Wand (AKK).",
+        "en": "I'm hanging the picture on the wall."
+      },
+      {
+        "de": "An der Wand (DAT) hängt ein Kalender.",
+        "en": "There is a calendar on the wall."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Farbe sollen die Wände haben?",
+      "en": "What colour should the walls be?"
+    }
+  },
+  {
+    "german": "der Boden",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Böden",
+    "english": "floor/ground",
+    "level": "A2",
+    "related": [
+      "der Teppich (carpet)",
+      "putzen (to clean)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Tasche liegt auf dem Boden (DAT).",
+        "en": "The bag is on the floor."
+      },
+      {
+        "de": "Ich putze heute den Boden (AKK) in der Küche (DAT).",
+        "en": "Today I'm cleaning the kitchen floor."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum liegt das Handy auf dem Boden?",
+      "en": "Why is the phone on the floor?"
+    }
+  },
+  {
+    "german": "der Vorhang",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Vorhänge",
+    "english": "curtain",
+    "level": "A2",
+    "related": [
+      "das Fenster (window)",
+      "zumachen (to close)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mach bitte den Vorhang (AKK) zu.",
+        "en": "Please close the curtain."
+      },
+      {
+        "de": "Wir kaufen neue Vorhänge (AKK) für das Wohnzimmer (AKK).",
+        "en": "We're buying new curtains for the living room."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Sollen wir die Vorhänge aufmachen?",
+      "en": "Shall we open the curtains?"
+    }
+  },
+  {
+    "german": "der Sessel",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Sessel",
+    "english": "armchair",
+    "level": "A2",
+    "related": [
+      "das Sofa (sofa)",
+      "sitzen (to sit)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Opa sitzt gern im Sessel (DAT) und liest.",
+        "en": "Grandpa likes to sit in the armchair and read."
+      },
+      {
+        "de": "Wir stellen den Sessel (AKK) neben das Fenster (AKK).",
+        "en": "We put the armchair next to the window."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist der Sessel bequem?",
+      "en": "Is the armchair comfortable?"
+    }
+  },
+  {
+    "german": "die Couch",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Couches",
+    "english": "couch/sofa",
+    "level": "A2",
+    "related": [
+      "das Sofa (sofa)",
+      "das Wohnzimmer (living room)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Arbeit (DAT) liege ich auf der Couch (DAT).",
+        "en": "After work I lie on the couch."
+      },
+      {
+        "de": "Die neue Couch ist sehr bequem.",
+        "en": "The new couch is very comfortable."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kann ich heute auf deiner Couch schlafen?",
+      "en": "Can I sleep on your couch tonight?"
+    }
+  },
+  {
+    "german": "die Garage",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Garagen",
+    "english": "garage",
+    "level": "A2",
+    "related": [
+      "das Auto (car)",
+      "parken (to park)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich stelle das Auto (AKK) in die Garage (AKK).",
+        "en": "I'm putting the car in the garage."
+      },
+      {
+        "de": "In der Garage (DAT) stehen auch unsere Fahrräder.",
+        "en": "Our bikes are also in the garage."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hat das Haus eine Garage?",
+      "en": "Does the house have a garage?"
+    }
+  },
+  {
+    "german": "der Rasen",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "lawn",
+    "level": "A2",
+    "related": [
+      "der Garten (garden)",
+      "das Gras (grass)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Am Samstag mähe ich den Rasen (AKK).",
+        "en": "On Saturday I mow the lawn."
+      },
+      {
+        "de": "Bitte nicht den Rasen (AKK) betreten!",
+        "en": "Please keep off the grass!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer mäht bei euch den Rasen?",
+      "en": "Who mows the lawn at your place?"
+    }
+  },
+  {
+    "german": "die Klingel",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Klingeln",
+    "english": "doorbell",
+    "level": "A2",
+    "related": [
+      "klingeln (to ring)",
+      "die Tür (door)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Klingel funktioniert nicht.",
+        "en": "The doorbell doesn't work."
+      },
+      {
+        "de": "Auf der Klingel (DAT) steht mein Name.",
+        "en": "My name is on the doorbell."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du die Klingel gehört?",
+      "en": "Did you hear the doorbell?"
+    }
+  },
+  {
+    "german": "klingeln",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to ring",
+    "level": "A2",
+    "related": [
+      "die Klingel (doorbell)",
+      "das Telefon (phone)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Es klingelt an der Tür (DAT).",
+        "en": "Someone is ringing at the door."
+      },
+      {
+        "de": "Mein Wecker klingelt um sechs Uhr.",
+        "en": "My alarm clock rings at six o'clock."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hat es gerade geklingelt?",
+      "en": "Did the bell just ring?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geklingelt"
+    }
+  },
+  {
+    "german": "heizen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to heat",
+    "level": "A2",
+    "related": [
+      "die Heizung (heating)",
+      "warm (warm)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Winter heizen wir viel.",
+        "en": "In winter we heat a lot."
+      },
+      {
+        "de": "Wir heizen mit Gas (DAT).",
+        "en": "We heat with gas."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie heizt ihr eure Wohnung?",
+      "en": "How do you heat your flat?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geheizt"
+    }
+  },
+  {
+    "german": "der Haushalt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Haushalte",
+    "english": "household/housework",
+    "level": "A2",
+    "related": [
+      "putzen (to clean)",
+      "die Wäsche (laundry)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir teilen die Arbeit (AKK) im Haushalt (DAT).",
+        "en": "We share the housework."
+      },
+      {
+        "de": "Er hilft viel im Haushalt (DAT).",
+        "en": "He helps a lot with the housework."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer macht bei euch den Haushalt?",
+      "en": "Who does the housework at your place?"
+    }
+  },
+  {
+    "german": "die Wäsche",
+    "wordType": "noun",
+    "article": "die",
+    "plural": null,
+    "english": "laundry/washing",
+    "level": "A2",
+    "related": [
+      "die Waschmaschine (washing machine)",
+      "waschen (to wash)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich hänge die Wäsche (AKK) auf den Balkon (AKK).",
+        "en": "I'm hanging the washing on the balcony."
+      },
+      {
+        "de": "Die Wäsche ist noch nass.",
+        "en": "The laundry is still wet."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann machst du die Wäsche?",
+      "en": "When are you doing the laundry?"
+    }
+  },
+  {
+    "german": "das Licht",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Lichter",
+    "english": "light",
+    "level": "A2",
+    "related": [
+      "die Lampe (lamp)",
+      "dunkel (dark)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mach bitte das Licht (AKK) an.",
+        "en": "Please turn the light on."
+      },
+      {
+        "de": "Im Bad (DAT) ist das Licht kaputt.",
+        "en": "The light in the bathroom is broken."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du das Licht ausgemacht?",
+      "en": "Did you turn the light off?"
+    }
+  },
+  {
+    "german": "der Umzug",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Umzüge",
+    "english": "move (house)",
+    "level": "A2",
+    "related": [
+      "umziehen (to move)",
+      "die Wohnung (flat)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Umzug ist am nächsten Samstag.",
+        "en": "The move is next Saturday."
+      },
+      {
+        "de": "Meine Freunde helfen mir (DAT) beim Umzug (DAT).",
+        "en": "My friends are helping me with the move."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Brauchst du Hilfe beim Umzug?",
+      "en": "Do you need help with the move?"
+    }
+  },
+  {
+    "german": "mieten",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to rent",
+    "level": "A2",
+    "related": [
+      "die Miete (rent)",
+      "vermieten (to let)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir mieten eine Wohnung (AKK) im Zentrum (DAT).",
+        "en": "We're renting a flat in the centre."
+      },
+      {
+        "de": "Im Urlaub (DAT) mieten wir ein Auto (AKK).",
+        "en": "On holiday we rent a car."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Möchtest du ein Fahrrad mieten?",
+      "en": "Would you like to rent a bike?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemietet"
+    }
+  },
+  {
+    "german": "vermieten",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to let/rent out",
+    "level": "A2",
+    "related": [
+      "der Vermieter (landlord)",
+      "mieten (to rent)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Herr Wolf vermietet zwei Wohnungen (AKK).",
+        "en": "Mr Wolf lets two flats."
+      },
+      {
+        "de": "Zimmer zu vermieten!",
+        "en": "Room to let!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Vermietet ihr euer Gästezimmer?",
+      "en": "Do you rent out your guest room?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vermietet"
+    }
+  },
+  {
+    "german": "die Batterie",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Batterien",
+    "english": "battery",
+    "level": "A2",
+    "related": [
+      "das Handy (mobile)",
+      "laden (to charge)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Batterie von meinem Handy (DAT) ist leer.",
+        "en": "My phone battery is flat."
+      },
+      {
+        "de": "Die Uhr braucht eine neue Batterie (AKK).",
+        "en": "The clock needs a new battery."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du Batterien für die Fernbedienung?",
+      "en": "Do you have batteries for the remote?"
+    }
+  },
+  {
+    "german": "das Brötchen",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Brötchen",
+    "english": "bread roll",
+    "level": "A2",
+    "related": [
+      "die Bäckerei (bakery)",
+      "das Frühstück (breakfast)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich hole morgens frische Brötchen (AKK).",
+        "en": "I get fresh rolls in the morning."
+      },
+      {
+        "de": "Zum Frühstück (DAT) esse ich ein Brötchen (AKK) mit Käse (DAT).",
+        "en": "For breakfast I eat a roll with cheese."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Brötchen soll ich kaufen?",
+      "en": "How many rolls should I buy?"
+    }
+  },
+  {
+    "german": "die Birne",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Birnen",
+    "english": "pear/light bulb",
+    "level": "A2",
+    "related": [
+      "der Apfel (apple)",
+      "das Obst (fruit)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich esse lieber eine Birne (AKK) als einen Apfel (AKK).",
+        "en": "I'd rather eat a pear than an apple."
+      },
+      {
+        "de": "Die Birne in der Lampe (DAT) ist kaputt.",
+        "en": "The bulb in the lamp is broken."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Magst du Birnen?",
+      "en": "Do you like pears?"
+    }
+  },
+  {
+    "german": "die Bohne",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Bohnen",
+    "english": "bean",
+    "level": "A2",
+    "related": [
+      "das Gemüse (vegetables)",
+      "die Erbse (pea)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Zum Fleisch (DAT) gibt es grüne Bohnen.",
+        "en": "There are green beans with the meat."
+      },
+      {
+        "de": "Ich kaufe ein Kilo Bohnen (AKK).",
+        "en": "I'm buying a kilo of beans."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Isst du gern Bohnen?",
+      "en": "Do you like eating beans?"
+    }
+  },
+  {
+    "german": "das Bonbon",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Bonbons",
+    "english": "sweet/candy",
+    "level": "A2",
+    "related": [
+      "die Schokolade (chocolate)",
+      "süß (sweet)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Kind möchte ein Bonbon (AKK).",
+        "en": "The child wants a sweet."
+      },
+      {
+        "de": "Bonbons sind schlecht für die Zähne (AKK).",
+        "en": "Sweets are bad for your teeth."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Möchtest du ein Bonbon?",
+      "en": "Would you like a sweet?"
+    }
+  },
+  {
+    "german": "das Eis",
+    "wordType": "noun",
+    "article": "das",
+    "plural": null,
+    "english": "ice cream/ice",
+    "level": "A2",
+    "related": [
+      "kalt (cold)",
+      "der Sommer (summer)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Sommer (DAT) essen wir jeden Tag ein Eis (AKK).",
+        "en": "In summer we eat an ice cream every day."
+      },
+      {
+        "de": "Auf dem See (DAT) liegt Eis.",
+        "en": "There is ice on the lake."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welches Eis möchtest du – Schokolade oder Vanille?",
+      "en": "Which ice cream would you like – chocolate or vanilla?"
+    }
+  },
+  {
+    "german": "die Nudel",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Nudeln",
+    "english": "noodle/pasta",
+    "level": "A2",
+    "related": [
+      "die Soße (sauce)",
+      "kochen (to cook)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Heute kochen wir Nudeln (AKK) mit Tomatensoße (DAT).",
+        "en": "Today we're cooking pasta with tomato sauce."
+      },
+      {
+        "de": "Die Nudeln sind noch nicht fertig.",
+        "en": "The pasta isn't ready yet."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Isst du lieber Nudeln oder Reis?",
+      "en": "Do you prefer pasta or rice?"
+    }
+  },
+  {
+    "german": "das Steak",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Steaks",
+    "english": "steak",
+    "level": "A2",
+    "related": [
+      "das Fleisch (meat)",
+      "braten (to fry)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich nehme das Steak (AKK) mit Pommes (DAT).",
+        "en": "I'll have the steak with chips."
+      },
+      {
+        "de": "Wie möchten Sie das Steak (AKK) – medium oder durch?",
+        "en": "How would you like the steak – medium or well done?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Isst du gern Steak?",
+      "en": "Do you like steak?"
+    }
+  },
+  {
+    "german": "das Schnitzel",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Schnitzel",
+    "english": "schnitzel/escalope",
+    "level": "A2",
+    "related": [
+      "das Fleisch (meat)",
+      "das Restaurant (restaurant)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ein Wiener Schnitzel mit Kartoffelsalat (DAT), bitte.",
+        "en": "A Wiener schnitzel with potato salad, please."
+      },
+      {
+        "de": "Meine Oma macht das beste Schnitzel.",
+        "en": "My grandma makes the best schnitzel."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon mal ein Schnitzel gegessen?",
+      "en": "Have you ever eaten a schnitzel?"
+    }
+  },
+  {
+    "german": "der Lachs",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Lachse",
+    "english": "salmon",
+    "level": "A2",
+    "related": [
+      "der Fisch (fish)",
+      "gesund (healthy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Zum Abendessen (DAT) gibt es Lachs mit Reis (DAT).",
+        "en": "For dinner there is salmon with rice."
+      },
+      {
+        "de": "Lachs ist teurer als andere Fische.",
+        "en": "Salmon is more expensive than other fish."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Magst du Lachs?",
+      "en": "Do you like salmon?"
+    }
+  },
+  {
+    "german": "der Kohl",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "cabbage",
+    "level": "A2",
+    "related": [
+      "das Gemüse (vegetables)",
+      "der Salat (salad)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Winter (DAT) koche ich oft Kohl (AKK).",
+        "en": "In winter I often cook cabbage."
+      },
+      {
+        "de": "Aus dem Kohl (DAT) mache ich einen Salat (AKK).",
+        "en": "I'm making a salad from the cabbage."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Isst man in deinem Land viel Kohl?",
+      "en": "Do people eat a lot of cabbage in your country?"
+    }
+  },
+  {
+    "german": "die Erbse",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Erbsen",
+    "english": "pea",
+    "level": "A2",
+    "related": [
+      "die Bohne (bean)",
+      "das Gemüse (vegetables)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Kinder mögen keine Erbsen.",
+        "en": "The children don't like peas."
+      },
+      {
+        "de": "Ich koche eine Suppe (AKK) aus Erbsen (DAT).",
+        "en": "I'm cooking a pea soup."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Sind Erbsen in der Suppe?",
+      "en": "Are there peas in the soup?"
+    }
+  },
+  {
+    "german": "der Mais",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "corn/maize",
+    "level": "A2",
+    "related": [
+      "das Gemüse (vegetables)",
+      "der Salat (salad)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich gebe etwas Mais (AKK) in den Salat (AKK).",
+        "en": "I'm adding some corn to the salad."
+      },
+      {
+        "de": "Der Bauer baut Mais (AKK) an.",
+        "en": "The farmer grows maize."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Magst du Mais auf der Pizza?",
+      "en": "Do you like corn on pizza?"
+    }
+  },
+  {
+    "german": "der Pfirsich",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Pfirsiche",
+    "english": "peach",
+    "level": "A2",
+    "related": [
+      "das Obst (fruit)",
+      "süß (sweet)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Pfirsiche sind schön süß.",
+        "en": "The peaches are nice and sweet."
+      },
+      {
+        "de": "Ich kaufe ein Kilo Pfirsiche (AKK) auf dem Markt (DAT).",
+        "en": "I'm buying a kilo of peaches at the market."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Isst du lieber Pfirsiche oder Aprikosen?",
+      "en": "Do you prefer peaches or apricots?"
+    }
+  },
+  {
+    "german": "die Ananas",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ananas",
+    "english": "pineapple",
+    "level": "A2",
+    "related": [
+      "das Obst (fruit)",
+      "der Saft (juice)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Ananas kommt aus Costa Rica.",
+        "en": "The pineapple comes from Costa Rica."
+      },
+      {
+        "de": "Ich trinke gern Ananassaft (AKK).",
+        "en": "I like drinking pineapple juice."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gehört Ananas auf eine Pizza?",
+      "en": "Does pineapple belong on a pizza?"
+    }
+  },
+  {
+    "german": "der Quark",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "quark (soft cheese)",
+    "level": "A2",
+    "related": [
+      "der Joghurt (yoghurt)",
+      "das Frühstück (breakfast)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich esse Quark (AKK) mit Obst (DAT).",
+        "en": "I eat quark with fruit."
+      },
+      {
+        "de": "Für den Kuchen (AKK) brauchen wir 500 Gramm Quark (AKK).",
+        "en": "We need 500 grams of quark for the cake."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du Quark aus deinem Land?",
+      "en": "Do you know quark from your country?"
+    }
+  },
+  {
+    "german": "der Kakao",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "cocoa/hot chocolate",
+    "level": "A2",
+    "related": [
+      "die Milch (milk)",
+      "die Schokolade (chocolate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Kinder trinken morgens einen Kakao (AKK).",
+        "en": "The children drink a hot chocolate in the morning."
+      },
+      {
+        "de": "Ein heißer Kakao ist im Winter (DAT) super.",
+        "en": "A hot chocolate is great in winter."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Möchtest du einen Kakao?",
+      "en": "Would you like a hot chocolate?"
+    }
+  },
+  {
+    "german": "der Sekt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Sekte",
+    "english": "sparkling wine",
+    "level": "A2",
+    "related": [
+      "der Wein (wine)",
+      "feiern (to celebrate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An Silvester (DAT) trinken wir Sekt (AKK).",
+        "en": "On New Year's Eve we drink sparkling wine."
+      },
+      {
+        "de": "Zum Geburtstag (DAT) gibt es eine Flasche Sekt (AKK).",
+        "en": "There is a bottle of sparkling wine for the birthday."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Trinkst du gern Sekt?",
+      "en": "Do you like sparkling wine?"
+    }
+  },
+  {
+    "german": "der Imbiss",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Imbisse",
+    "english": "snack bar/snack",
+    "level": "A2",
+    "related": [
+      "die Wurst (sausage)",
+      "schnell (quick)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Pause (DAT) essen wir am Imbiss (DAT) eine Currywurst (AKK).",
+        "en": "At the break we eat a currywurst at the snack bar."
+      },
+      {
+        "de": "Der Imbiss am Bahnhof (DAT) hat bis Mitternacht geöffnet.",
+        "en": "The snack bar at the station is open until midnight."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es hier einen Imbiss?",
+      "en": "Is there a snack bar here?"
+    }
+  },
+  {
+    "german": "die Kneipe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Kneipen",
+    "english": "pub/bar",
+    "level": "A2",
+    "related": [
+      "das Bier (beer)",
+      "der Abend (evening)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Am Freitag (DAT) gehen wir in die Kneipe (AKK).",
+        "en": "On Friday we're going to the pub."
+      },
+      {
+        "de": "In der Kneipe (DAT) ist es heute sehr voll.",
+        "en": "It's very full in the pub today."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du eine gute Kneipe hier?",
+      "en": "Do you know a good pub here?"
+    }
+  },
+  {
+    "german": "die Kantine",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Kantinen",
+    "english": "canteen (at work)",
+    "level": "A2",
+    "related": [
+      "die Mittagspause (lunch break)",
+      "das Essen (food)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mittags essen wir in der Kantine (DAT).",
+        "en": "At lunchtime we eat in the canteen."
+      },
+      {
+        "de": "Das Essen in der Kantine (DAT) ist billig.",
+        "en": "The food in the canteen is cheap."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was gibt es heute in der Kantine?",
+      "en": "What's on in the canteen today?"
+    }
+  },
+  {
+    "german": "die Mensa",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Mensen",
+    "english": "university canteen",
+    "level": "A2",
+    "related": [
+      "die Universität (university)",
+      "der Student (student)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Studenten essen in der Mensa (DAT).",
+        "en": "The students eat in the university canteen."
+      },
+      {
+        "de": "Treffen wir uns um zwölf vor der Mensa (DAT)?",
+        "en": "Shall we meet at twelve in front of the canteen?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie teuer ist das Essen in der Mensa?",
+      "en": "How expensive is the food in the canteen?"
+    }
+  },
+  {
+    "german": "die Mahlzeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Mahlzeiten",
+    "english": "meal",
+    "level": "A2",
+    "related": [
+      "das Frühstück (breakfast)",
+      "das Abendessen (dinner)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Mittagessen ist für mich die wichtigste Mahlzeit.",
+        "en": "Lunch is the most important meal for me."
+      },
+      {
+        "de": "Nehmen Sie die Tabletten (AKK) nach der Mahlzeit (DAT).",
+        "en": "Take the tablets after the meal."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Mahlzeiten isst du am Tag?",
+      "en": "How many meals do you eat a day?"
+    }
+  },
+  {
+    "german": "der Nachtisch",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Nachtische",
+    "english": "dessert",
+    "level": "A2",
+    "related": [
+      "der Kuchen (cake)",
+      "süß (sweet)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Als Nachtisch (AKK) gibt es Eis.",
+        "en": "There is ice cream for dessert."
+      },
+      {
+        "de": "Ich habe keinen Platz mehr für den Nachtisch (AKK).",
+        "en": "I have no more room for dessert."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was nimmst du als Nachtisch?",
+      "en": "What are you having for dessert?"
+    }
+  },
+  {
+    "german": "die Hauptspeise",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Hauptspeisen",
+    "english": "main course",
+    "level": "A2",
+    "related": [
+      "die Vorspeise (starter)",
+      "der Nachtisch (dessert)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Als Hauptspeise nehme ich den Fisch (AKK).",
+        "en": "For the main course I'll have the fish."
+      },
+      {
+        "de": "Die Hauptspeise kommt gleich.",
+        "en": "The main course is coming right away."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Hauptspeise empfehlen Sie?",
+      "en": "Which main course do you recommend?"
+    }
+  },
+  {
+    "german": "die Getränkekarte",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Getränkekarten",
+    "english": "drinks menu",
+    "level": "A2",
+    "related": [
+      "die Speisekarte (menu)",
+      "das Getränk (drink)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Können wir bitte die Getränkekarte (AKK) haben?",
+        "en": "Could we have the drinks menu, please?"
+      },
+      {
+        "de": "Auf der Getränkekarte (DAT) stehen viele Säfte.",
+        "en": "There are many juices on the drinks menu."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Steht Apfelschorle auf der Getränkekarte?",
+      "en": "Is apple spritzer on the drinks menu?"
+    }
+  },
+  {
+    "german": "der Appetit",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "appetite",
+    "level": "A2",
+    "related": [
+      "der Hunger (hunger)",
+      "essen (to eat)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Guten Appetit!",
+        "en": "Enjoy your meal!"
+      },
+      {
+        "de": "Wegen der Erkältung (GEN) habe ich keinen Appetit (AKK).",
+        "en": "Because of the cold I have no appetite."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du Appetit auf Pizza?",
+      "en": "Do you fancy pizza?"
+    }
+  },
+  {
+    "german": "hungrig",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "hungry",
+    "level": "A2",
+    "related": [
+      "der Hunger (hunger)",
+      "satt (full)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem Sport (DAT) bin ich immer sehr hungrig.",
+        "en": "After sport I'm always very hungry."
+      },
+      {
+        "de": "Die Kinder kommen hungrig aus der Schule (DAT).",
+        "en": "The children come home from school hungry."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du schon hungrig?",
+      "en": "Are you hungry yet?"
+    }
+  },
+  {
+    "german": "durstig",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "thirsty",
+    "level": "A2",
+    "related": [
+      "der Durst (thirst)",
+      "trinken (to drink)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei der Hitze (DAT) sind alle durstig.",
+        "en": "Everyone is thirsty in this heat."
+      },
+      {
+        "de": "Ich bin so durstig – hast du Wasser (AKK)?",
+        "en": "I'm so thirsty – do you have any water?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du durstig?",
+      "en": "Are you thirsty?"
+    }
+  },
+  {
+    "german": "probieren",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to try/taste",
+    "level": "A2",
+    "related": [
+      "schmecken (to taste)",
+      "das Essen (food)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Probier mal den Kuchen (AKK)!",
+        "en": "Try the cake!"
+      },
+      {
+        "de": "Ich möchte etwas Neues probieren.",
+        "en": "I'd like to try something new."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du die Suppe schon probiert?",
+      "en": "Have you tasted the soup yet?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "probiert"
+    }
+  },
+  {
+    "german": "backen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to bake",
+    "level": "A2",
+    "related": [
+      "der Kuchen (cake)",
+      "der Ofen (oven)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Am Sonntag (DAT) backe ich einen Apfelkuchen (AKK).",
+        "en": "On Sunday I'm baking an apple cake."
+      },
+      {
+        "de": "Meine Oma hat Brot (AKK) gebacken.",
+        "en": "My grandma baked bread."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du Kuchen backen?",
+      "en": "Can you bake cakes?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebacken"
+    }
+  },
+  {
+    "german": "sauer",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "sour/annoyed",
+    "level": "A2",
+    "related": [
+      "süß (sweet)",
+      "die Zitrone (lemon)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Zitrone ist sehr sauer.",
+        "en": "The lemon is very sour."
+      },
+      {
+        "de": "Mein Chef ist sauer, weil ich zu spät komme.",
+        "en": "My boss is annoyed because I'm late."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du sauer auf mich?",
+      "en": "Are you annoyed with me?"
+    }
+  },
+  {
+    "german": "süß",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "sweet/cute",
+    "level": "A2",
+    "related": [
+      "der Zucker (sugar)",
+      "sauer (sour)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Kuchen ist mir (DAT) zu süß.",
+        "en": "The cake is too sweet for me."
+      },
+      {
+        "de": "Euer Baby ist wirklich süß!",
+        "en": "Your baby is really cute!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Isst du gern süße Sachen?",
+      "en": "Do you like eating sweet things?"
+    }
+  },
+  {
+    "german": "scharf",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "spicy/sharp",
+    "level": "A2",
+    "related": [
+      "das Gewürz (spice)",
+      "das Messer (knife)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Curry ist sehr scharf.",
+        "en": "The curry is very spicy."
+      },
+      {
+        "de": "Vorsicht, das Messer ist scharf!",
+        "en": "Careful, the knife is sharp!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Isst du gern scharf?",
+      "en": "Do you like spicy food?"
+    }
+  },
+  {
+    "german": "frisch",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "fresh",
+    "level": "A2",
+    "related": [
+      "das Obst (fruit)",
+      "der Markt (market)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Auf dem Markt (DAT) ist das Gemüse sehr frisch.",
+        "en": "The vegetables at the market are very fresh."
+      },
+      {
+        "de": "Ich mache das Fenster (AKK) auf, wir brauchen frische Luft (AKK).",
+        "en": "I'll open the window, we need fresh air."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist das Brot noch frisch?",
+      "en": "Is the bread still fresh?"
+    }
+  },
+  {
+    "german": "der Koch",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Köche",
+    "english": "cook/chef",
+    "level": "A2",
+    "related": [
+      "die Köchin (female cook)",
+      "kochen (to cook)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Koch empfiehlt heute den Fisch (AKK).",
+        "en": "The chef recommends the fish today."
+      },
+      {
+        "de": "Mein Bruder macht eine Ausbildung (AKK) als Koch (NOM).",
+        "en": "My brother is training as a chef."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du ein guter Koch?",
+      "en": "Are you a good cook?"
+    }
+  },
+  {
+    "german": "das Lebensmittel",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Lebensmittel",
+    "english": "food item/groceries",
+    "level": "A2",
+    "related": [
+      "der Supermarkt (supermarket)",
+      "einkaufen (to shop)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Lebensmittel kaufe ich im Supermarkt (DAT).",
+        "en": "I buy groceries at the supermarket."
+      },
+      {
+        "de": "Wir werfen zu viele Lebensmittel (AKK) weg.",
+        "en": "We throw away too much food."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo kaufst du deine Lebensmittel?",
+      "en": "Where do you buy your groceries?"
+    }
+  },
+  {
+    "german": "der Lieferservice",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Lieferservices",
+    "english": "delivery service",
+    "level": "A2",
+    "related": [
+      "bestellen (to order)",
+      "die Pizza (pizza)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Heute bestellen wir beim Lieferservice (DAT).",
+        "en": "Today we're ordering from the delivery service."
+      },
+      {
+        "de": "Der Lieferservice kommt in 30 Minuten.",
+        "en": "The delivery service will come in 30 minutes."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bestellst du oft beim Lieferservice?",
+      "en": "Do you often order from a delivery service?"
+    }
+  },
+  {
+    "german": "die Tüte",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Tüten",
+    "english": "bag (plastic/paper)",
+    "level": "A2",
+    "related": [
+      "die Tasche (bag)",
+      "einkaufen (to shop)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Brauchen Sie eine Tüte (AKK)?",
+        "en": "Do you need a bag?"
+      },
+      {
+        "de": "Ich packe das Obst (AKK) in eine Tüte (AKK).",
+        "en": "I'm putting the fruit in a bag."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du eine Tüte dabei?",
+      "en": "Do you have a bag with you?"
+    }
+  },
+  {
+    "german": "die Schachtel",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Schachteln",
+    "english": "box/packet",
+    "level": "A2",
+    "related": [
+      "die Packung (pack)",
+      "der Karton (carton)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er kauft eine Schachtel Pralinen (AKK) für seine Frau (AKK).",
+        "en": "He buys a box of chocolates for his wife."
+      },
+      {
+        "de": "Die Schachtel ist leer.",
+        "en": "The box is empty."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was ist in der Schachtel?",
+      "en": "What is in the box?"
+    }
+  },
+  {
+    "german": "das Stück",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Stücke",
+    "english": "piece",
+    "level": "A2",
+    "related": [
+      "der Kuchen (cake)",
+      "das Teil (part)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Möchtest du noch ein Stück Kuchen (AKK)?",
+        "en": "Would you like another piece of cake?"
+      },
+      {
+        "de": "Ich nehme zwei Stück Käse (AKK).",
+        "en": "I'll take two pieces of cheese."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viel kostet ein Stück?",
+      "en": "How much does one piece cost?"
+    }
+  },
+  {
+    "german": "das Kilo",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Kilos",
+    "english": "kilo",
+    "level": "A2",
+    "related": [
+      "das Gramm (gram)",
+      "das Gewicht (weight)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ein Kilo Tomaten (AKK), bitte.",
+        "en": "A kilo of tomatoes, please."
+      },
+      {
+        "de": "Ich habe zwei Kilo abgenommen.",
+        "en": "I've lost two kilos."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was kostet ein Kilo Äpfel?",
+      "en": "How much is a kilo of apples?"
+    }
+  },
+  {
+    "german": "die Bank",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Banken",
+    "english": "bank (money)/bench",
+    "level": "A2",
+    "related": [
+      "das Konto (account)",
+      "das Geld (money)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich muss noch zur Bank (DAT) gehen.",
+        "en": "I still have to go to the bank."
+      },
+      {
+        "de": "Wir sitzen im Park (DAT) auf einer Bank (DAT).",
+        "en": "We're sitting on a bench in the park."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bei welcher Bank hast du dein Konto?",
+      "en": "Which bank is your account with?"
+    }
+  },
+  {
+    "german": "das Bargeld",
+    "wordType": "noun",
+    "article": "das",
+    "plural": null,
+    "english": "cash",
+    "level": "A2",
+    "related": [
+      "die Kreditkarte (credit card)",
+      "der Geldautomat (cash machine)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hast du Bargeld (AKK) dabei?",
+        "en": "Do you have any cash on you?"
+      },
+      {
+        "de": "In dem Café (DAT) kann man nur mit Bargeld (DAT) bezahlen.",
+        "en": "In that café you can only pay in cash."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Zahlst du lieber mit Karte oder mit Bargeld?",
+      "en": "Do you prefer paying by card or in cash?"
+    }
+  },
+  {
+    "german": "die Geldbörse",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Geldbörsen",
+    "english": "purse/wallet",
+    "level": "A2",
+    "related": [
+      "das Portemonnaie (wallet)",
+      "das Geld (money)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe meine Geldbörse (AKK) verloren!",
+        "en": "I've lost my wallet!"
+      },
+      {
+        "de": "In der Geldbörse (DAT) sind nur noch fünf Euro.",
+        "en": "There are only five euros left in the purse."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du deine Geldbörse eingesteckt?",
+      "en": "Have you got your wallet?"
+    }
+  },
+  {
+    "german": "die Brieftasche",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Brieftaschen",
+    "english": "wallet",
+    "level": "A2",
+    "related": [
+      "die Geldbörse (purse)",
+      "der Ausweis (ID card)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Ausweis steckt in meiner Brieftasche (DAT).",
+        "en": "My ID is in my wallet."
+      },
+      {
+        "de": "Jemand hat mir (DAT) die Brieftasche (AKK) gestohlen.",
+        "en": "Someone stole my wallet."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist deine Brieftasche?",
+      "en": "Where is your wallet?"
+    }
+  },
+  {
+    "german": "der Laden",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Läden",
+    "english": "shop/store",
+    "level": "A2",
+    "related": [
+      "das Geschäft (shop)",
+      "einkaufen (to shop)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der kleine Laden an der Ecke (DAT) hat auch sonntags geöffnet.",
+        "en": "The little shop on the corner is open on Sundays too."
+      },
+      {
+        "de": "In diesem Laden (DAT) gibt es schöne Kleider.",
+        "en": "There are nice dresses in this shop."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann macht der Laden zu?",
+      "en": "When does the shop close?"
+    }
+  },
+  {
+    "german": "der Kiosk",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Kioske",
+    "english": "kiosk/newsstand",
+    "level": "A2",
+    "related": [
+      "die Zeitung (newspaper)",
+      "kaufen (to buy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich kaufe die Zeitung (AKK) am Kiosk (DAT).",
+        "en": "I buy the newspaper at the kiosk."
+      },
+      {
+        "de": "Der Kiosk am Bahnhof (DAT) verkauft auch Getränke.",
+        "en": "The kiosk at the station also sells drinks."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es hier in der Nähe einen Kiosk?",
+      "en": "Is there a kiosk nearby?"
+    }
+  },
+  {
+    "german": "der Prospekt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Prospekte",
+    "english": "brochure/leaflet",
+    "level": "A2",
+    "related": [
+      "die Werbung (advertising)",
+      "das Angebot (offer)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Prospekt (DAT) stehen die Angebote der Woche (GEN).",
+        "en": "The offers of the week are in the brochure."
+      },
+      {
+        "de": "Das Reisebüro gibt mir (DAT) einen Prospekt (AKK) über Italien (AKK).",
+        "en": "The travel agency gives me a brochure about Italy."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Haben Sie einen Prospekt für das Hotel?",
+      "en": "Do you have a brochure for the hotel?"
+    }
+  },
+  {
+    "german": "das Prozent",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Prozente",
+    "english": "percent",
+    "level": "A2",
+    "related": [
+      "der Rabatt (discount)",
+      "der Preis (price)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Heute gibt es 20 Prozent Rabatt (AKK) auf alle Schuhe (AKK).",
+        "en": "Today there's 20 percent off all shoes."
+      },
+      {
+        "de": "Nur zehn Prozent der Schüler (GEN) kommen mit dem Auto (DAT).",
+        "en": "Only ten percent of the pupils come by car."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viel Prozent Rabatt bekomme ich?",
+      "en": "What percent discount do I get?"
+    }
+  },
+  {
+    "german": "die Kabine",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Kabinen",
+    "english": "changing room/cabin",
+    "level": "A2",
+    "related": [
+      "anprobieren (to try on)",
+      "die Kleidung (clothing)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Kabinen sind dort hinten.",
+        "en": "The changing rooms are back there."
+      },
+      {
+        "de": "Ich probiere die Hose (AKK) in der Kabine (DAT) an.",
+        "en": "I'm trying on the trousers in the changing room."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist die Kabine frei?",
+      "en": "Is the changing room free?"
+    }
+  },
+  {
+    "german": "die Bluse",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Blusen",
+    "english": "blouse",
+    "level": "A2",
+    "related": [
+      "das Hemd (shirt)",
+      "der Rock (skirt)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie trägt eine weiße Bluse (AKK) zum Rock (DAT).",
+        "en": "She's wearing a white blouse with the skirt."
+      },
+      {
+        "de": "Die Bluse gibt es auch in Größe 38.",
+        "en": "The blouse is also available in size 38."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Passt die Bluse zu meiner Hose?",
+      "en": "Does the blouse go with my trousers?"
+    }
+  },
+  {
+    "german": "der Hut",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Hüte",
+    "english": "hat",
+    "level": "A2",
+    "related": [
+      "die Mütze (cap)",
+      "der Kopf (head)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Sommer (DAT) trage ich einen Hut (AKK) gegen die Sonne (AKK).",
+        "en": "In summer I wear a hat against the sun."
+      },
+      {
+        "de": "Der Hut steht dir (DAT) gut!",
+        "en": "The hat suits you!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wem gehört dieser Hut?",
+      "en": "Whose hat is this?"
+    }
+  },
+  {
+    "german": "der Strumpf",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Strümpfe",
+    "english": "stocking/sock",
+    "level": "A2",
+    "related": [
+      "die Socke (sock)",
+      "der Schuh (shoe)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Winter (DAT) trage ich dicke Strümpfe (AKK).",
+        "en": "In winter I wear thick stockings."
+      },
+      {
+        "de": "Mein Strumpf hat ein Loch (AKK).",
+        "en": "My stocking has a hole."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo sind meine Strümpfe?",
+      "en": "Where are my stockings?"
+    }
+  },
+  {
+    "german": "der Knopf",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Knöpfe",
+    "english": "button",
+    "level": "A2",
+    "related": [
+      "das Hemd (shirt)",
+      "drücken (to press)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An meiner Jacke (DAT) fehlt ein Knopf.",
+        "en": "A button is missing on my jacket."
+      },
+      {
+        "de": "Drücken Sie den grünen Knopf (AKK).",
+        "en": "Press the green button."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du mir den Knopf annähen?",
+      "en": "Can you sew the button on for me?"
+    }
+  },
+  {
+    "german": "die Sonnenbrille",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Sonnenbrillen",
+    "english": "sunglasses",
+    "level": "A2",
+    "related": [
+      "die Brille (glasses)",
+      "die Sonne (sun)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Vergiss die Sonnenbrille (AKK) nicht!",
+        "en": "Don't forget your sunglasses!"
+      },
+      {
+        "de": "Ich habe meine Sonnenbrille (AKK) am Strand (DAT) liegen lassen.",
+        "en": "I left my sunglasses on the beach."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du eine Sonnenbrille dabei?",
+      "en": "Do you have sunglasses with you?"
+    }
+  },
+  {
+    "german": "der Bart",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Bärte",
+    "english": "beard",
+    "level": "A2",
+    "related": [
+      "rasieren (to shave)",
+      "das Gesicht (face)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Vater trägt einen Bart (AKK).",
+        "en": "My father has a beard."
+      },
+      {
+        "de": "Der Bart steht dir (DAT) gut.",
+        "en": "The beard suits you."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Willst du dir einen Bart wachsen lassen?",
+      "en": "Do you want to grow a beard?"
+    }
+  },
+  {
+    "german": "die Brust",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Brüste",
+    "english": "chest/breast",
+    "level": "A2",
+    "related": [
+      "der Körper (body)",
+      "der Bauch (stomach)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe Schmerzen (AKK) in der Brust (DAT).",
+        "en": "I have pains in my chest."
+      },
+      {
+        "de": "Der Arzt hört meine Brust (AKK) ab.",
+        "en": "The doctor listens to my chest."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Tut dir die Brust weh?",
+      "en": "Does your chest hurt?"
+    }
+  },
+  {
+    "german": "das Gesicht",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Gesichter",
+    "english": "face",
+    "level": "A2",
+    "related": [
+      "der Kopf (head)",
+      "die Nase (nose)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wasch dir (DAT) das Gesicht (AKK)!",
+        "en": "Wash your face!"
+      },
+      {
+        "de": "Sie hat ein freundliches Gesicht (AKK).",
+        "en": "She has a friendly face."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum machst du so ein Gesicht?",
+      "en": "Why are you pulling such a face?"
+    }
+  },
+  {
+    "german": "die Grippe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Grippen",
+    "english": "flu",
+    "level": "A2",
+    "related": [
+      "die Erkältung (cold)",
+      "das Fieber (fever)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe die Grippe (AKK) und bleibe im Bett (DAT).",
+        "en": "I have the flu and am staying in bed."
+      },
+      {
+        "de": "Im Winter (DAT) haben viele Leute Grippe (AKK).",
+        "en": "In winter many people have the flu."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du dich gegen Grippe impfen lassen?",
+      "en": "Have you been vaccinated against the flu?"
+    }
+  },
+  {
+    "german": "das Pflaster",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Pflaster",
+    "english": "plaster/band-aid",
+    "level": "A2",
+    "related": [
+      "die Wunde (wound)",
+      "die Apotheke (pharmacy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich brauche ein Pflaster (AKK) für meinen Finger (AKK).",
+        "en": "I need a plaster for my finger."
+      },
+      {
+        "de": "Pflaster gibt es in der Apotheke (DAT).",
+        "en": "You can get plasters at the pharmacy."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du ein Pflaster für mich?",
+      "en": "Do you have a plaster for me?"
+    }
+  },
+  {
+    "german": "wehtun",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to hurt",
+    "level": "A2",
+    "related": [
+      "der Schmerz (pain)",
+      "krank (ill)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mir (DAT) tut der Kopf weh.",
+        "en": "My head hurts."
+      },
+      {
+        "de": "Nach dem Sport (DAT) tun mir (DAT) die Beine weh.",
+        "en": "My legs hurt after sport."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was tut dir weh?",
+      "en": "What hurts?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "wehgetan"
+    }
+  },
+  {
+    "german": "das Gewicht",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Gewichte",
+    "english": "weight",
+    "level": "A2",
+    "related": [
+      "das Kilo (kilo)",
+      "schwer (heavy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Gewicht des Koffers (GEN) ist 23 Kilo.",
+        "en": "The weight of the suitcase is 23 kilos."
+      },
+      {
+        "de": "Der Arzt sagt, ich soll auf mein Gewicht (AKK) achten.",
+        "en": "The doctor says I should watch my weight."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie ist dein Gewicht?",
+      "en": "What is your weight?"
+    }
+  },
+  {
+    "german": "schlank",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "slim",
+    "level": "A2",
+    "related": [
+      "dünn (thin)",
+      "dick (fat)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meine Schwester ist groß und schlank.",
+        "en": "My sister is tall and slim."
+      },
+      {
+        "de": "Durch den Sport (AKK) bleibt er schlank.",
+        "en": "He stays slim through sport."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie bleibst du so schlank?",
+      "en": "How do you stay so slim?"
+    }
+  },
+  {
+    "german": "dick",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "fat/thick",
+    "level": "A2",
+    "related": [
+      "dünn (thin)",
+      "schlank (slim)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Buch ist sehr dick.",
+        "en": "The book is very thick."
+      },
+      {
+        "de": "Unsere Katze ist zu dick.",
+        "en": "Our cat is too fat."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist die Wand dick genug?",
+      "en": "Is the wall thick enough?"
+    }
+  },
+  {
+    "german": "dünn",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "thin",
+    "level": "A2",
+    "related": [
+      "dick (thick)",
+      "schlank (slim)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Wände sind hier sehr dünn.",
+        "en": "The walls here are very thin."
+      },
+      {
+        "de": "Nach der Krankheit (DAT) ist er ganz dünn.",
+        "en": "After the illness he is very thin."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist der Pullover zu dünn für den Winter?",
+      "en": "Is the sweater too thin for winter?"
+    }
+  },
+  {
+    "german": "blond",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "blond",
+    "level": "A2",
+    "related": [
+      "die Haare (hair)",
+      "braun (brown)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meine Tochter hat blonde Haare (AKK).",
+        "en": "My daughter has blond hair."
+      },
+      {
+        "de": "Als Kind war ich blond.",
+        "en": "I was blond as a child."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist dein Bruder auch blond?",
+      "en": "Is your brother blond too?"
+    }
+  },
+  {
+    "german": "hübsch",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "pretty",
+    "level": "A2",
+    "related": [
+      "schön (beautiful)",
+      "hässlich (ugly)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das ist ein hübsches Kleid!",
+        "en": "That's a pretty dress!"
+      },
+      {
+        "de": "Die Altstadt ist sehr hübsch.",
+        "en": "The old town is very pretty."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Findest du das Café hübsch?",
+      "en": "Do you find the café pretty?"
+    }
+  },
+  {
+    "german": "die Praxis",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Praxen",
+    "english": "practice (doctor's surgery)",
+    "level": "A2",
+    "related": [
+      "der Arzt (doctor)",
+      "der Termin (appointment)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Praxis ist am Mittwochnachmittag geschlossen.",
+        "en": "The surgery is closed on Wednesday afternoon."
+      },
+      {
+        "de": "Ich warte in der Praxis (DAT) auf den Arzt (AKK).",
+        "en": "I'm waiting in the surgery for the doctor."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann öffnet die Praxis?",
+      "en": "When does the surgery open?"
+    }
+  },
+  {
+    "german": "die Einbahnstraße",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Einbahnstraßen",
+    "english": "one-way street",
+    "level": "A2",
+    "related": [
+      "die Straße (street)",
+      "fahren (to drive)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das ist eine Einbahnstraße, hier darfst du nicht fahren.",
+        "en": "That's a one-way street, you can't drive here."
+      },
+      {
+        "de": "Unsere Wohnung liegt in einer Einbahnstraße (DAT).",
+        "en": "Our flat is in a one-way street."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist das eine Einbahnstraße?",
+      "en": "Is that a one-way street?"
+    }
+  },
+  {
+    "german": "die Ausfahrt",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ausfahrten",
+    "english": "exit (for vehicles)",
+    "level": "A2",
+    "related": [
+      "die Einfahrt (entrance)",
+      "die Autobahn (motorway)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nehmen Sie die nächste Ausfahrt (AKK).",
+        "en": "Take the next exit."
+      },
+      {
+        "de": "Bitte nicht vor der Ausfahrt (DAT) parken!",
+        "en": "Please don't park in front of the exit!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Ausfahrt müssen wir nehmen?",
+      "en": "Which exit do we have to take?"
+    }
+  },
+  {
+    "german": "die Einfahrt",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Einfahrten",
+    "english": "entrance/driveway",
+    "level": "A2",
+    "related": [
+      "die Ausfahrt (exit)",
+      "die Garage (garage)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Einfahrt zum Parkhaus (DAT) ist links.",
+        "en": "The entrance to the car park is on the left."
+      },
+      {
+        "de": "Ein Auto steht in unserer Einfahrt (DAT).",
+        "en": "A car is parked in our driveway."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist die Einfahrt?",
+      "en": "Where is the entrance?"
+    }
+  },
+  {
+    "german": "das Parkhaus",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Parkhäuser",
+    "english": "multi-storey car park",
+    "level": "A2",
+    "related": [
+      "parken (to park)",
+      "der Parkplatz (parking space)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir parken im Parkhaus (DAT) am Bahnhof (DAT).",
+        "en": "We park in the multi-storey car park at the station."
+      },
+      {
+        "de": "Das Parkhaus kostet zwei Euro pro Stunde (AKK).",
+        "en": "The car park costs two euros per hour."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es ein Parkhaus in der Nähe?",
+      "en": "Is there a car park nearby?"
+    }
+  },
+  {
+    "german": "parken",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to park",
+    "level": "A2",
+    "related": [
+      "das Parkhaus (car park)",
+      "das Auto (car)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hier darf man nicht parken.",
+        "en": "You can't park here."
+      },
+      {
+        "de": "Ich habe das Auto (AKK) vor dem Haus (DAT) geparkt.",
+        "en": "I parked the car in front of the house."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo kann ich hier parken?",
+      "en": "Where can I park here?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geparkt"
+    }
+  },
+  {
+    "german": "der Stau",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Staus",
+    "english": "traffic jam",
+    "level": "A2",
+    "related": [
+      "der Verkehr (traffic)",
+      "die Autobahn (motorway)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Auf der Autobahn (DAT) gibt es einen langen Stau.",
+        "en": "There's a long traffic jam on the motorway."
+      },
+      {
+        "de": "Ich komme später, ich stehe im Stau (DAT).",
+        "en": "I'll be late, I'm stuck in a traffic jam."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es heute viel Stau?",
+      "en": "Is there a lot of traffic today?"
+    }
+  },
+  {
+    "german": "die Panne",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Pannen",
+    "english": "breakdown",
+    "level": "A2",
+    "related": [
+      "das Auto (car)",
+      "die Werkstatt (garage)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir hatten auf dem Weg (DAT) eine Panne (AKK).",
+        "en": "We had a breakdown on the way."
+      },
+      {
+        "de": "Bei einer Panne (DAT) rufen Sie diese Nummer (AKK) an.",
+        "en": "In case of a breakdown, call this number."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was machst du bei einer Panne?",
+      "en": "What do you do if you break down?"
+    }
+  },
+  {
+    "german": "der Reifen",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Reifen",
+    "english": "tyre",
+    "level": "A2",
+    "related": [
+      "das Auto (car)",
+      "das Fahrrad (bicycle)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Fahrrad hat einen platten Reifen (AKK).",
+        "en": "My bike has a flat tyre."
+      },
+      {
+        "de": "Im Winter (DAT) braucht man andere Reifen.",
+        "en": "In winter you need different tyres."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du einen Reifen wechseln?",
+      "en": "Can you change a tyre?"
+    }
+  },
+  {
+    "german": "der Fahrer",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Fahrer",
+    "english": "driver",
+    "level": "A2",
+    "related": [
+      "die Fahrerin (female driver)",
+      "fahren (to drive)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Fahrer hält an jeder Haltestelle (DAT).",
+        "en": "The driver stops at every stop."
+      },
+      {
+        "de": "Wer ist heute der Fahrer?",
+        "en": "Who is the driver today?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du ein guter Fahrer?",
+      "en": "Are you a good driver?"
+    }
+  },
+  {
+    "german": "die Fahrt",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Fahrten",
+    "english": "journey/ride",
+    "level": "A2",
+    "related": [
+      "die Reise (trip)",
+      "fahren (to drive)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Gute Fahrt!",
+        "en": "Have a good journey!"
+      },
+      {
+        "de": "Die Fahrt nach München (DAT) dauert vier Stunden.",
+        "en": "The journey to Munich takes four hours."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lange dauert die Fahrt?",
+      "en": "How long does the journey take?"
+    }
+  },
+  {
+    "german": "die Fahrschule",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Fahrschulen",
+    "english": "driving school",
+    "level": "A2",
+    "related": [
+      "der Führerschein (driving licence)",
+      "lernen (to learn)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich mache gerade den Führerschein (AKK) in der Fahrschule (DAT).",
+        "en": "I'm currently doing my licence at the driving school."
+      },
+      {
+        "de": "Die Fahrschule ist ziemlich teuer.",
+        "en": "The driving school is quite expensive."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Stunden hattest du in der Fahrschule?",
+      "en": "How many lessons did you have at driving school?"
+    }
+  },
+  {
+    "german": "das Verkehrsmittel",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Verkehrsmittel",
+    "english": "means of transport",
+    "level": "A2",
+    "related": [
+      "der Bus (bus)",
+      "die Straßenbahn (tram)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich fahre meistens mit öffentlichen Verkehrsmitteln (DAT).",
+        "en": "I mostly use public transport."
+      },
+      {
+        "de": "Das Fahrrad ist mein liebstes Verkehrsmittel.",
+        "en": "The bike is my favourite means of transport."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welches Verkehrsmittel nimmst du zur Arbeit?",
+      "en": "Which means of transport do you take to work?"
+    }
+  },
+  {
+    "german": "das Gleis",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Gleise",
+    "english": "platform/track",
+    "level": "A2",
+    "related": [
+      "der Bahnhof (station)",
+      "der Zug (train)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Zug nach Köln (DAT) fährt von Gleis 7.",
+        "en": "The train to Cologne leaves from platform 7."
+      },
+      {
+        "de": "Bitte nicht auf die Gleise (AKK) gehen!",
+        "en": "Please don't step onto the tracks!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Von welchem Gleis fährt der Zug?",
+      "en": "Which platform does the train leave from?"
+    }
+  },
+  {
+    "german": "der Hauptbahnhof",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Hauptbahnhöfe",
+    "english": "main station",
+    "level": "A2",
+    "related": [
+      "der Bahnhof (station)",
+      "das Gleis (platform)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir treffen uns am Hauptbahnhof (DAT).",
+        "en": "We'll meet at the main station."
+      },
+      {
+        "de": "Der Bus fährt direkt zum Hauptbahnhof (DAT).",
+        "en": "The bus goes directly to the main station."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie komme ich zum Hauptbahnhof?",
+      "en": "How do I get to the main station?"
+    }
+  },
+  {
+    "german": "die Rolltreppe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Rolltreppen",
+    "english": "escalator",
+    "level": "A2",
+    "related": [
+      "die Treppe (stairs)",
+      "der Aufzug (lift)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Rolltreppe ist leider außer Betrieb.",
+        "en": "Unfortunately the escalator is out of order."
+      },
+      {
+        "de": "Nehmen Sie die Rolltreppe (AKK) in den ersten Stock (AKK).",
+        "en": "Take the escalator to the first floor."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist die Rolltreppe?",
+      "en": "Where is the escalator?"
+    }
+  },
+  {
+    "german": "das Schließfach",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Schließfächer",
+    "english": "locker",
+    "level": "A2",
+    "related": [
+      "der Bahnhof (station)",
+      "das Gepäck (luggage)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir lassen das Gepäck (AKK) im Schließfach (DAT).",
+        "en": "We're leaving the luggage in the locker."
+      },
+      {
+        "de": "Die Schließfächer sind neben dem Eingang (DAT).",
+        "en": "The lockers are next to the entrance."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es hier Schließfächer?",
+      "en": "Are there lockers here?"
+    }
+  },
+  {
+    "german": "die Linie",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Linien",
+    "english": "line/route",
+    "level": "A2",
+    "related": [
+      "der Bus (bus)",
+      "die U-Bahn (underground)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nehmen Sie die Linie 5 bis zum Markt (DAT).",
+        "en": "Take line 5 to the market."
+      },
+      {
+        "de": "Die U-Bahn-Linie fährt alle zehn Minuten.",
+        "en": "The underground line runs every ten minutes."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Linie fährt zum Flughafen?",
+      "en": "Which line goes to the airport?"
+    }
+  },
+  {
+    "german": "die Strecke",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Strecken",
+    "english": "route/distance",
+    "level": "A2",
+    "related": [
+      "der Weg (way)",
+      "die Fahrt (journey)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Strecke von Berlin nach Hamburg (DAT) ist 290 Kilometer lang.",
+        "en": "The distance from Berlin to Hamburg is 290 kilometres."
+      },
+      {
+        "de": "Auf der Strecke (DAT) gibt es eine Baustelle.",
+        "en": "There are roadworks on the route."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lang ist die Strecke?",
+      "en": "How long is the route?"
+    }
+  },
+  {
+    "german": "der Hafen",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Häfen",
+    "english": "port/harbour",
+    "level": "A2",
+    "related": [
+      "das Schiff (ship)",
+      "das Meer (sea)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hamburg hat einen großen Hafen (AKK).",
+        "en": "Hamburg has a big port."
+      },
+      {
+        "de": "Die Schiffe liegen im Hafen (DAT).",
+        "en": "The ships are in the harbour."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wollen wir am Hafen spazieren gehen?",
+      "en": "Shall we go for a walk at the harbour?"
+    }
+  },
+  {
+    "german": "die Ansage",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ansagen",
+    "english": "announcement",
+    "level": "A2",
+    "related": [
+      "der Lautsprecher (loudspeaker)",
+      "hören (to hear)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hör mal, eine Ansage für unseren Zug (AKK)!",
+        "en": "Listen, an announcement for our train!"
+      },
+      {
+        "de": "Ich habe die Ansage (AKK) nicht verstanden.",
+        "en": "I didn't understand the announcement."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was hat die Ansage gesagt?",
+      "en": "What did the announcement say?"
+    }
+  },
+  {
+    "german": "der Aufenthalt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Aufenthalte",
+    "english": "stay/stopover",
+    "level": "A2",
+    "related": [
+      "die Reise (trip)",
+      "bleiben (to stay)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir wünschen Ihnen einen schönen Aufenthalt (AKK)!",
+        "en": "We wish you a pleasant stay!"
+      },
+      {
+        "de": "Der Zug hat fünf Minuten Aufenthalt (AKK) in Fulda (DAT).",
+        "en": "The train has a five-minute stop in Fulda."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lange dauert dein Aufenthalt in Wien?",
+      "en": "How long is your stay in Vienna?"
+    }
+  },
+  {
+    "german": "der Eingang",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Eingänge",
+    "english": "entrance",
+    "level": "A2",
+    "related": [
+      "der Ausgang (exit)",
+      "die Tür (door)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Eingang ist auf der Rückseite des Hauses (GEN).",
+        "en": "The entrance is at the back of the house."
+      },
+      {
+        "de": "Ich warte am Eingang (DAT) auf dich (AKK).",
+        "en": "I'll wait for you at the entrance."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist der Eingang?",
+      "en": "Where is the entrance?"
+    }
+  },
+  {
+    "german": "der Ausgang",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Ausgänge",
+    "english": "exit",
+    "level": "A2",
+    "related": [
+      "der Eingang (entrance)",
+      "der Notausgang (emergency exit)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Ausgang ist links neben der Kasse (DAT).",
+        "en": "The exit is on the left next to the till."
+      },
+      {
+        "de": "Bitte benutzen Sie den hinteren Ausgang (AKK).",
+        "en": "Please use the rear exit."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist der Ausgang?",
+      "en": "Where is the exit?"
+    }
+  },
+  {
+    "german": "der Eintritt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Eintritte",
+    "english": "admission/entry fee",
+    "level": "A2",
+    "related": [
+      "die Eintrittskarte (ticket)",
+      "das Museum (museum)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Eintritt ist für Kinder (AKK) frei.",
+        "en": "Admission is free for children."
+      },
+      {
+        "de": "Was kostet der Eintritt ins Museum (AKK)?",
+        "en": "How much is admission to the museum?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Muss man hier Eintritt bezahlen?",
+      "en": "Do you have to pay admission here?"
+    }
+  },
+  {
+    "german": "die Eintrittskarte",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Eintrittskarten",
+    "english": "admission ticket",
+    "level": "A2",
+    "related": [
+      "der Eintritt (admission)",
+      "das Konzert (concert)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe zwei Eintrittskarten (AKK) für das Konzert (AKK).",
+        "en": "I have two tickets for the concert."
+      },
+      {
+        "de": "Die Eintrittskarten kauft man an der Kasse (DAT).",
+        "en": "You buy the tickets at the box office."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon Eintrittskarten?",
+      "en": "Do you already have tickets?"
+    }
+  },
+  {
+    "german": "besichtigen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to visit/view (sights)",
+    "level": "A2",
+    "related": [
+      "die Sehenswürdigkeit (sight)",
+      "der Tourist (tourist)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Morgen besichtigen wir den Dom (AKK).",
+        "en": "Tomorrow we'll visit the cathedral."
+      },
+      {
+        "de": "Wir möchten die Wohnung (AKK) besichtigen.",
+        "en": "We would like to view the flat."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was möchtest du in Berlin besichtigen?",
+      "en": "What would you like to see in Berlin?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "besichtigt"
+    }
+  },
+  {
+    "german": "die Hauptstadt",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Hauptstädte",
+    "english": "capital city",
+    "level": "A2",
+    "related": [
+      "das Land (country)",
+      "die Stadt (city)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Berlin ist die Hauptstadt von Deutschland (DAT).",
+        "en": "Berlin is the capital of Germany."
+      },
+      {
+        "de": "Wir fahren am Wochenende in die Hauptstadt (AKK).",
+        "en": "We're going to the capital at the weekend."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was ist die Hauptstadt von deinem Land?",
+      "en": "What is the capital of your country?"
+    }
+  },
+  {
+    "german": "das Schloss",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Schlösser",
+    "english": "castle/palace/lock",
+    "level": "A2",
+    "related": [
+      "die Burg (castle)",
+      "besichtigen (to visit)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir besichtigen das Schloss (AKK) Neuschwanstein.",
+        "en": "We're visiting Neuschwanstein Castle."
+      },
+      {
+        "de": "Das Schloss an der Tür (DAT) ist kaputt.",
+        "en": "The lock on the door is broken."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es in deiner Stadt ein Schloss?",
+      "en": "Is there a castle in your town?"
+    }
+  },
+  {
+    "german": "die Aussicht",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Aussichten",
+    "english": "view",
+    "level": "A2",
+    "related": [
+      "der Blick (view)",
+      "der Berg (mountain)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Vom Turm (DAT) hat man eine tolle Aussicht (AKK).",
+        "en": "You have a great view from the tower."
+      },
+      {
+        "de": "Das Zimmer hat Aussicht aufs Meer (AKK).",
+        "en": "The room has a sea view."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie ist die Aussicht von deinem Balkon?",
+      "en": "What's the view like from your balcony?"
+    }
+  },
+  {
+    "german": "das Zentrum",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Zentren",
+    "english": "centre",
+    "level": "A2",
+    "related": [
+      "die Stadt (city)",
+      "die Mitte (middle)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Hotel liegt direkt im Zentrum (DAT).",
+        "en": "The hotel is right in the centre."
+      },
+      {
+        "de": "Mit dem Bus (DAT) fährt man zehn Minuten ins Zentrum (AKK).",
+        "en": "It's ten minutes by bus to the centre."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wohnst du im Zentrum?",
+      "en": "Do you live in the centre?"
+    }
+  },
+  {
+    "german": "der Spielplatz",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Spielplätze",
+    "english": "playground",
+    "level": "A2",
+    "related": [
+      "das Kind (child)",
+      "spielen (to play)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Kinder spielen auf dem Spielplatz (DAT).",
+        "en": "The children are playing at the playground."
+      },
+      {
+        "de": "Neben unserem Haus (DAT) gibt es einen Spielplatz (AKK).",
+        "en": "There's a playground next to our house."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gehen wir heute auf den Spielplatz?",
+      "en": "Shall we go to the playground today?"
+    }
+  },
+  {
+    "german": "das Picknick",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Picknicks",
+    "english": "picnic",
+    "level": "A2",
+    "related": [
+      "der Park (park)",
+      "essen (to eat)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Am Sonntag (DAT) machen wir ein Picknick (AKK) im Park (DAT).",
+        "en": "On Sunday we're having a picnic in the park."
+      },
+      {
+        "de": "Für das Picknick (AKK) brauchen wir eine Decke (AKK).",
+        "en": "We need a blanket for the picnic."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was nehmen wir zum Picknick mit?",
+      "en": "What shall we take to the picnic?"
+    }
+  },
+  {
+    "german": "der Spaziergang",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Spaziergänge",
+    "english": "walk/stroll",
+    "level": "A2",
+    "related": [
+      "spazieren gehen (to go for a walk)",
+      "der Park (park)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem Essen (DAT) machen wir einen Spaziergang (AKK).",
+        "en": "After the meal we go for a walk."
+      },
+      {
+        "de": "Der Spaziergang am Fluss (DAT) war sehr schön.",
+        "en": "The walk along the river was very nice."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Machst du gern Spaziergänge?",
+      "en": "Do you like going for walks?"
+    }
+  },
+  {
+    "german": "joggen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to jog",
+    "level": "A2",
+    "related": [
+      "laufen (to run)",
+      "der Sport (sport)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich jogge jeden Morgen im Park (DAT).",
+        "en": "I jog in the park every morning."
+      },
+      {
+        "de": "Bei Regen (DAT) gehe ich nicht joggen.",
+        "en": "I don't go jogging when it rains."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie oft gehst du joggen?",
+      "en": "How often do you go jogging?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gejoggt"
+    }
+  },
+  {
+    "german": "der Ski",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Skier",
+    "english": "ski",
+    "level": "A2",
+    "related": [
+      "der Schnee (snow)",
+      "der Winter (winter)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Februar (DAT) fahren wir Ski in den Alpen (DAT).",
+        "en": "In February we go skiing in the Alps."
+      },
+      {
+        "de": "Die Skier kann man dort mieten.",
+        "en": "You can rent the skis there."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du Ski fahren?",
+      "en": "Can you ski?"
+    }
+  },
+  {
+    "german": "der Sportler",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Sportler",
+    "english": "athlete/sportsperson",
+    "level": "A2",
+    "related": [
+      "die Sportlerin (female athlete)",
+      "trainieren (to train)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Sportler trainieren jeden Tag.",
+        "en": "The athletes train every day."
+      },
+      {
+        "de": "Er ist ein bekannter Sportler.",
+        "en": "He is a well-known athlete."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welchen Sportler findest du toll?",
+      "en": "Which athlete do you admire?"
+    }
+  },
+  {
+    "german": "der Zuschauer",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Zuschauer",
+    "english": "spectator/viewer",
+    "level": "A2",
+    "related": [
+      "das Spiel (match)",
+      "das Stadion (stadium)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Stadion (DAT) sind 40.000 Zuschauer.",
+        "en": "There are 40,000 spectators in the stadium."
+      },
+      {
+        "de": "Die Zuschauer klatschen laut.",
+        "en": "The audience is clapping loudly."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Zuschauer waren beim Konzert?",
+      "en": "How many spectators were at the concert?"
+    }
+  },
+  {
+    "german": "gewinnen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to win",
+    "level": "A2",
+    "related": [
+      "verlieren (to lose)",
+      "das Spiel (match)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Unsere Mannschaft hat das Spiel (AKK) gewonnen.",
+        "en": "Our team won the match."
+      },
+      {
+        "de": "Sie gewinnt einen Preis (AKK) im Wettbewerb (DAT).",
+        "en": "She wins a prize in the competition."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer hat gewonnen?",
+      "en": "Who won?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewonnen"
+    }
+  },
+  {
+    "german": "verlieren",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to lose",
+    "level": "A2",
+    "related": [
+      "gewinnen (to win)",
+      "suchen (to look for)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe meinen Schlüssel (AKK) verloren.",
+        "en": "I've lost my key."
+      },
+      {
+        "de": "Wir haben das Spiel (AKK) 1:2 verloren.",
+        "en": "We lost the match 1–2."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon mal dein Handy verloren?",
+      "en": "Have you ever lost your mobile?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verloren"
+    }
+  },
+  {
+    "german": "der Anruf",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Anrufe",
+    "english": "phone call",
+    "level": "A2",
+    "related": [
+      "anrufen (to call)",
+      "das Telefon (phone)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Danke für deinen Anruf (AKK)!",
+        "en": "Thanks for your call!"
+      },
+      {
+        "de": "Ich warte auf einen wichtigen Anruf (AKK).",
+        "en": "I'm waiting for an important call."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hattest du heute einen Anruf?",
+      "en": "Did you get a call today?"
+    }
+  },
+  {
+    "german": "der Anrufbeantworter",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Anrufbeantworter",
+    "english": "answering machine",
+    "level": "A2",
+    "related": [
+      "der Anruf (call)",
+      "die Nachricht (message)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bitte sprechen Sie auf den Anrufbeantworter (AKK).",
+        "en": "Please speak onto the answering machine."
+      },
+      {
+        "de": "Auf dem Anrufbeantworter (DAT) sind drei Nachrichten.",
+        "en": "There are three messages on the answering machine."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du den Anrufbeantworter abgehört?",
+      "en": "Have you listened to the answering machine?"
+    }
+  },
+  {
+    "german": "das Gespräch",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Gespräche",
+    "english": "conversation/talk",
+    "level": "A2",
+    "related": [
+      "sprechen (to speak)",
+      "besprechen (to discuss)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich hatte ein gutes Gespräch (AKK) mit meiner Lehrerin (DAT).",
+        "en": "I had a good conversation with my teacher."
+      },
+      {
+        "de": "Herr Meier ist gerade in einem Gespräch (DAT).",
+        "en": "Mr Meier is in a meeting right now."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie war das Gespräch mit dem Chef?",
+      "en": "How was the talk with the boss?"
+    }
+  },
+  {
+    "german": "besprechen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to discuss",
+    "level": "A2",
+    "related": [
+      "das Gespräch (conversation)",
+      "die Besprechung (meeting)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir besprechen das Problem (AKK) morgen im Team (DAT).",
+        "en": "We'll discuss the problem in the team tomorrow."
+      },
+      {
+        "de": "Das muss ich erst mit meiner Frau (DAT) besprechen.",
+        "en": "I need to discuss that with my wife first."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann können wir den Plan besprechen?",
+      "en": "When can we discuss the plan?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "besprochen"
+    }
+  },
+  {
+    "german": "der Gruß",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Grüße",
+    "english": "greeting/regards",
+    "level": "A2",
+    "related": [
+      "grüßen (to greet)",
+      "der Brief (letter)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Viele Grüße an deine Eltern (AKK)!",
+        "en": "Best regards to your parents!"
+      },
+      {
+        "de": "Mit freundlichen Grüßen, Anna Weber",
+        "en": "Kind regards, Anna Weber"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie beendest du eine formelle E-Mail?",
+      "en": "How do you end a formal email?"
+    }
+  },
+  {
+    "german": "grüßen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to greet/say hello",
+    "level": "A2",
+    "related": [
+      "der Gruß (greeting)",
+      "begrüßen (to welcome)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Grüß deine Schwester (AKK) von mir (DAT)!",
+        "en": "Say hello to your sister from me!"
+      },
+      {
+        "de": "Der Nachbar grüßt mich (AKK) jeden Morgen.",
+        "en": "The neighbour says hello to me every morning."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Grüßt man in deinem Land auf der Straße?",
+      "en": "Do people greet each other in the street in your country?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gegrüßt"
+    }
+  },
+  {
+    "german": "begrüßen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to welcome/greet",
+    "level": "A2",
+    "related": [
+      "der Gast (guest)",
+      "grüßen (to greet)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Chef begrüßt die neuen Kollegen (AKK).",
+        "en": "The boss welcomes the new colleagues."
+      },
+      {
+        "de": "Wir begrüßen Sie herzlich in unserem Hotel (DAT).",
+        "en": "We warmly welcome you to our hotel."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie begrüßt man sich in Deutschland?",
+      "en": "How do people greet each other in Germany?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "begrüßt"
+    }
+  },
+  {
+    "german": "der Kontakt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Kontakte",
+    "english": "contact",
+    "level": "A2",
+    "related": [
+      "die Verbindung (connection)",
+      "schreiben (to write)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir bleiben in Kontakt (DAT)!",
+        "en": "Let's stay in touch!"
+      },
+      {
+        "de": "Ich habe keinen Kontakt (AKK) mehr zu ihm (DAT).",
+        "en": "I'm no longer in contact with him."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du noch Kontakt zu deinen Schulfreunden?",
+      "en": "Are you still in touch with your school friends?"
+    }
+  },
+  {
+    "german": "das Video",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Videos",
+    "english": "video",
+    "level": "A2",
+    "related": [
+      "der Film (film)",
+      "das Internet (internet)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich schicke dir (DAT) ein Video (AKK) vom Urlaub (DAT).",
+        "en": "I'll send you a video from the holiday."
+      },
+      {
+        "de": "Auf YouTube gibt es viele Videos (AKK) zum Deutschlernen.",
+        "en": "There are many videos on YouTube for learning German."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du das Video schon gesehen?",
+      "en": "Have you seen the video yet?"
+    }
+  },
+  {
+    "german": "der Fernseher",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Fernseher",
+    "english": "television set",
+    "level": "A2",
+    "related": [
+      "fernsehen (to watch TV)",
+      "das Programm (channel)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Fernseher steht im Wohnzimmer (DAT).",
+        "en": "The TV is in the living room."
+      },
+      {
+        "de": "Mach bitte den Fernseher (AKK) aus!",
+        "en": "Please turn off the TV!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du einen Fernseher im Schlafzimmer?",
+      "en": "Do you have a TV in the bedroom?"
+    }
+  },
+  {
+    "german": "senden",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to send/broadcast",
+    "level": "A2",
+    "related": [
+      "schicken (to send)",
+      "die Nachricht (message)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich sende Ihnen (DAT) die Unterlagen (AKK) per E-Mail (AKK).",
+        "en": "I'll send you the documents by email."
+      },
+      {
+        "de": "Das Radio sendet heute ein Konzert (AKK).",
+        "en": "The radio is broadcasting a concert today."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du mir die Datei senden?",
+      "en": "Can you send me the file?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesendet"
+    }
+  },
+  {
+    "german": "die Tabelle",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Tabellen",
+    "english": "table/chart",
+    "level": "A2",
+    "related": [
+      "die Liste (list)",
+      "die Zahl (number)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Tragen Sie die Zahlen (AKK) in die Tabelle (AKK) ein.",
+        "en": "Enter the numbers in the table."
+      },
+      {
+        "de": "In der Tabelle (DAT) sieht man die Preise.",
+        "en": "You can see the prices in the table."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du die Tabelle lesen?",
+      "en": "Can you read the table?"
+    }
+  },
+  {
+    "german": "die Liste",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Listen",
+    "english": "list",
+    "level": "A2",
+    "related": [
+      "der Zettel (note)",
+      "schreiben (to write)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich schreibe eine Liste (AKK) für den Einkauf (AKK).",
+        "en": "I'm writing a list for the shopping."
+      },
+      {
+        "de": "Dein Name steht nicht auf der Liste (DAT).",
+        "en": "Your name isn't on the list."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du die Liste dabei?",
+      "en": "Do you have the list with you?"
+    }
+  },
+  {
+    "german": "korrigieren",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to correct",
+    "level": "A2",
+    "related": [
+      "der Fehler (mistake)",
+      "die Lehrerin (teacher)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Lehrerin korrigiert unsere Tests (AKK).",
+        "en": "The teacher corrects our tests."
+      },
+      {
+        "de": "Bitte korrigieren Sie mich (AKK), wenn ich Fehler mache.",
+        "en": "Please correct me if I make mistakes."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du meinen Text korrigieren?",
+      "en": "Can you correct my text?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "korrigiert"
+    }
+  },
+  {
+    "german": "der Fehler",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Fehler",
+    "english": "mistake/error",
+    "level": "A2",
+    "related": [
+      "falsch (wrong)",
+      "korrigieren (to correct)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In deinem Brief (DAT) sind nur zwei Fehler.",
+        "en": "There are only two mistakes in your letter."
+      },
+      {
+        "de": "Jeder macht Fehler (AKK) – das ist normal.",
+        "en": "Everyone makes mistakes – that's normal."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist der Fehler?",
+      "en": "Where is the mistake?"
+    }
+  },
+  {
+    "german": "abschreiben",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to copy (out)",
+    "level": "A2",
+    "related": [
+      "die Prüfung (exam)",
+      "schreiben (to write)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Schreib die Wörter (AKK) von der Tafel (DAT) ab.",
+        "en": "Copy the words from the board."
+      },
+      {
+        "de": "In der Prüfung (DAT) darf man nicht abschreiben.",
+        "en": "You mustn't copy in the exam."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du die Hausaufgabe abgeschrieben?",
+      "en": "Did you copy the homework?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgeschrieben"
+    }
+  },
+  {
+    "german": "der Satz",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Sätze",
+    "english": "sentence",
+    "level": "A2",
+    "related": [
+      "das Wort (word)",
+      "die Grammatik (grammar)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bilden Sie einen Satz (AKK) mit dem Wort (DAT) „weil“.",
+        "en": "Make a sentence with the word \"weil\"."
+      },
+      {
+        "de": "Der Satz ist zu lang.",
+        "en": "The sentence is too long."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du den Satz wiederholen?",
+      "en": "Can you repeat the sentence?"
+    }
+  },
+  {
+    "german": "die Seite",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Seiten",
+    "english": "page/side",
+    "level": "A2",
+    "related": [
+      "das Buch (book)",
+      "links (left)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Öffnen Sie das Buch (AKK) auf Seite 25.",
+        "en": "Open the book at page 25."
+      },
+      {
+        "de": "Auf der linken Seite (DAT) sehen Sie das Rathaus (AKK).",
+        "en": "On the left-hand side you can see the town hall."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Auf welcher Seite sind wir?",
+      "en": "Which page are we on?"
+    }
+  },
+  {
+    "german": "das Wörterbuch",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Wörterbücher",
+    "english": "dictionary",
+    "level": "A2",
+    "related": [
+      "das Wort (word)",
+      "nachschlagen (to look up)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich suche das Wort (AKK) im Wörterbuch (DAT).",
+        "en": "I look up the word in the dictionary."
+      },
+      {
+        "de": "Darf ich in der Prüfung (DAT) ein Wörterbuch (AKK) benutzen?",
+        "en": "May I use a dictionary in the exam?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du ein gutes Wörterbuch?",
+      "en": "Do you have a good dictionary?"
+    }
+  },
+  {
+    "german": "der Schüler",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Schüler",
+    "english": "pupil/student (school)",
+    "level": "A2",
+    "related": [
+      "die Schülerin (female pupil)",
+      "die Schule (school)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Klasse hat 25 Schüler.",
+        "en": "The class has 25 pupils."
+      },
+      {
+        "de": "Die Schüler machen einen Ausflug (AKK) in den Zoo (AKK).",
+        "en": "The pupils are going on a trip to the zoo."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Schüler sind in deiner Klasse?",
+      "en": "How many pupils are in your class?"
+    }
+  },
+  {
+    "german": "das Studium",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Studien",
+    "english": "university studies",
+    "level": "A2",
+    "related": [
+      "studieren (to study)",
+      "die Universität (university)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem Studium (DAT) möchte ich im Ausland (DAT) arbeiten.",
+        "en": "After my studies I'd like to work abroad."
+      },
+      {
+        "de": "Mein Studium dauert noch zwei Jahre.",
+        "en": "My studies will last two more years."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was machst du nach dem Studium?",
+      "en": "What will you do after your studies?"
+    }
+  },
+  {
+    "german": "das Abitur",
+    "wordType": "noun",
+    "article": "das",
+    "plural": null,
+    "english": "school-leaving exam (A-levels)",
+    "level": "A2",
+    "related": [
+      "die Schule (school)",
+      "die Prüfung (exam)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meine Tochter macht dieses Jahr Abitur (AKK).",
+        "en": "My daughter is taking her Abitur this year."
+      },
+      {
+        "de": "Nach dem Abitur (DAT) will er studieren.",
+        "en": "After his Abitur he wants to go to university."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann hast du Abitur gemacht?",
+      "en": "When did you do your Abitur?"
+    }
+  },
+  {
+    "german": "die Lehre",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Lehren",
+    "english": "apprenticeship",
+    "level": "A2",
+    "related": [
+      "die Ausbildung (training)",
+      "der Beruf (profession)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er macht eine Lehre (AKK) als Bäcker (NOM).",
+        "en": "He's doing an apprenticeship as a baker."
+      },
+      {
+        "de": "Die Lehre dauert drei Jahre.",
+        "en": "The apprenticeship lasts three years."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du nach der Schule eine Lehre gemacht?",
+      "en": "Did you do an apprenticeship after school?"
+    }
+  },
+  {
+    "german": "die Kenntnisse",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Kenntnisse",
+    "english": "knowledge/skills (plural)",
+    "level": "A2",
+    "related": [
+      "die Erfahrung (experience)",
+      "der Lebenslauf (CV)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie hat gute Deutschkenntnisse.",
+        "en": "She has a good knowledge of German."
+      },
+      {
+        "de": "Für die Stelle (AKK) braucht man Computerkenntnisse (AKK).",
+        "en": "You need computer skills for the job."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Kenntnisse hast du?",
+      "en": "What skills do you have?"
+    }
+  },
+  {
+    "german": "der Arbeitsplatz",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Arbeitsplätze",
+    "english": "workplace/job",
+    "level": "A2",
+    "related": [
+      "die Arbeit (work)",
+      "das Büro (office)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Arbeitsplatz ist im zweiten Stock (DAT).",
+        "en": "My workplace is on the second floor."
+      },
+      {
+        "de": "Die Firma schafft 100 neue Arbeitsplätze (AKK).",
+        "en": "The company is creating 100 new jobs."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie sieht dein Arbeitsplatz aus?",
+      "en": "What does your workplace look like?"
+    }
+  },
+  {
+    "german": "der Mitarbeiter",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Mitarbeiter",
+    "english": "employee/staff member",
+    "level": "A2",
+    "related": [
+      "die Mitarbeiterin (female employee)",
+      "die Firma (company)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Firma hat 200 Mitarbeiter.",
+        "en": "The company has 200 employees."
+      },
+      {
+        "de": "Ein Mitarbeiter hilft Ihnen (DAT) gleich.",
+        "en": "A member of staff will help you right away."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Mitarbeiter hat deine Firma?",
+      "en": "How many employees does your company have?"
+    }
+  },
+  {
+    "german": "die Sekretärin",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Sekretärinnen",
+    "english": "secretary",
+    "level": "A2",
+    "related": [
+      "das Büro (office)",
+      "der Termin (appointment)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Sekretärin macht einen Termin (AKK) für Sie.",
+        "en": "The secretary will make an appointment for you."
+      },
+      {
+        "de": "Fragen Sie bitte die Sekretärin (AKK).",
+        "en": "Please ask the secretary."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist das Büro der Sekretärin?",
+      "en": "Where is the secretary's office?"
+    }
+  },
+  {
+    "german": "der Elektriker",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Elektriker",
+    "english": "electrician",
+    "level": "A2",
+    "related": [
+      "der Strom (electricity)",
+      "reparieren (to repair)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Elektriker repariert das Licht (AKK) im Flur (DAT).",
+        "en": "The electrician is repairing the light in the hallway."
+      },
+      {
+        "de": "Wir müssen einen Elektriker (AKK) rufen.",
+        "en": "We have to call an electrician."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du einen guten Elektriker?",
+      "en": "Do you know a good electrician?"
+    }
+  },
+  {
+    "german": "die Fabrik",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Fabriken",
+    "english": "factory",
+    "level": "A2",
+    "related": [
+      "die Arbeit (work)",
+      "produzieren (to produce)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Vater arbeitet in einer Fabrik (DAT).",
+        "en": "My father works in a factory."
+      },
+      {
+        "de": "Die Fabrik produziert Autoteile (AKK).",
+        "en": "The factory produces car parts."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was macht man in dieser Fabrik?",
+      "en": "What is made in this factory?"
+    }
+  },
+  {
+    "german": "das Lager",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Lager",
+    "english": "warehouse/storeroom",
+    "level": "A2",
+    "related": [
+      "die Ware (goods)",
+      "die Firma (company)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Waren sind noch im Lager (DAT).",
+        "en": "The goods are still in the warehouse."
+      },
+      {
+        "de": "Er arbeitet im Lager (DAT) bei einer Firma (DAT).",
+        "en": "He works in the warehouse of a company."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Haben Sie die Schuhe noch im Lager?",
+      "en": "Do you still have the shoes in stock?"
+    }
+  },
+  {
+    "german": "die Stelle",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Stellen",
+    "english": "job/position/place",
+    "level": "A2",
+    "related": [
+      "die Arbeit (work)",
+      "sich bewerben (to apply)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich suche eine neue Stelle (AKK) als Krankenpfleger (NOM).",
+        "en": "I'm looking for a new job as a nurse."
+      },
+      {
+        "de": "An deiner Stelle (DAT) würde ich das nicht machen.",
+        "en": "In your place I wouldn't do that."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du die Stelle bekommen?",
+      "en": "Did you get the job?"
+    }
+  },
+  {
+    "german": "beruflich",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "professional/for work",
+    "level": "A2",
+    "related": [
+      "der Beruf (profession)",
+      "privat (private)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich bin beruflich oft in Berlin (DAT).",
+        "en": "I'm often in Berlin for work."
+      },
+      {
+        "de": "Was machen Sie beruflich?",
+        "en": "What do you do for a living?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Reist du beruflich oder privat?",
+      "en": "Are you travelling for work or privately?"
+    }
+  },
+  {
+    "german": "privat",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "private/personal",
+    "level": "A2",
+    "related": [
+      "beruflich (professional)",
+      "persönlich (personal)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das ist meine private Handynummer.",
+        "en": "That's my private mobile number."
+      },
+      {
+        "de": "Darüber möchte ich nicht sprechen, das ist privat.",
+        "en": "I don't want to talk about that, it's private."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Benutzt du das Handy auch privat?",
+      "en": "Do you also use the phone privately?"
+    }
+  },
+  {
+    "german": "der Empfang",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Empfänge",
+    "english": "reception",
+    "level": "A2",
+    "related": [
+      "die Rezeption (reception desk)",
+      "begrüßen (to welcome)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Melden Sie sich bitte am Empfang (DAT).",
+        "en": "Please report to reception."
+      },
+      {
+        "de": "Hier im Keller (DAT) habe ich keinen Empfang (AKK).",
+        "en": "I have no reception here in the basement."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist der Empfang?",
+      "en": "Where is reception?"
+    }
+  },
+  {
+    "german": "abgeben",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to hand in/give away",
+    "level": "A2",
+    "related": [
+      "einreichen (to submit)",
+      "die Hausaufgabe (homework)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bitte geben Sie den Test (AKK) bis 10 Uhr ab.",
+        "en": "Please hand in the test by 10 o'clock."
+      },
+      {
+        "de": "Wir geben unser altes Sofa (AKK) kostenlos ab.",
+        "en": "We're giving away our old sofa for free."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann musst du die Arbeit abgeben?",
+      "en": "When do you have to hand in the paper?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgegeben"
+    }
+  },
+  {
+    "german": "abschließen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to lock/complete",
+    "level": "A2",
+    "related": [
+      "der Schlüssel (key)",
+      "die Ausbildung (training)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hast du die Tür (AKK) abgeschlossen?",
+        "en": "Did you lock the door?"
+      },
+      {
+        "de": "Sie hat ihr Studium (AKK) letztes Jahr abgeschlossen.",
+        "en": "She completed her studies last year."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Schließt du dein Fahrrad immer ab?",
+      "en": "Do you always lock your bike?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgeschlossen"
+    }
+  },
+  {
+    "german": "die Maschine",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Maschinen",
+    "english": "machine",
+    "level": "A2",
+    "related": [
+      "der Motor (engine)",
+      "funktionieren (to work)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Maschine macht ein komisches Geräusch (AKK).",
+        "en": "The machine is making a strange noise."
+      },
+      {
+        "de": "Er arbeitet an einer großen Maschine (DAT) in der Fabrik (DAT).",
+        "en": "He works on a big machine in the factory."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie funktioniert diese Maschine?",
+      "en": "How does this machine work?"
+    }
+  },
+  {
+    "german": "der Motor",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Motoren",
+    "english": "engine/motor",
+    "level": "A2",
+    "related": [
+      "das Auto (car)",
+      "die Maschine (machine)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Motor springt nicht an.",
+        "en": "The engine won't start."
+      },
+      {
+        "de": "Die Werkstatt repariert den Motor (AKK).",
+        "en": "The garage is repairing the engine."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist der Motor kaputt?",
+      "en": "Is the engine broken?"
+    }
+  },
+  {
+    "german": "kontrollieren",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to check/inspect",
+    "level": "A2",
+    "related": [
+      "die Kontrolle (check)",
+      "prüfen (to check)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Schaffner kontrolliert die Fahrkarten (AKK).",
+        "en": "The conductor checks the tickets."
+      },
+      {
+        "de": "Bitte kontrollieren Sie Ihre Daten (AKK).",
+        "en": "Please check your details."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du die Rechnung kontrolliert?",
+      "en": "Have you checked the bill?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "kontrolliert"
+    }
+  },
+  {
+    "german": "das Gefühl",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Gefühle",
+    "english": "feeling",
+    "level": "A2",
+    "related": [
+      "fühlen (to feel)",
+      "die Angst (fear)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe ein gutes Gefühl (AKK) bei der Prüfung (DAT).",
+        "en": "I have a good feeling about the exam."
+      },
+      {
+        "de": "Er spricht nicht gern über seine Gefühle (AKK).",
+        "en": "He doesn't like talking about his feelings."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was für ein Gefühl hast du?",
+      "en": "What kind of feeling do you have?"
+    }
+  },
+  {
+    "german": "der Ärger",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "trouble/annoyance",
+    "level": "A2",
+    "related": [
+      "sich ärgern (to be annoyed)",
+      "das Problem (problem)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich hatte heute Ärger (AKK) mit meinem Chef (DAT).",
+        "en": "I had trouble with my boss today."
+      },
+      {
+        "de": "Mach keinen Ärger (AKK)!",
+        "en": "Don't make trouble!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du Ärger mit den Nachbarn?",
+      "en": "Do you have trouble with the neighbours?"
+    }
+  },
+  {
+    "german": "die Sorge",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Sorgen",
+    "english": "worry/concern",
+    "level": "A2",
+    "related": [
+      "sorgen (to worry)",
+      "die Angst (fear)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mach dir (DAT) keine Sorgen!",
+        "en": "Don't worry!"
+      },
+      {
+        "de": "Die Eltern machen sich (DAT) Sorgen (AKK) um ihren Sohn (AKK).",
+        "en": "The parents are worried about their son."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du Sorgen?",
+      "en": "Do you have any worries?"
+    }
+  },
+  {
+    "german": "die Lust",
+    "wordType": "noun",
+    "article": "die",
+    "plural": null,
+    "english": "desire/wish (to do sth)",
+    "level": "A2",
+    "related": [
+      "keine Lust (no desire)",
+      "wollen (to want)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hast du Lust auf Kino (AKK)?",
+        "en": "Do you fancy going to the cinema?"
+      },
+      {
+        "de": "Heute habe ich keine Lust (AKK) zu kochen.",
+        "en": "I don't feel like cooking today."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Worauf hast du Lust?",
+      "en": "What do you feel like doing?"
+    }
+  },
+  {
+    "german": "der Spaß",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Späße",
+    "english": "fun",
+    "level": "A2",
+    "related": [
+      "lustig (funny)",
+      "die Freude (joy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Spiel macht mir (DAT) viel Spaß (AKK).",
+        "en": "The game is a lot of fun for me."
+      },
+      {
+        "de": "Viel Spaß im Urlaub (DAT)!",
+        "en": "Have fun on holiday!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was macht dir Spaß?",
+      "en": "What do you enjoy?"
+    }
+  },
+  {
+    "german": "lustig",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "funny",
+    "level": "A2",
+    "related": [
+      "der Witz (joke)",
+      "lachen (to laugh)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Film war sehr lustig.",
+        "en": "The film was very funny."
+      },
+      {
+        "de": "Mein Onkel erzählt immer lustige Geschichten (AKK).",
+        "en": "My uncle always tells funny stories."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du einen lustigen Witz?",
+      "en": "Do you know a funny joke?"
+    }
+  },
+  {
+    "german": "der Witz",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Witze",
+    "english": "joke",
+    "level": "A2",
+    "related": [
+      "lustig (funny)",
+      "lachen (to laugh)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Erzähl mir (DAT) einen Witz (AKK)!",
+        "en": "Tell me a joke!"
+      },
+      {
+        "de": "Den Witz habe ich nicht verstanden.",
+        "en": "I didn't understand the joke."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Machst du Witze?",
+      "en": "Are you joking?"
+    }
+  },
+  {
+    "german": "böse",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "angry/evil",
+    "level": "A2",
+    "related": [
+      "sauer (annoyed)",
+      "lieb (kind)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bist du mir (DAT) noch böse?",
+        "en": "Are you still angry with me?"
+      },
+      {
+        "de": "Im Märchen (DAT) gibt es eine böse Hexe.",
+        "en": "There's a wicked witch in the fairy tale."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum ist sie so böse?",
+      "en": "Why is she so angry?"
+    }
+  },
+  {
+    "german": "lieb",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "kind/dear",
+    "level": "A2",
+    "related": [
+      "nett (nice)",
+      "böse (angry)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das ist sehr lieb von dir (DAT)!",
+        "en": "That's very kind of you!"
+      },
+      {
+        "de": "Liebe Maria, vielen Dank für deinen Brief (AKK).",
+        "en": "Dear Maria, thank you very much for your letter."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist euer Hund lieb?",
+      "en": "Is your dog friendly?"
+    }
+  },
+  {
+    "german": "die Ruhe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": null,
+    "english": "peace/quiet/calm",
+    "level": "A2",
+    "related": [
+      "ruhig (quiet)",
+      "der Lärm (noise)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Lass mich (AKK) in Ruhe (DAT)!",
+        "en": "Leave me alone!"
+      },
+      {
+        "de": "Ich brauche jetzt etwas Ruhe (AKK).",
+        "en": "I need some peace and quiet now."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo findest du Ruhe?",
+      "en": "Where do you find peace and quiet?"
+    }
+  },
+  {
+    "german": "ruhig",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "quiet/calm",
+    "level": "A2",
+    "related": [
+      "die Ruhe (calm)",
+      "laut (loud)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir wohnen in einer ruhigen Straße (DAT).",
+        "en": "We live on a quiet street."
+      },
+      {
+        "de": "Bleib ruhig, es ist nichts passiert.",
+        "en": "Stay calm, nothing happened."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist deine Wohnung ruhig?",
+      "en": "Is your flat quiet?"
+    }
+  },
+  {
+    "german": "der Lärm",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "noise",
+    "level": "A2",
+    "related": [
+      "laut (loud)",
+      "die Ruhe (quiet)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Lärm von der Baustelle (DAT) ist schrecklich.",
+        "en": "The noise from the building site is terrible."
+      },
+      {
+        "de": "Bei so viel Lärm (DAT) kann ich nicht schlafen.",
+        "en": "I can't sleep with so much noise."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Stört dich der Lärm?",
+      "en": "Does the noise bother you?"
+    }
+  },
+  {
+    "german": "der Kuss",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Küsse",
+    "english": "kiss",
+    "level": "A2",
+    "related": [
+      "küssen (to kiss)",
+      "die Liebe (love)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie gibt ihm (DAT) einen Kuss (AKK).",
+        "en": "She gives him a kiss."
+      },
+      {
+        "de": "Viele Grüße und Küsse!",
+        "en": "Love and kisses!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt man in deinem Land Küsse zur Begrüßung?",
+      "en": "Do people kiss as a greeting in your country?"
+    }
+  },
+  {
+    "german": "küssen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to kiss",
+    "level": "A2",
+    "related": [
+      "der Kuss (kiss)",
+      "lieben (to love)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er küsst seine Frau (AKK) zum Abschied (DAT).",
+        "en": "He kisses his wife goodbye."
+      },
+      {
+        "de": "Die beiden küssen sich im Park (DAT).",
+        "en": "The two of them are kissing in the park."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Küsst man sich in Deutschland zur Begrüßung?",
+      "en": "Do people kiss when greeting in Germany?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geküsst"
+    }
+  },
+  {
+    "german": "lächeln",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to smile",
+    "level": "A2",
+    "related": [
+      "lachen (to laugh)",
+      "freundlich (friendly)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Baby lächelt die Mutter (AKK) an.",
+        "en": "The baby smiles at its mother."
+      },
+      {
+        "de": "Bitte lächeln für das Foto (AKK)!",
+        "en": "Smile for the photo, please!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum lächelst du?",
+      "en": "Why are you smiling?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelächelt"
+    }
+  },
+  {
+    "german": "weinen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to cry",
+    "level": "A2",
+    "related": [
+      "traurig (sad)",
+      "lachen (to laugh)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Kind weint, weil es hingefallen ist.",
+        "en": "The child is crying because it fell over."
+      },
+      {
+        "de": "Bei dem Film (DAT) habe ich geweint.",
+        "en": "I cried at the film."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum weinst du?",
+      "en": "Why are you crying?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geweint"
+    }
+  },
+  {
+    "german": "der Traum",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Träume",
+    "english": "dream",
+    "level": "A2",
+    "related": [
+      "träumen (to dream)",
+      "schlafen (to sleep)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich hatte heute Nacht einen schlimmen Traum (AKK).",
+        "en": "I had a bad dream last night."
+      },
+      {
+        "de": "Ein Haus am Meer (DAT) ist mein großer Traum.",
+        "en": "A house by the sea is my big dream."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was ist dein Traum?",
+      "en": "What is your dream?"
+    }
+  },
+  {
+    "german": "träumen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to dream",
+    "level": "A2",
+    "related": [
+      "der Traum (dream)",
+      "die Nacht (night)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich träume oft von meiner Heimat (DAT).",
+        "en": "I often dream of my home country."
+      },
+      {
+        "de": "Er träumt von einer Reise (DAT) nach Australien (AKK).",
+        "en": "He dreams of a trip to Australia."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wovon hast du geträumt?",
+      "en": "What did you dream about?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geträumt"
+    }
+  },
+  {
+    "german": "der Wunsch",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Wünsche",
+    "english": "wish",
+    "level": "A2",
+    "related": [
+      "wünschen (to wish)",
+      "der Geburtstag (birthday)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe einen Wunsch (AKK): mehr Zeit (AKK)!",
+        "en": "I have one wish: more time!"
+      },
+      {
+        "de": "Herzliche Glückwünsche zum Geburtstag (DAT)!",
+        "en": "Best wishes on your birthday!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du noch einen Wunsch?",
+      "en": "Is there anything else you'd like?"
+    }
+  },
+  {
+    "german": "das Glück",
+    "wordType": "noun",
+    "article": "das",
+    "plural": null,
+    "english": "luck/happiness",
+    "level": "A2",
+    "related": [
+      "glücklich (happy)",
+      "das Pech (bad luck)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Viel Glück bei der Prüfung (DAT)!",
+        "en": "Good luck in the exam!"
+      },
+      {
+        "de": "Wir hatten Glück (AKK) mit dem Wetter (DAT).",
+        "en": "We were lucky with the weather."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was bedeutet für dich Glück?",
+      "en": "What does happiness mean to you?"
+    }
+  },
+  {
+    "german": "das Mitglied",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Mitglieder",
+    "english": "member",
+    "level": "A2",
+    "related": [
+      "der Verein (club)",
+      "die Gruppe (group)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich bin Mitglied in einem Sportverein (DAT).",
+        "en": "I'm a member of a sports club."
+      },
+      {
+        "de": "Der Verein hat 300 Mitglieder.",
+        "en": "The club has 300 members."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du Mitglied in einem Verein?",
+      "en": "Are you a member of a club?"
+    }
+  },
+  {
+    "german": "der Verein",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Vereine",
+    "english": "club/association",
+    "level": "A2",
+    "related": [
+      "das Mitglied (member)",
+      "der Sport (sport)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Sohn spielt Fußball im Verein (DAT).",
+        "en": "My son plays football in a club."
+      },
+      {
+        "de": "In Deutschland (DAT) gibt es sehr viele Vereine.",
+        "en": "There are a great many clubs in Germany."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "In welchem Verein bist du?",
+      "en": "Which club are you in?"
+    }
+  },
+  {
+    "german": "kennenlernen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to get to know/meet",
+    "level": "A2",
+    "related": [
+      "kennen (to know)",
+      "treffen (to meet)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe meinen Mann (AKK) im Urlaub (DAT) kennengelernt.",
+        "en": "I met my husband on holiday."
+      },
+      {
+        "de": "Ich möchte neue Leute (AKK) kennenlernen.",
+        "en": "I'd like to meet new people."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo habt ihr euch kennengelernt?",
+      "en": "Where did you meet?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "kennengelernt"
+    }
+  },
+  {
+    "german": "die Dame",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Damen",
+    "english": "lady",
+    "level": "A2",
+    "related": [
+      "der Herr (gentleman)",
+      "die Frau (woman)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meine Damen und Herren, herzlich willkommen!",
+        "en": "Ladies and gentlemen, welcome!"
+      },
+      {
+        "de": "Die ältere Dame sucht den Bahnhof (AKK).",
+        "en": "The elderly lady is looking for the station."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist die Damentoilette?",
+      "en": "Where is the ladies' toilet?"
+    }
+  },
+  {
+    "german": "Weihnachten",
+    "wordType": "other",
+    "article": null,
+    "plural": null,
+    "english": "Christmas",
+    "level": "A2",
+    "related": [
+      "das Fest (festival)",
+      "das Geschenk (present)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Frohe Weihnachten!",
+        "en": "Merry Christmas!"
+      },
+      {
+        "de": "An Weihnachten (DAT) fahren wir zu meinen Eltern (DAT).",
+        "en": "At Christmas we go to my parents'."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was machst du an Weihnachten?",
+      "en": "What are you doing at Christmas?"
+    }
+  },
+  {
+    "german": "Ostern",
+    "wordType": "other",
+    "article": null,
+    "plural": null,
+    "english": "Easter",
+    "level": "A2",
+    "related": [
+      "das Ei (egg)",
+      "der Feiertag (public holiday)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Frohe Ostern!",
+        "en": "Happy Easter!"
+      },
+      {
+        "de": "An Ostern (DAT) suchen die Kinder Eier (AKK) im Garten (DAT).",
+        "en": "At Easter the children look for eggs in the garden."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Feiert man in deinem Land Ostern?",
+      "en": "Is Easter celebrated in your country?"
+    }
+  },
+  {
+    "german": "schenken",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to give (as a present)",
+    "level": "A2",
+    "related": [
+      "das Geschenk (present)",
+      "der Geburtstag (birthday)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich schenke meiner Mutter (DAT) Blumen (AKK).",
+        "en": "I'm giving my mother flowers."
+      },
+      {
+        "de": "Was hast du ihm (DAT) zum Geburtstag (DAT) geschenkt?",
+        "en": "What did you give him for his birthday?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was schenkst du deinem Freund?",
+      "en": "What are you giving your friend?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschenkt"
+    }
+  },
+  {
+    "german": "das Interesse",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Interessen",
+    "english": "interest",
+    "level": "A2",
+    "related": [
+      "sich interessieren (to be interested)",
+      "das Hobby (hobby)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe großes Interesse (AKK) an Musik (DAT).",
+        "en": "I have a great interest in music."
+      },
+      {
+        "de": "Welche Interessen haben Sie?",
+        "en": "What interests do you have?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du Interesse an dem Kurs?",
+      "en": "Are you interested in the course?"
+    }
+  },
+  {
+    "german": "anbieten",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to offer",
+    "level": "A2",
+    "related": [
+      "das Angebot (offer)",
+      "geben (to give)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Darf ich Ihnen (DAT) etwas zu trinken anbieten?",
+        "en": "May I offer you something to drink?"
+      },
+      {
+        "de": "Die Firma bietet mir (DAT) eine Stelle (AKK) an.",
+        "en": "The company is offering me a job."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was bietet der Kurs an?",
+      "en": "What does the course offer?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angeboten"
+    }
+  },
+  {
+    "german": "akzeptieren",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to accept",
+    "level": "A2",
+    "related": [
+      "annehmen (to accept)",
+      "ablehnen (to refuse)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Akzeptieren Sie auch Kreditkarten (AKK)?",
+        "en": "Do you also accept credit cards?"
+      },
+      {
+        "de": "Ich akzeptiere deine Entscheidung (AKK).",
+        "en": "I accept your decision."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du das akzeptieren?",
+      "en": "Can you accept that?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "akzeptiert"
+    }
+  },
+  {
+    "german": "anschauen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to look at/watch",
+    "level": "A2",
+    "related": [
+      "ansehen (to look at)",
+      "der Film (film)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Heute Abend schauen wir einen Film (AKK) an.",
+        "en": "Tonight we're watching a film."
+      },
+      {
+        "de": "Schau dir (DAT) mal dieses Foto (AKK) an!",
+        "en": "Have a look at this photo!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wollen wir uns die Wohnung anschauen?",
+      "en": "Shall we take a look at the flat?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angeschaut"
+    }
+  },
+  {
+    "german": "aufmachen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to open",
+    "level": "A2",
+    "related": [
+      "öffnen (to open)",
+      "zumachen (to close)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Kannst du bitte das Fenster (AKK) aufmachen?",
+        "en": "Can you open the window, please?"
+      },
+      {
+        "de": "Der Laden macht um neun Uhr auf.",
+        "en": "The shop opens at nine o'clock."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Soll ich die Tür aufmachen?",
+      "en": "Shall I open the door?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "aufgemacht"
+    }
+  },
+  {
+    "german": "ausmachen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to switch off/arrange",
+    "level": "A2",
+    "related": [
+      "anmachen (to switch on)",
+      "der Termin (appointment)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mach bitte das Licht (AKK) aus!",
+        "en": "Please switch the light off!"
+      },
+      {
+        "de": "Wir haben einen Termin (AKK) für Montag (AKK) ausgemacht.",
+        "en": "We arranged an appointment for Monday."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Macht es dir etwas aus, wenn ich rauche?",
+      "en": "Do you mind if I smoke?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgemacht"
+    }
+  },
+  {
+    "german": "aussehen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to look/appear",
+    "level": "A2",
+    "related": [
+      "das Aussehen (appearance)",
+      "schön (beautiful)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Du siehst heute müde aus.",
+        "en": "You look tired today."
+      },
+      {
+        "de": "Wie sieht dein neues Auto (NOM) aus?",
+        "en": "What does your new car look like?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie sehe ich aus?",
+      "en": "How do I look?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgesehen"
+    }
+  },
+  {
+    "german": "behalten",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to keep",
+    "level": "A2",
+    "related": [
+      "bekommen (to get)",
+      "zurückgeben (to give back)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie können das Wechselgeld (AKK) behalten.",
+        "en": "You can keep the change."
+      },
+      {
+        "de": "Ich kann mir (DAT) keine Namen (AKK) behalten.",
+        "en": "I can't remember names."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Darf ich das Buch behalten?",
+      "en": "May I keep the book?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "behalten"
+    }
+  },
+  {
+    "german": "besorgen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to get/obtain",
+    "level": "A2",
+    "related": [
+      "kaufen (to buy)",
+      "holen (to fetch)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Kannst du noch Brot (AKK) besorgen?",
+        "en": "Can you get some bread?"
+      },
+      {
+        "de": "Ich besorge die Tickets (AKK) für das Konzert (AKK).",
+        "en": "I'll get the tickets for the concert."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer besorgt die Getränke für die Party?",
+      "en": "Who's getting the drinks for the party?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "besorgt"
+    }
+  },
+  {
+    "german": "bitten",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to ask/request",
+    "level": "A2",
+    "related": [
+      "die Bitte (request)",
+      "fragen (to ask)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich bitte Sie (AKK) um Hilfe (AKK).",
+        "en": "I'm asking you for help."
+      },
+      {
+        "de": "Er bittet mich (AKK), das Fenster (AKK) zu schließen.",
+        "en": "He asks me to close the window."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Darf ich dich um etwas bitten?",
+      "en": "May I ask you something?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebeten"
+    }
+  },
+  {
+    "german": "danken",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to thank",
+    "level": "A2",
+    "related": [
+      "der Dank (thanks)",
+      "die Hilfe (help)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich danke dir (DAT) für deine Hilfe (AKK).",
+        "en": "I thank you for your help."
+      },
+      {
+        "de": "Wir danken Ihnen (DAT) für Ihren Besuch (AKK).",
+        "en": "We thank you for your visit."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wem möchtest du danken?",
+      "en": "Who would you like to thank?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gedankt"
+    }
+  },
+  {
+    "german": "fallen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to fall",
+    "level": "A2",
+    "related": [
+      "hinfallen (to fall over)",
+      "der Boden (floor)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Glas ist auf den Boden (AKK) gefallen.",
+        "en": "The glass fell on the floor."
+      },
+      {
+        "de": "Im Herbst (DAT) fallen die Blätter von den Bäumen (DAT).",
+        "en": "In autumn the leaves fall from the trees."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist dir etwas runtergefallen?",
+      "en": "Have you dropped something?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gefallen"
+    }
+  },
+  {
+    "german": "hängen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to hang",
+    "level": "A2",
+    "related": [
+      "die Wand (wall)",
+      "das Bild (picture)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Bild hängt an der Wand (DAT).",
+        "en": "The picture is hanging on the wall."
+      },
+      {
+        "de": "Ich hänge den Mantel (AKK) an die Garderobe (AKK).",
+        "en": "I hang the coat on the coat rack."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo soll ich die Lampe hinhängen?",
+      "en": "Where shall I hang the lamp?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gehangen"
+    }
+  },
+  {
+    "german": "holen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to fetch/get",
+    "level": "A2",
+    "related": [
+      "bringen (to bring)",
+      "abholen (to pick up)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich hole schnell meine Jacke (AKK).",
+        "en": "I'll quickly get my jacket."
+      },
+      {
+        "de": "Kannst du mir (DAT) ein Glas Wasser (AKK) holen?",
+        "en": "Can you get me a glass of water?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Soll ich den Arzt holen?",
+      "en": "Shall I fetch the doctor?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geholt"
+    }
+  },
+  {
+    "german": "legen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to lay/put (flat)",
+    "level": "A2",
+    "related": [
+      "liegen (to lie)",
+      "der Tisch (table)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich lege das Buch (AKK) auf den Tisch (AKK).",
+        "en": "I put the book on the table."
+      },
+      {
+        "de": "Leg die Schlüssel (AKK) bitte in die Schublade (AKK).",
+        "en": "Please put the keys in the drawer."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wohin hast du meine Brille gelegt?",
+      "en": "Where did you put my glasses?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelegt"
+    }
+  },
+  {
+    "german": "stellen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to put/place (upright)",
+    "level": "A2",
+    "related": [
+      "stehen (to stand)",
+      "das Regal (shelf)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Stell die Flasche (AKK) in den Kühlschrank (AKK).",
+        "en": "Put the bottle in the fridge."
+      },
+      {
+        "de": "Darf ich Ihnen (DAT) eine Frage (AKK) stellen?",
+        "en": "May I ask you a question?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wohin stellen wir das Sofa?",
+      "en": "Where shall we put the sofa?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gestellt"
+    }
+  },
+  {
+    "german": "setzen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to sit down/set",
+    "level": "A2",
+    "related": [
+      "sitzen (to sit)",
+      "der Stuhl (chair)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bitte setzen Sie sich!",
+        "en": "Please sit down!"
+      },
+      {
+        "de": "Sie setzt das Kind (AKK) auf den Stuhl (AKK).",
+        "en": "She sits the child on the chair."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Darf ich mich zu dir setzen?",
+      "en": "May I sit with you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesetzt"
+    }
+  },
+  {
+    "german": "sitzen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to sit/be sitting",
+    "level": "A2",
+    "related": [
+      "setzen (to sit down)",
+      "der Platz (seat)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir sitzen im Garten (DAT) und trinken Kaffee (AKK).",
+        "en": "We're sitting in the garden drinking coffee."
+      },
+      {
+        "de": "Die Hose sitzt gut.",
+        "en": "The trousers fit well."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo sitzt du im Kurs?",
+      "en": "Where do you sit in class?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesessen"
+    }
+  },
+  {
+    "german": "meinen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to mean/think",
+    "level": "A2",
+    "related": [
+      "die Meinung (opinion)",
+      "denken (to think)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Was meinst du dazu?",
+        "en": "What do you think about it?"
+      },
+      {
+        "de": "Ich meine, wir sollten früher losfahren.",
+        "en": "I think we should set off earlier."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wen meinst du?",
+      "en": "Who do you mean?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemeint"
+    }
+  },
+  {
+    "german": "melden",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to report/get in touch",
+    "level": "A2",
+    "related": [
+      "sich anmelden (to register)",
+      "anrufen (to call)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Melde dich (AKK), wenn du angekommen bist!",
+        "en": "Get in touch when you've arrived!"
+      },
+      {
+        "de": "Wir müssen den Unfall (AKK) der Polizei (DAT) melden.",
+        "en": "We have to report the accident to the police."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hat er sich schon gemeldet?",
+      "en": "Has he been in touch yet?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemeldet"
+    }
+  },
+  {
+    "german": "merken",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to notice/remember",
+    "level": "A2",
+    "related": [
+      "sich erinnern (to remember)",
+      "vergessen (to forget)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe nicht gemerkt, dass es schon so spät ist.",
+        "en": "I didn't notice it was so late already."
+      },
+      {
+        "de": "Merk dir (DAT) bitte die Adresse (AKK)!",
+        "en": "Please remember the address!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du dir Zahlen gut merken?",
+      "en": "Are you good at remembering numbers?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemerkt"
+    }
+  },
+  {
+    "german": "mitkommen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to come along",
+    "level": "A2",
+    "related": [
+      "mitnehmen (to take along)",
+      "zusammen (together)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir gehen ins Kino (AKK) – kommst du mit?",
+        "en": "We're going to the cinema – are you coming?"
+      },
+      {
+        "de": "Mein Bruder kommt auch mit.",
+        "en": "My brother is coming along too."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Möchtest du mitkommen?",
+      "en": "Would you like to come along?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "mitgekommen"
+    }
+  },
+  {
+    "german": "mitnehmen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to take along",
+    "level": "A2",
+    "related": [
+      "mitkommen (to come along)",
+      "die Tasche (bag)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nimm einen Regenschirm (AKK) mit!",
+        "en": "Take an umbrella with you!"
+      },
+      {
+        "de": "Zum Mitnehmen (DAT) oder hier essen?",
+        "en": "To take away or eat in?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was nimmst du in den Urlaub mit?",
+      "en": "What are you taking on holiday?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "mitgenommen"
+    }
+  },
+  {
+    "german": "nutzen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to use",
+    "level": "A2",
+    "related": [
+      "benutzen (to use)",
+      "nützlich (useful)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich nutze das Wochenende (AKK) zum Lernen (DAT).",
+        "en": "I use the weekend for studying."
+      },
+      {
+        "de": "Viele Leute nutzen das Fahrrad (AKK) für den Weg (AKK) zur Arbeit (DAT).",
+        "en": "Many people use a bike to get to work."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Apps nutzt du zum Deutschlernen?",
+      "en": "Which apps do you use to learn German?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "genutzt"
+    }
+  },
+  {
+    "german": "packen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to pack",
+    "level": "A2",
+    "related": [
+      "der Koffer (suitcase)",
+      "einpacken (to pack up)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich muss noch meinen Koffer (AKK) packen.",
+        "en": "I still have to pack my suitcase."
+      },
+      {
+        "de": "Hast du die Sonnencreme (AKK) gepackt?",
+        "en": "Did you pack the sun cream?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann packst du für die Reise?",
+      "en": "When are you packing for the trip?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gepackt"
+    }
+  },
+  {
+    "german": "einpacken",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to pack/wrap up",
+    "level": "A2",
+    "related": [
+      "packen (to pack)",
+      "das Geschenk (present)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Können Sie das Geschenk (AKK) bitte einpacken?",
+        "en": "Could you gift-wrap the present, please?"
+      },
+      {
+        "de": "Ich packe dir (DAT) ein Brot (AKK) für die Pause (AKK) ein.",
+        "en": "I'll pack you a sandwich for the break."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du alles eingepackt?",
+      "en": "Have you packed everything?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "eingepackt"
+    }
+  },
+  {
+    "german": "raten",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to advise/guess",
+    "level": "A2",
+    "related": [
+      "der Rat (advice)",
+      "empfehlen (to recommend)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich rate dir (DAT), zum Arzt (DAT) zu gehen.",
+        "en": "I advise you to go to the doctor."
+      },
+      {
+        "de": "Rate mal, wen ich heute getroffen habe!",
+        "en": "Guess who I met today!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was rätst du mir?",
+      "en": "What do you advise me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geraten"
+    }
+  },
+  {
+    "german": "rauchen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to smoke",
+    "level": "A2",
+    "related": [
+      "die Zigarette (cigarette)",
+      "der Raucher (smoker)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hier ist Rauchen verboten.",
+        "en": "Smoking is prohibited here."
+      },
+      {
+        "de": "Mein Vater raucht seit zehn Jahren nicht mehr.",
+        "en": "My father hasn't smoked for ten years."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Rauchst du?",
+      "en": "Do you smoke?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geraucht"
+    }
+  },
+  {
+    "german": "der Raucher",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Raucher",
+    "english": "smoker",
+    "level": "A2",
+    "related": [
+      "rauchen (to smoke)",
+      "der Nichtraucher (non-smoker)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Raucher müssen draußen auf dem Balkon (DAT) rauchen.",
+        "en": "Smokers have to smoke outside on the balcony."
+      },
+      {
+        "de": "Ist das ein Raucher- oder Nichtraucherzimmer?",
+        "en": "Is this a smoking or non-smoking room?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du Raucher?",
+      "en": "Are you a smoker?"
+    }
+  },
+  {
+    "german": "die Zigarette",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Zigaretten",
+    "english": "cigarette",
+    "level": "A2",
+    "related": [
+      "rauchen (to smoke)",
+      "das Feuerzeug (lighter)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er kauft eine Schachtel Zigaretten (AKK).",
+        "en": "He buys a packet of cigarettes."
+      },
+      {
+        "de": "Sie raucht eine Zigarette (AKK) in der Pause (DAT).",
+        "en": "She smokes a cigarette during the break."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Zigaretten rauchst du am Tag?",
+      "en": "How many cigarettes do you smoke a day?"
+    }
+  },
+  {
+    "german": "das Feuerzeug",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Feuerzeuge",
+    "english": "lighter",
+    "level": "A2",
+    "related": [
+      "das Feuer (fire)",
+      "die Kerze (candle)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hast du ein Feuerzeug (AKK) für die Kerzen (AKK)?",
+        "en": "Do you have a lighter for the candles?"
+      },
+      {
+        "de": "Mein Feuerzeug funktioniert nicht.",
+        "en": "My lighter doesn't work."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo ist das Feuerzeug?",
+      "en": "Where is the lighter?"
+    }
+  },
+  {
+    "german": "das Feuer",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Feuer",
+    "english": "fire",
+    "level": "A2",
+    "related": [
+      "die Feuerwehr (fire brigade)",
+      "brennen (to burn)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir machen im Garten (DAT) ein Feuer (AKK).",
+        "en": "We're making a fire in the garden."
+      },
+      {
+        "de": "Im Haus (DAT) gegenüber ist ein Feuer.",
+        "en": "There's a fire in the house opposite."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was machst du, wenn es Feuer gibt?",
+      "en": "What do you do if there's a fire?"
+    }
+  },
+  {
+    "german": "riechen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to smell",
+    "level": "A2",
+    "related": [
+      "die Nase (nose)",
+      "schmecken (to taste)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hier riecht es nach Kuchen (DAT).",
+        "en": "It smells of cake here."
+      },
+      {
+        "de": "Die Blumen riechen sehr gut.",
+        "en": "The flowers smell very nice."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Riechst du das auch?",
+      "en": "Can you smell that too?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gerochen"
+    }
+  },
+  {
+    "german": "rufen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to call/shout",
+    "level": "A2",
+    "related": [
+      "anrufen (to phone)",
+      "schreien (to shout)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ruf bitte ein Taxi (AKK)!",
+        "en": "Please call a taxi!"
+      },
+      {
+        "de": "Die Mutter ruft die Kinder (AKK) zum Essen (DAT).",
+        "en": "The mother calls the children to eat."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du mich gerufen?",
+      "en": "Did you call me?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gerufen"
+    }
+  },
+  {
+    "german": "schneien",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to snow",
+    "level": "A2",
+    "related": [
+      "der Schnee (snow)",
+      "der Winter (winter)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Es schneit seit heute Morgen.",
+        "en": "It has been snowing since this morning."
+      },
+      {
+        "de": "Letzten Winter (AKK) hat es kaum geschneit.",
+        "en": "It hardly snowed last winter."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Schneit es bei euch im Winter?",
+      "en": "Does it snow where you live in winter?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschneit"
+    }
+  },
+  {
+    "german": "springen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to jump",
+    "level": "A2",
+    "related": [
+      "laufen (to run)",
+      "das Schwimmbad (swimming pool)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Kinder springen ins Wasser (AKK).",
+        "en": "The children jump into the water."
+      },
+      {
+        "de": "Der Hund springt über den Zaun (AKK).",
+        "en": "The dog jumps over the fence."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du vom Dreimeterbrett springen?",
+      "en": "Can you jump off the three-metre board?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gesprungen"
+    }
+  },
+  {
+    "german": "stehlen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to steal",
+    "level": "A2",
+    "related": [
+      "der Dieb (thief)",
+      "die Polizei (police)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Jemand hat mein Fahrrad (AKK) gestohlen.",
+        "en": "Someone has stolen my bike."
+      },
+      {
+        "de": "Pass auf deine Tasche (AKK) auf, hier wird viel gestohlen.",
+        "en": "Watch your bag, there's a lot of theft here."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wurde dir schon mal etwas gestohlen?",
+      "en": "Has anything ever been stolen from you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gestohlen"
+    }
+  },
+  {
+    "german": "steigen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to climb/rise",
+    "level": "A2",
+    "related": [
+      "einsteigen (to get on)",
+      "der Preis (price)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Preise steigen jedes Jahr.",
+        "en": "Prices rise every year."
+      },
+      {
+        "de": "Wir steigen auf den Berg (AKK).",
+        "en": "We're climbing the mountain."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Steigen die Mieten in deiner Stadt?",
+      "en": "Are rents rising in your town?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gestiegen"
+    }
+  },
+  {
+    "german": "stören",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to disturb",
+    "level": "A2",
+    "related": [
+      "der Lärm (noise)",
+      "die Ruhe (peace)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Entschuldigung, darf ich kurz stören?",
+        "en": "Excuse me, may I disturb you briefly?"
+      },
+      {
+        "de": "Die laute Musik stört die Nachbarn (AKK).",
+        "en": "The loud music disturbs the neighbours."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Stört es dich, wenn ich das Fenster öffne?",
+      "en": "Does it bother you if I open the window?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gestört"
+    }
+  },
+  {
+    "german": "teilen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to share/divide",
+    "level": "A2",
+    "related": [
+      "der Teil (part)",
+      "zusammen (together)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir teilen uns (DAT) eine Pizza (AKK).",
+        "en": "We're sharing a pizza."
+      },
+      {
+        "de": "Ich teile die Wohnung (AKK) mit zwei Studenten (DAT).",
+        "en": "I share the flat with two students."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Teilst du dein Zimmer mit jemandem?",
+      "en": "Do you share your room with anyone?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geteilt"
+    }
+  },
+  {
+    "german": "der Teil",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Teile",
+    "english": "part",
+    "level": "A2",
+    "related": [
+      "teilen (to share)",
+      "ganz (whole)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der erste Teil des Films (GEN) war spannend.",
+        "en": "The first part of the film was exciting."
+      },
+      {
+        "de": "Ein Teil der Gruppe (GEN) fährt mit dem Zug (DAT).",
+        "en": "Part of the group is going by train."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welcher Teil war am schwierigsten?",
+      "en": "Which part was the hardest?"
+    }
+  },
+  {
+    "german": "tragen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to carry/wear",
+    "level": "A2",
+    "related": [
+      "die Tasche (bag)",
+      "die Kleidung (clothing)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Kannst du mir (DAT) helfen, den Koffer (AKK) zu tragen?",
+        "en": "Can you help me carry the suitcase?"
+      },
+      {
+        "de": "Sie trägt heute ein rotes Kleid (AKK).",
+        "en": "She's wearing a red dress today."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was trägst du zur Hochzeit?",
+      "en": "What are you wearing to the wedding?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "getragen"
+    }
+  },
+  {
+    "german": "versuchen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to try",
+    "level": "A2",
+    "related": [
+      "probieren (to try)",
+      "schaffen (to manage)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich versuche, jeden Tag Deutsch (AKK) zu lernen.",
+        "en": "I try to study German every day."
+      },
+      {
+        "de": "Versuch es noch einmal!",
+        "en": "Try again!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon versucht, ihn anzurufen?",
+      "en": "Have you already tried to call him?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "versucht"
+    }
+  },
+  {
+    "german": "wecken",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to wake (sb) up",
+    "level": "A2",
+    "related": [
+      "der Wecker (alarm clock)",
+      "aufwachen (to wake up)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Kannst du mich (AKK) um sechs Uhr wecken?",
+        "en": "Can you wake me at six o'clock?"
+      },
+      {
+        "de": "Der Lärm hat das Baby (AKK) geweckt.",
+        "en": "The noise woke the baby."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer weckt dich morgens?",
+      "en": "Who wakes you up in the morning?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geweckt"
+    }
+  },
+  {
+    "german": "zählen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to count",
+    "level": "A2",
+    "related": [
+      "die Zahl (number)",
+      "rechnen (to calculate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Kind kann schon bis hundert zählen.",
+        "en": "The child can already count to a hundred."
+      },
+      {
+        "de": "Ich zähle das Geld (AKK) noch einmal.",
+        "en": "I'll count the money again."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du auf Deutsch bis zwanzig zählen?",
+      "en": "Can you count to twenty in German?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gezählt"
+    }
+  },
+  {
+    "german": "zerstören",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to destroy",
+    "level": "A2",
+    "related": [
+      "kaputt (broken)",
+      "der Sturm (storm)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Sturm hat viele Häuser (AKK) zerstört.",
+        "en": "The storm destroyed many houses."
+      },
+      {
+        "de": "Plastik zerstört die Umwelt (AKK).",
+        "en": "Plastic destroys the environment."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was hat der Sturm zerstört?",
+      "en": "What did the storm destroy?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zerstört"
+    }
+  },
+  {
+    "german": "lösen",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to solve",
+    "level": "A2",
+    "related": [
+      "die Lösung (solution)",
+      "das Problem (problem)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir lösen das Problem (AKK) zusammen.",
+        "en": "We'll solve the problem together."
+      },
+      {
+        "de": "Kannst du diese Aufgabe (AKK) lösen?",
+        "en": "Can you solve this exercise?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie hast du das Problem gelöst?",
+      "en": "How did you solve the problem?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelöst"
+    }
+  },
+  {
+    "german": "gucken",
+    "wordType": "verb",
+    "article": null,
+    "plural": null,
+    "english": "to look/watch (colloquial)",
+    "level": "A2",
+    "related": [
+      "schauen (to look)",
+      "fernsehen (to watch TV)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Guck mal, da ist ein Eichhörnchen!",
+        "en": "Look, there's a squirrel!"
+      },
+      {
+        "de": "Am Abend gucken wir einen Krimi (AKK).",
+        "en": "In the evening we watch a crime show."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was guckst du gerade?",
+      "en": "What are you watching right now?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geguckt"
+    }
+  },
+  {
+    "german": "ähnlich",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "similar",
+    "level": "A2",
+    "related": [
+      "gleich (same)",
+      "anders (different)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Du siehst deiner Mutter (DAT) sehr ähnlich.",
+        "en": "You look very similar to your mother."
+      },
+      {
+        "de": "Wir haben einen ähnlichen Geschmack (AKK).",
+        "en": "We have similar taste."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist Deutsch ähnlich wie Englisch?",
+      "en": "Is German similar to English?"
+    }
+  },
+  {
+    "german": "bekannt",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "well-known/familiar",
+    "level": "A2",
+    "related": [
+      "berühmt (famous)",
+      "kennen (to know)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Schauspieler ist in ganz Deutschland (DAT) bekannt.",
+        "en": "The actor is well known throughout Germany."
+      },
+      {
+        "de": "Das kommt mir (DAT) bekannt vor.",
+        "en": "That seems familiar to me."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wofür ist deine Stadt bekannt?",
+      "en": "What is your town known for?"
+    }
+  },
+  {
+    "german": "bestimmt",
+    "wordType": "adverb",
+    "article": null,
+    "plural": null,
+    "english": "certainly/definitely",
+    "level": "A2",
+    "related": [
+      "sicher (sure)",
+      "vielleicht (maybe)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er kommt bestimmt gleich.",
+        "en": "He'll certainly be here soon."
+      },
+      {
+        "de": "Das schaffst du bestimmt!",
+        "en": "You'll definitely manage it!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kommst du bestimmt zur Party?",
+      "en": "Are you definitely coming to the party?"
+    }
+  },
+  {
+    "german": "breit",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "wide/broad",
+    "level": "A2",
+    "related": [
+      "schmal (narrow)",
+      "lang (long)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Straße ist sehr breit.",
+        "en": "The street is very wide."
+      },
+      {
+        "de": "Wie breit ist das Bett?",
+        "en": "How wide is the bed?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist der Schrank zu breit für die Wand?",
+      "en": "Is the wardrobe too wide for the wall?"
+    }
+  },
+  {
+    "german": "eng",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "tight/narrow",
+    "level": "A2",
+    "related": [
+      "weit (loose)",
+      "breit (wide)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Hose ist mir (DAT) zu eng.",
+        "en": "The trousers are too tight for me."
+      },
+      {
+        "de": "Die Straßen in der Altstadt (DAT) sind sehr eng.",
+        "en": "The streets in the old town are very narrow."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist der Rock zu eng?",
+      "en": "Is the skirt too tight?"
+    }
+  },
+  {
+    "german": "tief",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "deep",
+    "level": "A2",
+    "related": [
+      "hoch (high)",
+      "das Wasser (water)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der See ist hier sehr tief.",
+        "en": "The lake is very deep here."
+      },
+      {
+        "de": "Atmen Sie bitte tief ein.",
+        "en": "Please breathe in deeply."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie tief ist das Schwimmbecken?",
+      "en": "How deep is the pool?"
+    }
+  },
+  {
+    "german": "flach",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "flat",
+    "level": "A2",
+    "related": [
+      "hoch (high)",
+      "das Land (land)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Norddeutschland ist sehr flach.",
+        "en": "Northern Germany is very flat."
+      },
+      {
+        "de": "Ich trage lieber flache Schuhe (AKK).",
+        "en": "I prefer to wear flat shoes."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist die Landschaft bei euch flach?",
+      "en": "Is the landscape flat where you live?"
+    }
+  },
+  {
+    "german": "hart",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "hard",
+    "level": "A2",
+    "related": [
+      "weich (soft)",
+      "schwer (difficult)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Bett im Hotel (DAT) war zu hart.",
+        "en": "The bed in the hotel was too hard."
+      },
+      {
+        "de": "Sie arbeitet sehr hart.",
+        "en": "She works very hard."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "War die Woche hart für dich?",
+      "en": "Was the week hard for you?"
+    }
+  },
+  {
+    "german": "nass",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "wet",
+    "level": "A2",
+    "related": [
+      "trocken (dry)",
+      "der Regen (rain)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich bin im Regen (DAT) ganz nass geworden.",
+        "en": "I got completely wet in the rain."
+      },
+      {
+        "de": "Vorsicht, der Boden ist nass!",
+        "en": "Careful, the floor is wet!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Sind deine Schuhe nass?",
+      "en": "Are your shoes wet?"
+    }
+  },
+  {
+    "german": "wach",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "awake",
+    "level": "A2",
+    "related": [
+      "schlafen (to sleep)",
+      "aufwachen (to wake up)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Um fünf Uhr war ich schon wach.",
+        "en": "I was already awake at five o'clock."
+      },
+      {
+        "de": "Nach dem Kaffee (DAT) bin ich endlich wach.",
+        "en": "After the coffee I'm finally awake."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du noch wach?",
+      "en": "Are you still awake?"
+    }
+  },
+  {
+    "german": "eilig",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "urgent/in a hurry",
+    "level": "A2",
+    "related": [
+      "schnell (fast)",
+      "dringend (urgent)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe es eilig, mein Zug fährt gleich.",
+        "en": "I'm in a hurry, my train is leaving soon."
+      },
+      {
+        "de": "Das ist ein eiliger Brief.",
+        "en": "That's an urgent letter."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du es eilig?",
+      "en": "Are you in a hurry?"
+    }
+  },
+  {
+    "german": "deutlich",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "clear/distinct",
+    "level": "A2",
+    "related": [
+      "klar (clear)",
+      "sprechen (to speak)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bitte sprechen Sie deutlich.",
+        "en": "Please speak clearly."
+      },
+      {
+        "de": "Es ist deutlich wärmer als gestern.",
+        "en": "It's clearly warmer than yesterday."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Habe ich deutlich genug gesprochen?",
+      "en": "Did I speak clearly enough?"
+    }
+  },
+  {
+    "german": "fremd",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "foreign/strange/unfamiliar",
+    "level": "A2",
+    "related": [
+      "das Ausland (abroad)",
+      "neu (new)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich bin auch fremd hier.",
+        "en": "I'm a stranger here too."
+      },
+      {
+        "de": "In einer fremden Stadt (DAT) fragt man oft nach dem Weg (DAT).",
+        "en": "In a strange city you often ask for directions."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lernt man am besten eine fremde Sprache?",
+      "en": "What's the best way to learn a foreign language?"
+    }
+  },
+  {
+    "german": "genau",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "exact/precise",
+    "level": "A2",
+    "related": [
+      "richtig (correct)",
+      "pünktlich (punctual)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Es ist genau drei Uhr.",
+        "en": "It's exactly three o'clock."
+      },
+      {
+        "de": "Genau, das meine ich!",
+        "en": "Exactly, that's what I mean!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Weißt du das genau?",
+      "en": "Do you know that for sure?"
+    }
+  },
+  {
+    "german": "möglich",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "possible",
+    "level": "A2",
+    "related": [
+      "die Möglichkeit (possibility)",
+      "unmöglich (impossible)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ist es möglich, den Termin (AKK) zu verschieben?",
+        "en": "Is it possible to postpone the appointment?"
+      },
+      {
+        "de": "Kommen Sie so schnell wie möglich.",
+        "en": "Come as quickly as possible."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist das möglich?",
+      "en": "Is that possible?"
+    }
+  },
+  {
+    "german": "offen",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "open",
+    "level": "A2",
+    "related": [
+      "geschlossen (closed)",
+      "öffnen (to open)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Tür ist offen.",
+        "en": "The door is open."
+      },
+      {
+        "de": "Der Supermarkt hat bis 22 Uhr offen.",
+        "en": "The supermarket is open until 10 p.m."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist das Museum heute offen?",
+      "en": "Is the museum open today?"
+    }
+  },
+  {
+    "german": "rund",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "round/approximately",
+    "level": "A2",
+    "related": [
+      "der Kreis (circle)",
+      "etwa (about)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir haben einen runden Tisch (AKK) in der Küche (DAT).",
+        "en": "We have a round table in the kitchen."
+      },
+      {
+        "de": "Die Reise kostet rund 500 Euro.",
+        "en": "The trip costs around 500 euros."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist der Tisch rund oder eckig?",
+      "en": "Is the table round or square?"
+    }
+  },
+  {
+    "german": "schlimm",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "bad/serious",
+    "level": "A2",
+    "related": [
+      "schlecht (bad)",
+      "gefährlich (dangerous)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das ist nicht so schlimm.",
+        "en": "That's not so bad."
+      },
+      {
+        "de": "Er hatte einen schlimmen Unfall (AKK).",
+        "en": "He had a bad accident."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "War es schlimm?",
+      "en": "Was it bad?"
+    }
+  },
+  {
+    "german": "still",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "quiet/still",
+    "level": "A2",
+    "related": [
+      "ruhig (calm)",
+      "leise (quiet)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seid bitte still, das Baby schläft!",
+        "en": "Please be quiet, the baby is sleeping!"
+      },
+      {
+        "de": "Ich trinke lieber stilles Wasser (AKK).",
+        "en": "I prefer still water."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum bist du heute so still?",
+      "en": "Why are you so quiet today?"
+    }
+  },
+  {
+    "german": "verschieden",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "different/various",
+    "level": "A2",
+    "related": [
+      "anders (different)",
+      "ähnlich (similar)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Geschwister sind sehr verschieden.",
+        "en": "The siblings are very different."
+      },
+      {
+        "de": "Im Laden (DAT) gibt es verschiedene Sorten Brot (AKK).",
+        "en": "There are various kinds of bread in the shop."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche verschiedenen Sprachen sprichst du?",
+      "en": "What different languages do you speak?"
+    }
+  },
+  {
+    "german": "wahr",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "true",
+    "level": "A2",
+    "related": [
+      "richtig (correct)",
+      "die Wahrheit (truth)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das ist nicht wahr!",
+        "en": "That's not true!"
+      },
+      {
+        "de": "Die Geschichte ist wirklich wahr.",
+        "en": "The story is really true."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist das wahr?",
+      "en": "Is that true?"
+    }
+  },
+  {
+    "german": "verboten",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "forbidden/prohibited",
+    "level": "A2",
+    "related": [
+      "verbieten (to forbid)",
+      "erlaubt (allowed)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Rauchen ist hier verboten.",
+        "en": "Smoking is forbidden here."
+      },
+      {
+        "de": "Es ist verboten, hier zu parken.",
+        "en": "It's prohibited to park here."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was ist im Park verboten?",
+      "en": "What is forbidden in the park?"
+    }
+  },
+  {
+    "german": "einverstanden",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "in agreement/OK with",
+    "level": "A2",
+    "related": [
+      "zustimmen (to agree)",
+      "die Meinung (opinion)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bist du einverstanden?",
+        "en": "Do you agree?"
+      },
+      {
+        "de": "Ich bin mit dem Vorschlag (DAT) einverstanden.",
+        "en": "I agree with the suggestion."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du damit einverstanden?",
+      "en": "Are you OK with that?"
+    }
+  },
+  {
+    "german": "fertig",
+    "wordType": "adjective",
+    "article": null,
+    "plural": null,
+    "english": "finished/ready",
+    "level": "A2",
+    "related": [
+      "bereit (ready)",
+      "beenden (to finish)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Essen ist fertig!",
+        "en": "Dinner is ready!"
+      },
+      {
+        "de": "Bist du mit den Hausaufgaben (DAT) fertig?",
+        "en": "Have you finished your homework?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann bist du fertig?",
+      "en": "When will you be ready?"
+    }
+  },
+  {
+    "german": "häufig",
+    "wordType": "adverb",
+    "article": null,
+    "plural": null,
+    "english": "often/frequently",
+    "level": "A2",
+    "related": [
+      "oft (often)",
+      "selten (rarely)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich fahre häufig mit dem Zug (DAT).",
+        "en": "I often travel by train."
+      },
+      {
+        "de": "Das ist ein häufiger Fehler.",
+        "en": "That's a common mistake."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie häufig gehst du ins Kino?",
+      "en": "How often do you go to the cinema?"
+    }
+  },
+  {
+    "german": "meistens",
+    "wordType": "adverb",
+    "article": null,
+    "plural": null,
+    "english": "mostly/usually",
+    "level": "A2",
+    "related": [
+      "oft (often)",
+      "normalerweise (normally)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich fahre meistens mit dem Fahrrad (DAT) zur Arbeit (DAT).",
+        "en": "I usually cycle to work."
+      },
+      {
+        "de": "Am Wochenende (DAT) schlafe ich meistens lange.",
+        "en": "At the weekend I usually sleep in."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was isst du meistens zum Frühstück?",
+      "en": "What do you usually have for breakfast?"
+    }
+  },
+  {
+    "german": "damals",
+    "wordType": "adverb",
+    "article": null,
+    "plural": null,
+    "english": "back then/at that time",
+    "level": "A2",
+    "related": [
+      "früher (earlier)",
+      "die Vergangenheit (past)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Damals gab es noch keine Handys.",
+        "en": "Back then there were no mobile phones."
+      },
+      {
+        "de": "Ich war damals zehn Jahre alt.",
+        "en": "I was ten years old at the time."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo hast du damals gewohnt?",
+      "en": "Where did you live back then?"
+    }
+  },
+  {
+    "german": "hoffentlich",
+    "wordType": "adverb",
+    "article": null,
+    "plural": null,
+    "english": "hopefully",
+    "level": "A2",
+    "related": [
+      "hoffen (to hope)",
+      "vielleicht (maybe)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hoffentlich regnet es morgen nicht.",
+        "en": "Hopefully it won't rain tomorrow."
+      },
+      {
+        "de": "Hoffentlich bestehe ich die Prüfung (AKK).",
+        "en": "Hopefully I'll pass the exam."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kommt er hoffentlich pünktlich?",
+      "en": "Will he hopefully be on time?"
+    }
+  },
+  {
+    "german": "ziemlich",
+    "wordType": "adverb",
+    "article": null,
+    "plural": null,
+    "english": "quite/rather",
+    "level": "A2",
+    "related": [
+      "sehr (very)",
+      "relativ (relatively)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Wohnung ist ziemlich teuer.",
+        "en": "The flat is quite expensive."
+      },
+      {
+        "de": "Ich bin heute ziemlich müde.",
+        "en": "I'm rather tired today."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist die Prüfung ziemlich schwer?",
+      "en": "Is the exam rather difficult?"
+    }
+  },
+  {
+    "german": "hinten",
+    "wordType": "adverb",
+    "article": null,
+    "plural": null,
+    "english": "at the back/behind",
+    "level": "A2",
+    "related": [
+      "vorne (at the front)",
+      "der Ausgang (exit)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Toiletten sind hinten links.",
+        "en": "The toilets are at the back on the left."
+      },
+      {
+        "de": "Im Bus (DAT) sitze ich gern hinten.",
+        "en": "I like to sit at the back on the bus."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist hinten noch Platz?",
+      "en": "Is there still room at the back?"
+    }
+  },
+  {
+    "german": "der Alltag",
+    "wordType": "noun",
+    "article": "der",
+    "plural": null,
+    "english": "everyday life",
+    "level": "A2",
+    "related": [
+      "der Tag (day)",
+      "normal (normal)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Alltag (DAT) spreche ich viel Deutsch (AKK).",
+        "en": "In everyday life I speak a lot of German."
+      },
+      {
+        "de": "Mein Alltag ist ziemlich stressig.",
+        "en": "My everyday life is quite stressful."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie sieht dein Alltag aus?",
+      "en": "What does your everyday life look like?"
+    }
+  },
+  {
+    "german": "das Alter",
+    "wordType": "noun",
+    "article": "das",
+    "plural": null,
+    "english": "age",
+    "level": "A2",
+    "related": [
+      "alt (old)",
+      "jung (young)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Alter (DAT) von sechs Jahren kommen Kinder in die Schule (AKK).",
+        "en": "At the age of six children start school."
+      },
+      {
+        "de": "Bitte geben Sie Ihr Alter (AKK) an.",
+        "en": "Please state your age."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Spielt das Alter eine Rolle?",
+      "en": "Does age matter?"
+    }
+  },
+  {
+    "german": "der Anfang",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Anfänge",
+    "english": "beginning/start",
+    "level": "A2",
+    "related": [
+      "das Ende (end)",
+      "anfangen (to begin)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Am Anfang (DAT) war Deutsch sehr schwer für mich (AKK).",
+        "en": "At the beginning German was very hard for me."
+      },
+      {
+        "de": "Anfang Mai fahren wir in Urlaub (AKK).",
+        "en": "At the beginning of May we're going on holiday."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie war der Anfang in Deutschland?",
+      "en": "How was the start in Germany?"
+    }
+  },
+  {
+    "german": "der Rest",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Reste",
+    "english": "rest/remainder",
+    "level": "A2",
+    "related": [
+      "übrig (left over)",
+      "das Essen (food)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Den Rest (AKK) essen wir morgen.",
+        "en": "We'll eat the rest tomorrow."
+      },
+      {
+        "de": "Behalten Sie den Rest (AKK)!",
+        "en": "Keep the change!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was machen wir mit dem Rest?",
+      "en": "What shall we do with the rest?"
+    }
+  },
+  {
+    "german": "die Sache",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Sachen",
+    "english": "thing/matter",
+    "level": "A2",
+    "related": [
+      "das Ding (thing)",
+      "die Kleidung (clothes)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Pack deine Sachen (AKK) ein!",
+        "en": "Pack your things!"
+      },
+      {
+        "de": "Das ist eine wichtige Sache.",
+        "en": "That is an important matter."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo sind meine Sachen?",
+      "en": "Where are my things?"
+    }
+  },
+  {
+    "german": "die Menge",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Mengen",
+    "english": "amount/crowd",
+    "level": "A2",
+    "related": [
+      "viel (a lot)",
+      "die Gruppe (group)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir haben eine Menge Arbeit (AKK).",
+        "en": "We have a lot of work."
+      },
+      {
+        "de": "Eine große Menge Menschen wartet vor dem Stadion (DAT).",
+        "en": "A large crowd of people is waiting in front of the stadium."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Menge brauchst du?",
+      "en": "What quantity do you need?"
+    }
+  },
+  {
+    "german": "die Mitte",
+    "wordType": "noun",
+    "article": "die",
+    "plural": null,
+    "english": "middle/centre",
+    "level": "A2",
+    "related": [
+      "das Zentrum (centre)",
+      "zwischen (between)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Tisch steht in der Mitte (DAT) des Zimmers (GEN).",
+        "en": "The table is in the middle of the room."
+      },
+      {
+        "de": "Mitte Juni beginnen die Ferien.",
+        "en": "The holidays start in mid-June."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer steht in der Mitte auf dem Foto?",
+      "en": "Who is in the middle of the photo?"
+    }
+  },
+  {
+    "german": "die Nähe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": null,
+    "english": "proximity/vicinity",
+    "level": "A2",
+    "related": [
+      "nah (near)",
+      "die Umgebung (surroundings)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Gibt es hier in der Nähe (DAT) eine Apotheke (AKK)?",
+        "en": "Is there a pharmacy near here?"
+      },
+      {
+        "de": "Wir wohnen in der Nähe vom Bahnhof (DAT).",
+        "en": "We live near the station."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wohnst du in der Nähe?",
+      "en": "Do you live nearby?"
+    }
+  },
+  {
+    "german": "das Gegenteil",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Gegenteile",
+    "english": "opposite",
+    "level": "A2",
+    "related": [
+      "anders (different)",
+      "das Wort (word)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Gegenteil von „groß“ ist „klein“.",
+        "en": "The opposite of \"big\" is \"small\"."
+      },
+      {
+        "de": "Im Gegenteil (DAT), ich finde es super!",
+        "en": "On the contrary, I think it's great!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was ist das Gegenteil von „laut“?",
+      "en": "What is the opposite of \"loud\"?"
+    }
+  },
+  {
+    "german": "der Grund",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Gründe",
+    "english": "reason",
+    "level": "A2",
+    "related": [
+      "warum (why)",
+      "weil (because)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Aus diesem Grund (DAT) komme ich später.",
+        "en": "For this reason I'm coming later."
+      },
+      {
+        "de": "Es gibt keinen Grund (AKK) zur Sorge (DAT).",
+        "en": "There's no reason to worry."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was ist der Grund für deine Entscheidung?",
+      "en": "What is the reason for your decision?"
+    }
+  },
+  {
+    "german": "der Ort",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Orte",
+    "english": "place/village",
+    "level": "A2",
+    "related": [
+      "die Stadt (town)",
+      "das Dorf (village)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir treffen uns am gleichen Ort (DAT) wie letztes Mal.",
+        "en": "We'll meet at the same place as last time."
+      },
+      {
+        "de": "Ich komme aus einem kleinen Ort (DAT) in Bayern (DAT).",
+        "en": "I come from a small village in Bavaria."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie heißt dein Heimatort?",
+      "en": "What is your home town called?"
+    }
+  },
+  {
+    "german": "die Gefahr",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Gefahren",
+    "english": "danger",
+    "level": "A2",
+    "related": [
+      "gefährlich (dangerous)",
+      "die Vorsicht (caution)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Achtung, Gefahr!",
+        "en": "Caution, danger!"
+      },
+      {
+        "de": "Bei Glatteis (DAT) besteht große Gefahr (NOM).",
+        "en": "There is great danger when it's icy."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist das eine Gefahr für Kinder?",
+      "en": "Is that a danger to children?"
+    }
+  },
+  {
+    "german": "der Schaden",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Schäden",
+    "english": "damage",
+    "level": "A2",
+    "related": [
+      "kaputt (broken)",
+      "die Versicherung (insurance)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Sturm hat großen Schaden (AKK) gemacht.",
+        "en": "The storm caused great damage."
+      },
+      {
+        "de": "Die Versicherung bezahlt den Schaden (AKK).",
+        "en": "The insurance pays for the damage."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es einen Schaden am Auto?",
+      "en": "Is there any damage to the car?"
+    }
+  },
+  {
+    "german": "das Loch",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Löcher",
+    "english": "hole",
+    "level": "A2",
+    "related": [
+      "kaputt (broken)",
+      "die Socke (sock)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meine Socke hat ein Loch (AKK).",
+        "en": "My sock has a hole in it."
+      },
+      {
+        "de": "Auf der Straße (DAT) ist ein großes Loch.",
+        "en": "There's a big hole in the road."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer hat das Loch gemacht?",
+      "en": "Who made the hole?"
+    }
+  },
+  {
+    "german": "die Welt",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Welten",
+    "english": "world",
+    "level": "A2",
+    "related": [
+      "die Erde (earth)",
+      "reisen (to travel)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich möchte eine Reise (AKK) um die Welt (AKK) machen.",
+        "en": "I'd like to travel around the world."
+      },
+      {
+        "de": "Deutsch spricht man in vielen Ländern der Welt (GEN).",
+        "en": "German is spoken in many countries of the world."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welches Land der Welt möchtest du besuchen?",
+      "en": "Which country in the world would you like to visit?"
+    }
+  },
+  {
+    "german": "die Höhe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Höhen",
+    "english": "height/altitude",
+    "level": "A2",
+    "related": [
+      "hoch (high)",
+      "der Berg (mountain)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Berg hat eine Höhe (AKK) von 2.000 Metern.",
+        "en": "The mountain has a height of 2,000 metres."
+      },
+      {
+        "de": "Die Höhe der Miete (GEN) ist ein Problem.",
+        "en": "The amount of the rent is a problem."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du Angst vor der Höhe?",
+      "en": "Are you afraid of heights?"
+    }
+  },
+  {
+    "german": "der Grad",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Grade",
+    "english": "degree (temperature)",
+    "level": "A2",
+    "related": [
+      "die Temperatur (temperature)",
+      "warm (warm)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Heute sind es 30 Grad.",
+        "en": "It's 30 degrees today."
+      },
+      {
+        "de": "Das Wasser kocht bei 100 Grad.",
+        "en": "Water boils at 100 degrees."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viel Grad hat es draußen?",
+      "en": "What's the temperature outside?"
     }
   }
 ]

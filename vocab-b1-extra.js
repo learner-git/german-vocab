@@ -216,7 +216,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "arbeitslos (unemployed)",
-      "die Arbeitsstelle (job)"
+      "die Arbeitsstelle (job)",
+      "die Arbeit"
     ],
     "exampleSentences": [
       {
@@ -260,32 +261,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "die Ausbildung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Ausbildungen",
-    "english": "vocational training",
-    "level": "B1",
-    "related": [
-      "ausbilden (to train)",
-      "das Studium (university studies)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Nach der Schule (DAT) hat er eine Ausbildung (AKK) zum Elektriker (DAT) gemacht.",
-        "en": "After school he did an apprenticeship as an electrician."
-      },
-      {
-        "de": "Während der Ausbildung arbeitet man schon im Betrieb (DAT) mit.",
-        "en": "During the training, you already work in the company."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welche Ausbildung (AKK) oder welches Studium (AKK) würdest du gern machen?",
-      "en": "Which training or degree would you like to pursue?"
-    }
-  },
-  {
     "german": "die Ausstellung",
     "wordType": "noun",
     "article": "die",
@@ -294,7 +269,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "ausstellen (to exhibit)",
-      "das Museum (museum)"
+      "das Museum (museum)",
+      "besuchen"
     ],
     "exampleSentences": [
       {
@@ -647,32 +623,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wann hast du zuletzt eine Bestätigung (AKK) per E-Mail bekommen?",
       "en": "When did you last receive a confirmation by email?"
-    }
-  },
-  {
-    "german": "die Beziehung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Beziehungen",
-    "english": "relationship",
-    "level": "B1",
-    "related": [
-      "die Freundschaft (friendship)",
-      "verheiratet (married)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die beiden führen seit drei Jahren (DAT) eine glückliche Beziehung (AKK).",
-        "en": "The two have been in a happy relationship for three years."
-      },
-      {
-        "de": "Gute Beziehungen zu den Kollegen (DAT) erleichtern die Arbeit (AKK) sehr.",
-        "en": "Good relationships with colleagues make work much easier."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Was ist deiner Meinung (DAT) nach wichtig für eine gute Beziehung (AKK)?",
-      "en": "In your opinion, what is important for a good relationship?"
     }
   },
   {
@@ -1048,7 +998,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "erfinden (to invent)",
-      "entdecken (to discover)"
+      "entdecken (to discover)",
+      "die Technik"
     ],
     "exampleSentences": [
       {
@@ -1126,7 +1077,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "sich entwickeln (to develop)",
-      "der Fortschritt (progress)"
+      "der Fortschritt (progress)",
+      "entwickeln"
     ],
     "exampleSentences": [
       {
@@ -1308,7 +1260,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "erlauben (to allow)",
-      "das Verbot (prohibition)"
+      "das Verbot (prohibition)",
+      "beantragen"
     ],
     "exampleSentences": [
       {
@@ -1516,7 +1469,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "sich fortbilden (to train further)",
-      "die Weiterbildung (continuing education)"
+      "die Weiterbildung (continuing education)",
+      "lernen"
     ],
     "exampleSentences": [
       {
@@ -1716,32 +1670,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "die Freundschaft",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Freundschaften",
-    "english": "friendship",
-    "level": "B1",
-    "related": [
-      "der Freund (friend)",
-      "freundlich (friendly)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die beiden (AKK) verbindet eine Freundschaft seit der Grundschule (DAT).",
-        "en": "The two have been friends since elementary school."
-      },
-      {
-        "de": "Eine gute Freundschaft übersteht auch schwierige Zeiten (AKK).",
-        "en": "A good friendship survives even difficult times."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Was macht für dich (AKK) eine echte Freundschaft (AKK) aus?",
-      "en": "What makes a real friendship for you?"
-    }
-  },
-  {
     "german": "der Friseur",
     "wordType": "noun",
     "article": "der",
@@ -1906,7 +1834,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "gesellschaftlich (social)",
-      "die Gemeinschaft (community)"
+      "die Gemeinschaft (community)",
+      "sozial"
     ],
     "exampleSentences": [
       {
@@ -1932,7 +1861,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "die Gesellschaft (society)",
-      "gemeinsam (together)"
+      "gemeinsam (together)",
+      "zusammenleben"
     ],
     "exampleSentences": [
       {
@@ -2010,7 +1940,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "gewöhnen (to get used to)",
-      "sich gewöhnen an (to get accustomed to)"
+      "sich gewöhnen an (to get accustomed to)",
+      "ändern"
     ],
     "exampleSentences": [
       {
@@ -2192,7 +2123,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "informieren (to inform)",
-      "die Nachricht (news)"
+      "die Nachricht (news)",
+      "die Quelle"
     ],
     "exampleSentences": [
       {
@@ -2374,7 +2306,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "kommunizieren (to communicate)",
-      "das Gespräch (conversation)"
+      "das Gespräch (conversation)",
+      "die Nachricht (message)"
     ],
     "exampleSentences": [
       {
@@ -2478,7 +2411,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "krank (sick)",
-      "gesund (healthy)"
+      "gesund (healthy)",
+      "das Leiden (suffering)"
     ],
     "exampleSentences": [
       {
@@ -2556,7 +2490,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "kulturell (cultural)",
-      "die Tradition (tradition)"
+      "die Tradition (tradition)",
+      "vielfältig"
     ],
     "exampleSentences": [
       {
@@ -2608,7 +2543,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "liefern (to deliver)",
-      "die Bestellung (order)"
+      "die Bestellung (order)",
+      "bestellen"
     ],
     "exampleSentences": [
       {
@@ -2738,7 +2674,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "das Buch (book)",
-      "der Roman (novel)"
+      "der Roman (novel)",
+      "der Autor (author)"
     ],
     "exampleSentences": [
       {
@@ -2764,7 +2701,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "die Minderheit (minority)",
-      "wählen (to vote)"
+      "wählen (to vote)",
+      "abstimmen"
     ],
     "exampleSentences": [
       {
@@ -2782,32 +2720,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "die Mannschaft",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Mannschaften",
-    "english": "team",
-    "level": "B1",
-    "related": [
-      "das Team (team)",
-      "der Spieler (player)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Unsere Mannschaft hat das Spiel (AKK) knapp gewonnen.",
-        "en": "Our team won the game narrowly."
-      },
-      {
-        "de": "Die Mannschaft trainiert jeden Tag (AKK) hart für das Finale (AKK).",
-        "en": "The team trains hard every day for the final."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Spielst du selbst in einer Mannschaft (DAT)?",
-      "en": "Do you yourself play on a team?"
-    }
-  },
-  {
     "german": "die Migration",
     "wordType": "noun",
     "article": "die",
@@ -2816,7 +2728,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "der Migrant (migrant)",
-      "auswandern (to emigrate)"
+      "auswandern (to emigrate)",
+      "einwandern"
     ],
     "exampleSentences": [
       {
@@ -2842,7 +2755,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "die Mehrheit (majority)",
-      "die Gruppe (group)"
+      "die Gruppe (group)",
+      "schützen"
     ],
     "exampleSentences": [
       {
@@ -2868,7 +2782,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "meinen (to mean/think)",
-      "die Ansicht (view)"
+      "die Ansicht (view)",
+      "denken"
     ],
     "exampleSentences": [
       {
@@ -2935,32 +2850,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie wichtig ist dir (DAT) Mobilität in deinem Alltag (DAT)?",
       "en": "How important is mobility to you in your daily life?"
-    }
-  },
-  {
-    "german": "der Nachbar",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Nachbarn",
-    "english": "neighbor",
-    "level": "B1",
-    "related": [
-      "die Nachbarschaft (neighborhood)",
-      "wohnen (to live/reside)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Unser Nachbar hilft uns (DAT) oft, wenn wir im Urlaub (DAT) sind.",
-        "en": "Our neighbor often helps us when we are on vacation."
-      },
-      {
-        "de": "Mit ihrem neuen Nachbarn (DAT) versteht sie sich (AKK) sehr gut.",
-        "en": "She gets along very well with her new neighbor."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie gut kennst du deine Nachbarn (AKK)?",
-      "en": "How well do you know your neighbors?"
     }
   },
   {
@@ -3726,7 +3615,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "sicher (safe)",
-      "schützen (to protect)"
+      "schützen (to protect)",
+      "das Risiko (risk)"
     ],
     "exampleSentences": [
       {
@@ -3926,32 +3816,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "die Tastatur",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Tastaturen",
-    "english": "keyboard",
-    "level": "B1",
-    "related": [
-      "die Taste (key)",
-      "tippen (to type)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Tastatur meines Laptops ist leider kaputtgegangen.",
-        "en": "My laptop's keyboard unfortunately broke."
-      },
-      {
-        "de": "Mit einer kabellosen Tastatur (DAT) arbeitet es sich (AKK) bequemer.",
-        "en": "It's more comfortable to work with a wireless keyboard."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Tippst du schnell auf der Tastatur (DAT), ohne hinzuschauen?",
-      "en": "Do you type quickly on the keyboard without looking?"
-    }
-  },
-  {
     "german": "die Tat",
     "wordType": "noun",
     "article": "die",
@@ -4030,32 +3894,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "das Tennis",
-    "wordType": "noun",
-    "article": "das",
-    "plural": null,
-    "english": "tennis",
-    "level": "B1",
-    "related": [
-      "der Schläger (racket)",
-      "der Ball (ball)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Samstags spielt sie regelmäßig Tennis (AKK) mit ihrer Schwester (DAT).",
-        "en": "On Saturdays she regularly plays tennis with her sister."
-      },
-      {
-        "de": "Er hat als Kind Tennis (AKK) gelernt, spielt aber kaum noch.",
-        "en": "He learned tennis as a child but hardly plays anymore."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Spielst du selbst Tennis (AKK) oder siehst du es (AKK) lieber im Fernsehen (DAT)?",
-      "en": "Do you play tennis yourself or do you prefer watching it on TV?"
-    }
-  },
-  {
     "german": "die Tradition",
     "wordType": "noun",
     "article": "die",
@@ -4064,7 +3902,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "traditionell (traditional)",
-      "der Brauch (custom)"
+      "der Brauch (custom)",
+      "die Kultur"
     ],
     "exampleSentences": [
       {
@@ -4402,7 +4241,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "verantwortlich (responsible)",
-      "die Pflicht (duty)"
+      "die Pflicht (duty)",
+      "übernehmen"
     ],
     "exampleSentences": [
       {
@@ -4446,32 +4286,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "die Untersuchung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Untersuchungen",
-    "english": "examination / investigation",
-    "level": "B1",
-    "related": [
-      "untersuchen (to examine/investigate)",
-      "der Arzt (doctor)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Bei der ärztlichen Untersuchung (DAT) wurde nichts Ernstes festgestellt.",
-        "en": "The medical examination found nothing serious."
-      },
-      {
-        "de": "Die Untersuchung des Falls dauert schon mehrere Monate (AKK).",
-        "en": "The investigation of the case has already been going on for several months."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wann warst du zuletzt bei einer medizinischen Untersuchung (DAT)?",
-      "en": "When did you last have a medical examination?"
-    }
-  },
-  {
     "german": "das Verhältnis",
     "wordType": "noun",
     "article": "das",
@@ -4495,32 +4309,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie würdest du das Verhältnis (AKK) zu deinen Geschwistern (DAT) beschreiben?",
       "en": "How would you describe your relationship with your siblings?"
-    }
-  },
-  {
-    "german": "die Verbindung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Verbindungen",
-    "english": "connection",
-    "level": "B1",
-    "related": [
-      "verbinden (to connect)",
-      "der Kontakt (contact)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Internetverbindung ist hier leider sehr langsam.",
-        "en": "The internet connection here is unfortunately very slow."
-      },
-      {
-        "de": "Sie hält seit Jahren (DAT) Verbindung (AKK) zu ihren alten Schulfreunden (DAT).",
-        "en": "She has kept in contact with her old school friends for years."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie hältst du die Verbindung (AKK) zu Freunden (DAT) im Ausland (DAT)?",
-      "en": "How do you keep in touch with friends abroad?"
     }
   },
   {
@@ -4599,58 +4387,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Welche Versicherungen (AKK) findest du im Leben (DAT) wirklich notwendig?",
       "en": "Which insurances do you find really necessary in life?"
-    }
-  },
-  {
-    "german": "die Verspätung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Verspätungen",
-    "english": "delay / lateness",
-    "level": "B1",
-    "related": [
-      "sich verspäten (to be late)",
-      "pünktlich (punctual)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Der Zug hat wegen eines technischen Problems Verspätung (AKK).",
-        "en": "The train is delayed due to a technical problem."
-      },
-      {
-        "de": "Mit zehn Minuten (DAT) Verspätung begann das Konzert endlich.",
-        "en": "The concert finally began with a ten-minute delay."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Was (AKK) machst du, wenn du mit großer Verspätung (DAT) irgendwo ankommst?",
-      "en": "What do you do when you arrive somewhere with a big delay?"
-    }
-  },
-  {
-    "german": "die Verletzung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Verletzungen",
-    "english": "injury",
-    "level": "B1",
-    "related": [
-      "verletzen (to injure)",
-      "sich verletzen (to get hurt)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Verletzung am Bein (DAT) heilt nur langsam.",
-        "en": "The injury to the leg is healing only slowly."
-      },
-      {
-        "de": "Zum Glück (DAT) war die Verletzung nicht so schlimm, wie befürchtet.",
-        "en": "Luckily the injury wasn't as bad as feared."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Hattest du schon einmal eine ernsthafte Verletzung (AKK) beim Sport (DAT)?",
-      "en": "Have you ever had a serious injury playing sports?"
     }
   },
   {
@@ -4888,32 +4624,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "die Wanderung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Wanderungen",
-    "english": "hike",
-    "level": "B1",
-    "related": [
-      "wandern (to hike)",
-      "der Berg (mountain)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Am Wochenende (DAT) machen wir eine Wanderung (AKK) in den Bergen (DAT).",
-        "en": "On the weekend we are going on a hike in the mountains."
-      },
-      {
-        "de": "Nach der langen Wanderung (DAT) waren alle müde, aber zufrieden.",
-        "en": "After the long hike, everyone was tired but satisfied."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welche Wanderung (AKK) würdest du gern einmal machen?",
-      "en": "Which hike would you like to do sometime?"
-    }
-  },
-  {
     "german": "die Weiterbildung",
     "wordType": "noun",
     "article": "die",
@@ -5000,7 +4710,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "wirtschaftlich (economic)",
-      "der Markt (market)"
+      "der Markt (market)",
+      "das Geschäft (business)"
     ],
     "exampleSentences": [
       {
@@ -5208,7 +4919,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "der Umweltschutz (environmental protection)",
-      "die Natur (nature)"
+      "die Natur (nature)",
+      "umweltfreundlich (environmentally friendly)"
     ],
     "exampleSentences": [
       {
@@ -5390,7 +5102,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "fortschreiten (to progress)",
-      "die Entwicklung (development)"
+      "die Entwicklung (development)",
+      "verbessern"
     ],
     "exampleSentences": [
       {
@@ -5442,7 +5155,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "konkurrieren (to compete)",
-      "gewinnen (to win)"
+      "gewinnen (to win)",
+      "der Markt"
     ],
     "exampleSentences": [
       {
@@ -5676,7 +5390,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "verbieten (to forbid)",
-      "erlauben (to allow)"
+      "erlauben (to allow)",
+      "das Gesetz"
     ],
     "exampleSentences": [
       {
@@ -5769,6 +5484,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wo musst du auf deinem Weg (DAT) zur Arbeit (DAT) abbiegen?",
       "en": "Where do you have to turn on your way to work?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "abgebogen"
     }
   },
   {
@@ -5795,6 +5514,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wer holt dich (AKK) normalerweise ab, wenn dein Auto kaputt ist?",
       "en": "Who usually picks you up when your car is broken?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgeholt"
     }
   },
   {
@@ -5821,6 +5544,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du schon einmal eine Einladung (AKK) absagen müssen?",
       "en": "Have you ever had to cancel an invitation?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgesagt"
     }
   },
   {
@@ -5847,6 +5574,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Worauf achtest du besonders, wenn du einkaufen gehst?",
       "en": "What do you pay particular attention to when you go shopping?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geachtet"
     }
   },
   {
@@ -5873,6 +5604,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Kennst du jemanden (AKK), der gern mit seinem Besitz (DAT) angibt?",
       "en": "Do you know someone who likes to show off their possessions?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angegeben"
     }
   },
   {
@@ -5899,6 +5634,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du ein Jobangebot (AKK) in einer anderen Stadt (DAT) annehmen?",
       "en": "Would you accept a job offer in another city?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angenommen"
     }
   },
   {
@@ -5925,6 +5664,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Schnallst du dich (AKK) auch auf kurzen Strecken (DAT) immer an?",
       "en": "Do you always buckle up even on short trips?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angeschnallt"
     }
   },
   {
@@ -5951,6 +5694,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du jemanden (AKK) anzeigen, der dich (AKK) bestohlen hat?",
       "en": "Would you report someone who stole from you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angezeigt"
     }
   },
   {
@@ -5977,6 +5724,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wurdest du schon einmal aufgefordert, etwas (AKK) zu tun, das dir (DAT) unangenehm war?",
       "en": "Have you ever been asked to do something that made you uncomfortable?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "aufgefordert"
     }
   },
   {
@@ -6003,6 +5754,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie oft musst du dein Handy (AKK) am Tag (DAT) aufladen?",
       "en": "How often do you have to charge your phone during the day?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "aufgeladen"
     }
   },
   {
@@ -6029,6 +5784,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du gern einmal vor einem großen Publikum (DAT) auftreten?",
       "en": "Would you like to perform in front of a large audience sometime?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "aufgetreten"
     }
   },
   {
@@ -6055,6 +5814,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Welches Formular (AKK) hast du zuletzt ausgefüllt?",
       "en": "Which form did you last fill out?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgefüllt"
     }
   },
   {
@@ -6081,6 +5844,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du ausschließen, dass du dich (AKK) geirrt hast?",
       "en": "Can you rule out that you were mistaken?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgeschlossen"
     }
   },
   {
@@ -6107,6 +5874,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie suchst du dir (DAT) normalerweise ein Geschenk (AKK) aus?",
       "en": "How do you normally pick out a gift?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgesucht"
     }
   },
   {
@@ -6133,6 +5904,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du gern einmal dein eigenes Haus (AKK) bauen?",
       "en": "Would you like to build your own house someday?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebaut"
     }
   },
   {
@@ -6159,6 +5934,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wer hat deine Entscheidungen (AKK) im Leben (DAT) am meisten beeinflusst?",
       "en": "Who has influenced your life decisions the most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beeinflusst"
     }
   },
   {
@@ -6185,6 +5964,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie würdest du begründen, dass du den Job (AKK) wechseln möchtest?",
       "en": "How would you justify wanting to change jobs?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "begründet"
     }
   },
   {
@@ -6211,6 +5994,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was behindert dich (AKK) am meisten dabei, produktiv zu arbeiten?",
       "en": "What hinders you the most from working productively?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "behindert"
     }
   },
   {
@@ -6237,6 +6024,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Welche App (AKK) benutzt du am häufigsten auf deinem Handy (DAT)?",
       "en": "Which app do you use most often on your phone?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "benutzt"
     }
   },
   {
@@ -6263,6 +6054,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was hilft dir (DAT), dich (AKK) in einer stressigen Situation (DAT) zu beruhigen?",
       "en": "What helps you calm down in a stressful situation?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beruhigt"
     }
   },
   {
@@ -6289,32 +6084,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was ist das Wertvollste, was (AKK) du besitzt?",
       "en": "What is the most valuable thing you own?"
-    }
-  },
-  {
-    "german": "bewegen",
-    "wordType": "verb",
-    "article": null,
-    "plural": null,
-    "english": "to move",
-    "level": "B1",
-    "related": [
-      "die Bewegung (movement)",
-      "sich bewegen (to move oneself)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Er konnte seinen Arm (AKK) nach dem Unfall (DAT) kaum bewegen.",
-        "en": "He could barely move his arm after the accident."
-      },
-      {
-        "de": "Was hat sie (AKK) dazu bewogen, den Job (AKK) zu kündigen?",
-        "en": "What moved her to quit the job?"
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Was bewegt dich (AKK) dazu, jeden Tag (AKK) Sport (AKK) zu treiben?",
-      "en": "What motivates you to exercise every day?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "besessen"
     }
   },
   {
@@ -6341,32 +6114,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du gern über ein bestimmtes Thema (AKK) bloggen?",
       "en": "Would you like to blog about a particular topic?"
-    }
-  },
-  {
-    "german": "brechen",
-    "wordType": "verb",
-    "article": null,
-    "plural": null,
-    "english": "to break",
-    "level": "B1",
-    "related": [
-      "der Bruch (break/fracture)",
-      "zerbrechen (to shatter)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Er hat sich (DAT) beim Skifahren (DAT) das Bein (AKK) gebrochen.",
-        "en": "He broke his leg while skiing."
-      },
-      {
-        "de": "Sie wollte ihr Versprechen (AKK) auf keinen Fall (AKK) brechen.",
-        "en": "She did not want to break her promise under any circumstances."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Hast du dir (DAT) schon einmal beim Sport (DAT) etwas (AKK) gebrochen?",
-      "en": "Have you ever broken something while playing sports?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebloggt"
     }
   },
   {
@@ -6393,6 +6144,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Mit wem (DAT) chattest du am häufigsten?",
       "en": "Who do you chat with most often?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gechattet"
     }
   },
   {
@@ -6419,6 +6174,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie lange dauert dein Weg zur Arbeit (DAT) normalerweise?",
       "en": "How long does your way to work normally take?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gedauert"
     }
   },
   {
@@ -6445,6 +6204,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du gern einmal bei einem Film (DAT) mitwirken, der gedreht wird?",
       "en": "Would you like to take part in a film being shot sometime?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gedreht"
     }
   },
   {
@@ -6471,6 +6234,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Musstest du heute schon irgendwohin eilen?",
       "en": "Did you already have to rush somewhere today?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "geeilt"
     }
   },
   {
@@ -6482,7 +6249,8 @@ const VOCAB_B1_EXTRA = [
     "level": "B1",
     "related": [
       "der Einsatz (deployment/effort)",
-      "sich einsetzen für (to advocate for)"
+      "sich einsetzen für (to advocate for)",
+      "ehrenamtlich (voluntary)"
     ],
     "exampleSentences": [
       {
@@ -6497,6 +6265,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wofür würdest du dich (AKK) gern stärker einsetzen?",
       "en": "What would you like to advocate for more strongly?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "eingesetzt"
     }
   },
   {
@@ -6523,6 +6295,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wann bist du zuletzt in eine neue Wohnung (AKK) eingezogen?",
       "en": "When did you last move into a new apartment?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "eingezogen"
     }
   },
   {
@@ -6549,6 +6325,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) würdest du gern dauerhaft aus deinem Alltag (DAT) entfernen?",
       "en": "What would you like to permanently remove from your daily life?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "entfernt"
     }
   },
   {
@@ -6575,6 +6355,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie entsteht deiner Meinung (DAT) nach eine gute Idee?",
       "en": "In your opinion, how does a good idea come about?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "entstanden"
     }
   },
   {
@@ -6601,6 +6385,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) würdest du erfinden, wenn du könntest?",
       "en": "What would you invent if you could?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erfunden"
     }
   },
   {
@@ -6627,6 +6415,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) würdest du tun, wenn dein Vermieter plötzlich die Miete (AKK) erhöhen würde?",
       "en": "What would you do if your landlord suddenly raised the rent?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erhöht"
     }
   },
   {
@@ -6653,6 +6445,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) möchtest du in den nächsten Jahren (DAT) unbedingt erleben?",
       "en": "What do you absolutely want to experience in the next few years?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erlebt"
     }
   },
   {
@@ -6679,6 +6475,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wovor erschrickst du dich (AKK) am meisten?",
       "en": "What startles you the most?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "erschrocken"
     }
   },
   {
@@ -6705,6 +6505,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Welche Geschichte (AKK) erzählst du Freunden (DAT) am liebsten?",
       "en": "Which story do you most like to tell friends?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erzählt"
     }
   },
   {
@@ -6731,6 +6535,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du schon einmal einen wichtigen Entschluss (AKK) gefasst?",
       "en": "Have you ever made an important decision?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefasst"
     }
   },
   {
@@ -6757,6 +6565,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du schon einmal etwas Überraschendes (AKK) über dich selbst (AKK) festgestellt?",
       "en": "Have you ever noticed something surprising about yourself?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "festgestellt"
     }
   },
   {
@@ -6783,6 +6595,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) würdest du von deinem Arbeitgeber (DAT) fordern?",
       "en": "What would you demand from your employer?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gefordert"
     }
   },
   {
@@ -6809,6 +6625,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du gern einmal ein Team (AKK) führen?",
       "en": "Would you like to lead a team someday?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geführt"
     }
   },
   {
@@ -6835,6 +6655,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wofür könntest du gerade besonders gut Hilfe (AKK) gebrauchen?",
       "en": "What could you especially use help with right now?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gebraucht"
     }
   },
   {
@@ -6861,6 +6685,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) genießt du am meisten an einem freien Tag (DAT)?",
       "en": "What do you enjoy most about a day off?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "genossen"
     }
   },
   {
@@ -6887,6 +6715,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) hast du heute schon gegoogelt?",
       "en": "What have you already googled today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gegoogelt"
     }
   },
   {
@@ -6913,6 +6745,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Grillst du im Sommer (DAT) öfter mit Freunden (DAT)?",
       "en": "Do you often grill with friends in summer?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "grilliert"
     }
   },
   {
@@ -6939,58 +6775,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Woran hältst du fest, auch wenn andere anderer Meinung sind?",
       "en": "What do you hold on to, even when others disagree?"
-    }
-  },
-  {
-    "german": "hochladen",
-    "wordType": "verb",
-    "article": null,
-    "plural": null,
-    "english": "to upload",
-    "level": "B1",
-    "related": [
-      "herunterladen (to download)",
-      "das Internet (internet)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Er lädt jede Woche (AKK) ein neues Video (AKK) hoch.",
-        "en": "He uploads a new video every week."
-      },
-      {
-        "de": "Nachdem sie die Fotos (AKK) hochgeladen hatte, teilte sie den Link (AKK) mit Freunden (DAT).",
-        "en": "After she had uploaded the photos, she shared the link with friends."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie oft lädst du Fotos (AKK) in sozialen Netzwerken (DAT) hoch?",
-      "en": "How often do you upload photos on social media?"
-    }
-  },
-  {
-    "german": "informieren",
-    "wordType": "verb",
-    "article": null,
-    "plural": null,
-    "english": "to inform",
-    "level": "B1",
-    "related": [
-      "die Information (information)",
-      "sich informieren (to inform oneself)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Firma informierte alle Mitarbeiter (AKK) über die Änderungen (AKK).",
-        "en": "The company informed all employees about the changes."
-      },
-      {
-        "de": "Bevor sie reiste, informierte sie sich (AKK) ausführlich über das Land (AKK).",
-        "en": "Before she traveled, she informed herself thoroughly about the country."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie informierst du dich (AKK) normalerweise über aktuelle Nachrichten (AKK)?",
-      "en": "How do you normally keep yourself informed about current news?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gehalten"
     }
   },
   {
@@ -7017,6 +6805,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie lange kennst du schon deinen besten Freund (AKK)?",
       "en": "How long have you known your best friend?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gekannt"
     }
   },
   {
@@ -7043,6 +6835,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Bist du schon einmal auf einen Berg (AKK) geklettert?",
       "en": "Have you ever climbed a mountain?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "geklettert"
     }
   },
   {
@@ -7069,6 +6865,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Klopfst du immer, bevor du ein Zimmer (AKK) betrittst?",
       "en": "Do you always knock before entering a room?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geklopft"
     }
   },
   {
@@ -7095,6 +6895,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) kriegst du normalerweise zum Geburtstag (DAT) geschenkt?",
       "en": "What do you normally get as a birthday present?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gekriegt"
     }
   },
   {
@@ -7121,6 +6925,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Worüber musst du am meisten lachen?",
       "en": "What makes you laugh the most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelacht"
     }
   },
   {
@@ -7147,6 +6955,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Läufst du regelmäßig, um fit zu bleiben?",
       "en": "Do you run regularly to stay fit?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gelaufen"
     }
   },
   {
@@ -7173,6 +6985,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du gern eine eigene Abteilung (AKK) leiten?",
       "en": "Would you like to manage your own department?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geleitet"
     }
   },
   {
@@ -7199,6 +7015,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Um wie viel Uhr (AKK) fährst du normalerweise zur Arbeit (DAT) los?",
       "en": "At what time do you normally set off for work?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "losgefahren"
     }
   },
   {
@@ -7225,6 +7045,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Mailst du im Beruf (DAT) häufiger, als du telefonierst?",
       "en": "Do you email more often at work than you call?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemailt"
     }
   },
   {
@@ -7251,6 +7075,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie oft misst du deine Körpertemperatur (AKK), wenn du krank bist?",
       "en": "How often do you measure your body temperature when you're sick?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gemessen"
     }
   },
   {
@@ -7303,6 +7131,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Kannst du selbst nähen, oder bringst du Kleidung (AKK) lieber zur Schneiderei (DAT)?",
       "en": "Can you sew yourself, or do you prefer taking clothes to the tailor?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "genäht"
     }
   },
   {
@@ -7329,6 +7161,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was ist dir (DAT) kürzlich Peinliches passiert?",
       "en": "What embarrassing thing happened to you recently?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "passiert"
     }
   },
   {
@@ -7355,32 +7191,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie viel Müll (AKK) produzierst du ungefähr in einer Woche (DAT)?",
       "en": "About how much trash do you produce in a week?"
-    }
-  },
-  {
-    "german": "rasieren",
-    "wordType": "verb",
-    "article": null,
-    "plural": null,
-    "english": "to shave",
-    "level": "B1",
-    "related": [
-      "sich rasieren (to shave oneself)",
-      "der Rasierer (razor)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Er rasiert sich (AKK) jeden Morgen (AKK) vor der Arbeit (DAT).",
-        "en": "He shaves every morning before work."
-      },
-      {
-        "de": "Sie hat sich (DAT) schon lange nicht mehr die Beine (AKK) rasiert.",
-        "en": "She hasn't shaved her legs in a long time."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Rasierst du dich (AKK) lieber mit einem klassischen Rasierer (DAT) oder elektrisch?",
-      "en": "Do you prefer shaving with a classic razor or electrically?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "produziert"
     }
   },
   {
@@ -7407,6 +7221,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Rechnest du gern im Kopf (DAT), oder benutzt du immer einen Taschenrechner (AKK)?",
       "en": "Do you like calculating in your head, or do you always use a calculator?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gerechnet"
     }
   },
   {
@@ -7433,6 +7251,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie oft reinigst du dein Zimmer (AKK) gründlich?",
       "en": "How often do you clean your room thoroughly?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gereinigt"
     }
   },
   {
@@ -7459,6 +7281,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du als Kind etwas (AKK) gesammelt?",
       "en": "Did you collect something as a child?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesammelt"
     }
   },
   {
@@ -7485,6 +7311,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Worauf schaust du zuerst, wenn du einen neuen Ort (AKK) besuchst?",
       "en": "What do you look at first when you visit a new place?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschaut"
     }
   },
   {
@@ -7511,6 +7341,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Worüber schimpfst du am häufigsten?",
       "en": "What do you grumble about most often?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschimpft"
     }
   },
   {
@@ -7537,6 +7371,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du schon einmal vor Freude (DAT) geschrien?",
       "en": "Have you ever screamed with joy?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschrien"
     }
   },
   {
@@ -7563,6 +7401,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wann schüttelst du normalerweise den Kopf (AKK) aus Verwunderung (DAT)?",
       "en": "When do you normally shake your head in disbelief?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschüttelt"
     }
   },
   {
@@ -7589,6 +7431,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wobei amüsierst du dich (AKK) am besten?",
       "en": "What do you enjoy most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "amüsiert"
     }
   },
   {
@@ -7615,6 +7461,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wofür strengst du dich (AKK) im Moment (DAT) besonders an?",
       "en": "What are you making a special effort for at the moment?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "angestrengt"
     }
   },
   {
@@ -7641,6 +7491,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wo befindet sich (AKK) dein Lieblingsplatz in deiner Stadt (DAT)?",
       "en": "Where is your favorite spot in your city located?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "befunden"
     }
   },
   {
@@ -7667,6 +7521,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Worum bemühst du dich (AKK) zurzeit am meisten?",
       "en": "What are you making the most effort for at the moment?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bemüht"
     }
   },
   {
@@ -7693,6 +7551,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Worüber beschwerst du dich (AKK) am häufigsten?",
       "en": "What do you complain about most often?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beschwert"
     }
   },
   {
@@ -7719,6 +7581,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Woran würdest du dich (AKK) gern ehrenamtlich beteiligen?",
       "en": "What would you like to get involved in as a volunteer?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beteiligt"
     }
   },
   {
@@ -7745,6 +7611,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) schon einmal auf einen Traumjob (AKK) beworben?",
       "en": "Have you ever applied for a dream job?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beworben"
     }
   },
   {
@@ -7771,6 +7641,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wofür, glaubst du, eignest du dich (AKK) besonders gut?",
       "en": "What do you think you are especially well suited for?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geeignet"
     }
   },
   {
@@ -7797,6 +7671,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie einigst du dich (AKK) normalerweise mit jemandem (DAT), wenn ihr unterschiedlicher Meinung seid?",
       "en": "How do you normally reach an agreement with someone when you disagree?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geeinigt"
     }
   },
   {
@@ -7823,6 +7701,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wozu hast du dich (AKK) in letzter Zeit (DAT) spontan entschlossen?",
       "en": "What did you recently decide to do spontaneously?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "entschlossen"
     }
   },
   {
@@ -7849,6 +7731,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was Außergewöhnliches hat sich (AKK) kürzlich in deiner Stadt (DAT) ereignet?",
       "en": "What extraordinary thing happened recently in your city?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ereignet"
     }
   },
   {
@@ -7875,6 +7761,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wo erholst du dich (AKK) am besten von einer stressigen Woche (DAT)?",
       "en": "Where do you best recover from a stressful week?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erholt"
     }
   },
   {
@@ -7901,6 +7791,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wonach erkundigst du dich (AKK) meistens, bevor du einen Kurs (AKK) buchst?",
       "en": "What do you usually inquire about before booking a course?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erkundigt"
     }
   },
   {
@@ -7927,6 +7821,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) schon einmal gewaltig geirrt?",
       "en": "Have you ever been seriously mistaken?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geirrt"
     }
   },
   {
@@ -7953,6 +7851,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wann hast du dich (AKK) zuletzt richtig gelangweilt?",
       "en": "When did you last get really bored?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelangweilt"
     }
   },
   {
@@ -7979,6 +7881,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Welche Anstrengung hat sich (AKK) für dich (AKK) im Leben (DAT) am meisten gelohnt?",
       "en": "Which effort has paid off the most for you in life?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelohnt"
     }
   },
   {
@@ -8005,6 +7911,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie näherst du dich (AKK) einem schwierigen Thema (DAT) in einem Gespräch (DAT)?",
       "en": "How do you approach a difficult topic in a conversation?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "genähert"
     }
   },
   {
@@ -8031,6 +7941,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie oft ziehst du dich (AKK) an einem normalen Tag (DAT) um?",
       "en": "How often do you change clothes on a normal day?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "umgezogen"
     }
   },
   {
@@ -8057,6 +7971,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Womit vergnügst du dich (AKK) an einem regnerischen Sonntag (DAT)?",
       "en": "What do you amuse yourself with on a rainy Sunday?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vergnügt"
     }
   },
   {
@@ -8083,6 +8001,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie würdest du dich (AKK) in einem Notfall (DAT) verhalten?",
       "en": "How would you behave in an emergency?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verhalten"
     }
   },
   {
@@ -8109,6 +8031,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du dich (AKK) schon einmal in einer fremden Stadt (DAT) verlaufen?",
       "en": "Have you ever gotten lost in an unfamiliar city?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verlaufen"
     }
   },
   {
@@ -8135,6 +8061,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Glaubst du an Liebe (AKK) auf den ersten Blick (AKK), oder braucht man Zeit (AKK), sich (AKK) zu verlieben?",
       "en": "Do you believe in love at first sight, or does it take time to fall in love?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verliebt"
     }
   },
   {
@@ -8161,6 +8091,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wobei würdest du dich (AKK) weigern mitzumachen, auch wenn alle anderen mitmachen?",
       "en": "What would you refuse to join in on, even if everyone else was doing it?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geweigert"
     }
   },
   {
@@ -8187,6 +8121,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Worüber hast du dich (AKK) zuletzt gewundert?",
       "en": "What were you surprised about recently?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewundert"
     }
   },
   {
@@ -8213,6 +8151,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Siezt du deine Lehrer (AKK) oder deinen Chef (AKK)?",
       "en": "Do you address your teachers or boss formally?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesiezt"
     }
   },
   {
@@ -8239,6 +8181,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Woher stammt deine Familie ursprünglich?",
       "en": "Where does your family originally come from?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gestammt"
     }
   },
   {
@@ -8265,6 +8211,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wo steckst du normalerweise deinen Hausschlüssel (AKK), wenn du unterwegs bist?",
       "en": "Where do you normally keep your house key when you're out?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesteckt"
     }
   },
   {
@@ -8291,6 +8241,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) würdest du tun, wenn du nur noch ein Jahr (AKK) zu leben hättest?",
       "en": "What would you do if you only had one year left to live?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "gestorben"
     }
   },
   {
@@ -8317,6 +8271,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du selbst einmal für bessere Arbeitsbedingungen (AKK) streiken?",
       "en": "Would you yourself go on strike for better working conditions?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gestreikt"
     }
   },
   {
@@ -8343,6 +8301,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie viel Zeit (AKK) verbringst du täglich damit, im Internet (DAT) zu surfen?",
       "en": "How much time do you spend surfing the internet every day?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesurft"
     }
   },
   {
@@ -8369,6 +8331,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie oft trainierst du pro Woche?",
       "en": "How often do you train per week?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "trainiert"
     }
   },
   {
@@ -8395,6 +8361,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Trocknest du deine Wäsche (AKK) lieber draußen oder im Trockner (DAT)?",
       "en": "Do you prefer drying your laundry outside or in a dryer?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "getrocknet"
     }
   },
   {
@@ -8421,32 +8391,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Drehst du dich (AKK) auf der Straße (DAT) um, wenn jemand deinen Namen (AKK) ruft?",
       "en": "Do you turn around on the street when someone calls your name?"
-    }
-  },
-  {
-    "german": "untersuchen",
-    "wordType": "verb",
-    "article": null,
-    "plural": null,
-    "english": "to examine / investigate",
-    "level": "B1",
-    "related": [
-      "die Untersuchung (examination)",
-      "prüfen (to check)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Der Arzt untersuchte ihn (AKK) gründlich.",
-        "en": "The doctor examined him thoroughly."
-      },
-      {
-        "de": "Die Polizei untersucht noch die Ursache (AKK) des Unfalls.",
-        "en": "The police are still investigating the cause of the accident."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wann wurdest du zuletzt ärztlich untersucht?",
-      "en": "When were you last medically examined?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "umgedreht"
     }
   },
   {
@@ -8473,6 +8421,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Welche Erinnerungen (AKK) verbindest du mit deiner Kindheit (DAT)?",
       "en": "What memories do you associate with your childhood?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verbunden"
     }
   },
   {
@@ -8499,6 +8451,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie vereinbarst du am liebsten einen Termin (AKK) mit Freunden (DAT)?",
       "en": "How do you most like to arrange a meeting with friends?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vereinbart"
     }
   },
   {
@@ -8525,6 +8481,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie könnte man Staus (AKK) in großen Städten (DAT) verhindern?",
       "en": "How could traffic jams in big cities be prevented?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verhindert"
     }
   },
   {
@@ -8551,6 +8511,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) versuchst du in deinem Alltag (DAT) zu vermeiden?",
       "en": "What do you try to avoid in your daily life?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vermieden"
     }
   },
   {
@@ -8577,6 +8541,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was ist die wichtigste Gelegenheit, die (AKK) du je verpasst hast?",
       "en": "What is the most important opportunity you have ever missed?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verpasst"
     }
   },
   {
@@ -8603,6 +8571,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) können wir tun, um unsere Flüsse (AKK) weniger zu verschmutzen?",
       "en": "What can we do to pollute our rivers less?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verschmutzt"
     }
   },
   {
@@ -8629,6 +8601,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Hast du schon einmal ein Versprechen (AKK) gebrochen?",
       "en": "Have you ever broken a promise?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "versprochen"
     }
   },
   {
@@ -8655,6 +8631,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wem (DAT) vertraust du am meisten in deinem Leben (DAT)?",
       "en": "Who do you trust the most in your life?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vertraut"
     }
   },
   {
@@ -8681,6 +8661,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Welche Materialien (AKK) verwendest du am häufigsten bei der Arbeit (DAT)?",
       "en": "Which materials do you use most often at work?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verwendet"
     }
   },
   {
@@ -8707,6 +8691,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du gern deinen Beruf (AKK) wechseln?",
       "en": "Would you like to change your profession?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewechselt"
     }
   },
   {
@@ -8733,6 +8721,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wirfst du gern Steine (AKK) ins Wasser (AKK), um sie (AKK) springen zu lassen?",
       "en": "Do you like throwing stones into the water to skip them?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geworfen"
     }
   },
   {
@@ -8759,6 +8751,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Winkst du Menschen (DAT) zu, die (AKK) du vom Zug (DAT) aus siehst?",
       "en": "Do you wave at people you see from the train?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewinkt"
     }
   },
   {
@@ -8785,6 +8781,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) würdest du dir (DAT) für die Zukunft (AKK) wünschen?",
       "en": "What would you wish for the future?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gewünscht"
     }
   },
   {
@@ -8811,6 +8811,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Würdest du für die Liebe (AKK) in eine andere Stadt (AKK) ziehen?",
       "en": "Would you move to another city for love?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gezogen"
     }
   },
   {
@@ -8837,6 +8841,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Um wie viel Uhr (AKK) macht dein Lieblingsladen normalerweise zu?",
       "en": "At what time does your favorite shop normally close?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zugemacht"
     }
   },
   {
@@ -8863,6 +8871,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Schaust du lieber zu, oder machst du selbst gern mit?",
       "en": "Do you prefer to watch, or do you like to join in yourself?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zugeschaut"
     }
   },
   {
@@ -8889,6 +8901,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) würdest du an deinem Alltag (DAT) gern ändern?",
       "en": "What would you like to change about your daily life?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geändert"
     }
   },
   {
@@ -8915,6 +8931,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wo übernachtest du am liebsten im Urlaub (DAT)?",
       "en": "Where do you most like to stay overnight on vacation?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "übernachtet"
     }
   },
   {
@@ -8941,6 +8961,10 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wurdest du schon einmal zu etwas (DAT) überredet, das (AKK) du später bereut hast?",
       "en": "Have you ever been talked into something you later regretted?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "überredet"
     }
   },
   {
@@ -9308,32 +9332,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "zuverlässig",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "reliable",
-    "level": "B1",
-    "related": [
-      "die Zuverlässigkeit (reliability)",
-      "pünktlich (punctual)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Er ist ein sehr zuverlässiger Kollege.",
-        "en": "He is a very reliable colleague."
-      },
-      {
-        "de": "Sie suchen eine zuverlässige Babysitterin (AKK) für ihre Kinder (AKK).",
-        "en": "They are looking for a reliable babysitter for their children."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Würdest du dich (AKK) selbst als zuverlässig bezeichnen?",
-      "en": "Would you describe yourself as reliable?"
-    }
-  },
-  {
     "german": "verantwortlich",
     "wordType": "adjective",
     "article": null,
@@ -9360,32 +9358,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "selbstständig",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "independent / self-employed",
-    "level": "B1",
-    "related": [
-      "die Selbstständigkeit (independence)",
-      "unabhängig (independent)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Seit drei Jahren (DAT) arbeitet er selbstständig als Fotograf.",
-        "en": "He has been working independently as a photographer for three years."
-      },
-      {
-        "de": "Die Kinder sollten lernen, selbstständig Entscheidungen (AKK) zu treffen.",
-        "en": "Children should learn to make decisions independently."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Könntest du dir (DAT) vorstellen, selbstständig zu arbeiten?",
-      "en": "Could you imagine working independently/self-employed?"
-    }
-  },
-  {
     "german": "flexibel",
     "wordType": "adjective",
     "article": null,
@@ -9409,32 +9381,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie flexibel bist du, wenn sich (AKK) Pläne kurzfristig ändern?",
       "en": "How flexible are you when plans change at short notice?"
-    }
-  },
-  {
-    "german": "kreativ",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "creative",
-    "level": "B1",
-    "related": [
-      "die Kreativität (creativity)",
-      "einfallsreich (resourceful)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Sie findet immer kreative Lösungen (AKK) für Probleme (AKK).",
-        "en": "She always finds creative solutions to problems."
-      },
-      {
-        "de": "Der Unterricht soll kreativer und abwechslungsreicher werden.",
-        "en": "The lessons are meant to become more creative and varied."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Bei welcher Aufgabe (DAT) fühlst du dich (AKK) besonders kreativ?",
-      "en": "With which task do you feel particularly creative?"
     }
   },
   {
@@ -9539,32 +9485,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) findest du sinnvoller: Geld (AKK) sparen oder Erfahrungen (AKK) sammeln?",
       "en": "What do you find more sensible: saving money or gathering experiences?"
-    }
-  },
-  {
-    "german": "nützlich",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "useful",
-    "level": "B1",
-    "related": [
-      "der Nutzen (benefit)",
-      "praktisch (practical)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Dieses Werkzeug ist im Haushalt (DAT) sehr nützlich.",
-        "en": "This tool is very useful around the house."
-      },
-      {
-        "de": "Die App ist nützlich, um Vokabeln (AKK) zu lernen.",
-        "en": "The app is useful for learning vocabulary."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welche App (AKK) findest du im Alltag (DAT) am nützlichsten?",
-      "en": "Which app do you find most useful in everyday life?"
     }
   },
   {
@@ -9721,32 +9641,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was ist das Verrückteste, das (AKK) du je getan hast?",
       "en": "What is the craziest thing you've ever done?"
-    }
-  },
-  {
-    "german": "spannend",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "exciting",
-    "level": "B1",
-    "related": [
-      "die Spannung (suspense/excitement)",
-      "interessant (interesting)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das Buch wird gegen Ende (AKK) immer spannender.",
-        "en": "The book gets more and more exciting towards the end."
-      },
-      {
-        "de": "Sie findet ihre neue Arbeit (AKK) sehr spannend.",
-        "en": "She finds her new job very exciting."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Was war das Spannendste, das (AKK) du in letzter Zeit (DAT) erlebt hast?",
-      "en": "What was the most exciting thing you've experienced recently?"
     }
   },
   {
@@ -10192,32 +10086,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "digital",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "digital",
-    "level": "B1",
-    "related": [
-      "die Digitalisierung (digitalization)",
-      "analog (analog)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Viele Behördengänge (AKK) kann man mittlerweile digital erledigen.",
-        "en": "Many administrative tasks can now be done digitally."
-      },
-      {
-        "de": "Der Unterricht fand während der Pandemie digital statt.",
-        "en": "The lessons took place digitally during the pandemic."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Was (AKK) erledigst du lieber digital statt auf Papier (DAT)?",
-      "en": "What do you prefer to do digitally rather than on paper?"
-    }
-  },
-  {
     "german": "elektronisch",
     "wordType": "adjective",
     "article": null,
@@ -10371,32 +10239,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Was (AKK) machst du, um dir (DAT) einen angenehmen Feierabend (AKK) zu gestalten?",
       "en": "What do you do to make your evening after work pleasant?"
-    }
-  },
-  {
-    "german": "anstrengend",
-    "wordType": "adjective",
-    "article": null,
-    "plural": null,
-    "english": "strenuous / exhausting",
-    "level": "B1",
-    "related": [
-      "sich anstrengen (to make an effort)",
-      "erschöpft (exhausted)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Der Umzug war körperlich sehr anstrengend.",
-        "en": "The move was physically very exhausting."
-      },
-      {
-        "de": "Lange Besprechungen (AKK) findet er besonders anstrengend.",
-        "en": "He finds long meetings particularly tiring."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welche Aufgabe (AKK) findest du bei der Arbeit (DAT) am anstrengendsten?",
-      "en": "Which task do you find most exhausting at work?"
     }
   },
   {
@@ -11415,60 +11257,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "die Technologie",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Technologien",
-    "english": "technology",
-    "level": "B1",
-    "related": [
-      "technisch (technical)",
-      "digital (digital)",
-      "die Entwicklung (development)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die moderne Technologie (AKK) verändert unser Leben (AKK).",
-        "en": "Modern technology changes our lives."
-      },
-      {
-        "de": "Sie studiert Technologie (AKK) an der Universität (DAT).",
-        "en": "She studies technology at the university."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie wird die Technologie (AKK) in der Zukunft (DAT) aussehen?",
-      "en": "What will technology look like in the future?"
-    }
-  },
-  {
-    "german": "die Technologie",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Technologien",
-    "english": "technology",
-    "level": "B1",
-    "related": [
-      "technisch (technical)",
-      "digital (digital)",
-      "die Entwicklung (development)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die moderne Technologie (AKK) verändert unser Leben (AKK).",
-        "en": "Modern technology changes our lives."
-      },
-      {
-        "de": "Sie studiert Technologie (AKK) an der Universität (DAT).",
-        "en": "She studies technology at the university."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie wird die Technologie (AKK) in der Zukunft (DAT) aussehen?",
-      "en": "What will technology look like in the future?"
-    }
-  },
-  {
     "german": "das Programm",
     "wordType": "noun",
     "article": "das",
@@ -11520,87 +11308,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Wie sicher ist deine Datenbank (NOM)?",
       "en": "How secure is your database?"
-    }
-  },
-  {
-    "german": "die Sicherheit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": null,
-    "english": "security/safety",
-    "level": "B1",
-    "related": [
-      "sicher (safe)",
-      "das Risiko (risk)",
-      "schützen (to protect)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Datensicherheit (AKK) ist sehr wichtig im Internet (DAT).",
-        "en": "Data security is very important on the internet."
-      },
-      {
-        "de": "Die Sicherheit (AKK) unserer Kunden (GEN) ist unsere Priorität (AKK).",
-        "en": "The security of our customers is our priority."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie schützt du deine Privatsphäre (AKK) im Internet (DAT)?",
-      "en": "How do you protect your privacy on the internet?"
-    }
-  },
-  {
-    "german": "die Kommunikation",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Kommunikationen",
-    "english": "communication",
-    "level": "B1",
-    "related": [
-      "kommunizieren (to communicate)",
-      "die Nachricht (message)",
-      "das Gespräch (conversation)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Gute Kommunikation (AKK) ist der Schlüssel (NOM) zum Erfolg (DAT).",
-        "en": "Good communication is the key to success."
-      },
-      {
-        "de": "Ohne Kommunikation (AKK) können Teams (NOM) nicht effektiv arbeiten.",
-        "en": "Without communication, teams cannot work effectively."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie wichtig ist nonverbale Kommunikation (NOM) für dich?",
-      "en": "How important is nonverbal communication for you?"
-    }
-  },
-  {
-    "german": "die Umwelt",
-    "wordType": "noun",
-    "article": "die",
-    "plural": null,
-    "english": "environment",
-    "level": "B1",
-    "related": [
-      "umweltfreundlich (environmentally friendly)",
-      "die Natur (nature)",
-      "nachhalt (sustainable)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Wir müssen die Umwelt (AKK) schützen.",
-        "en": "We must protect the environment."
-      },
-      {
-        "de": "Der Klimawandel (NOM) gefährdet die Umwelt (AKK).",
-        "en": "Climate change endangers the environment."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Was kannst du für die Umwelt (AKK) tun?",
-      "en": "What can you do for the environment?"
     }
   },
   {
@@ -11685,33 +11392,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "die Wirtschaft",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Wirtschaften",
-    "english": "economy/economics",
-    "level": "B1",
-    "related": [
-      "wirtschaftlich (economic)",
-      "das Geschäft (business)",
-      "der Handel (trade)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Die Wirtschaft (AKK) wächst dieses Jahr (DAT).",
-        "en": "The economy grows this year."
-      },
-      {
-        "de": "Sie studiert Wirtschaft (AKK) an der Universität (DAT).",
-        "en": "She studies economics at the university."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie geht es der Wirtschaft (DAT) in deinem Land (DAT)?",
-      "en": "How is the economy doing in your country?"
-    }
-  },
-  {
     "german": "das Kapital",
     "wordType": "noun",
     "article": "das",
@@ -11793,60 +11473,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "das Medikament",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Medikamente",
-    "english": "medicine/medication",
-    "level": "B1",
-    "related": [
-      "die Arznei (remedy)",
-      "nehmen (to take)",
-      "heilen (to cure)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Das Medikament (AKK) hilft gegen Kopfschmerzen (AKK).",
-        "en": "The medicine helps against headaches."
-      },
-      {
-        "de": "Der Arzt (NOM) verschreibt mir ein neues Medikament (AKK).",
-        "en": "The doctor prescribes me a new medicine."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Nimmst du regelmäßig Medikamente (AKK)?",
-      "en": "Do you take medications regularly?"
-    }
-  },
-  {
-    "german": "die Krankheit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Krankheiten",
-    "english": "illness/disease",
-    "level": "B1",
-    "related": [
-      "krank (sick)",
-      "das Leiden (suffering)",
-      "heilen (to cure)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Sie leidet unter einer seltenen Krankheit (DAT).",
-        "en": "She suffers from a rare illness."
-      },
-      {
-        "de": "Diese Krankheit (AKK) ist ansteckend.",
-        "en": "This illness is contagious."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Wie kann man sich vor Krankheiten (DAT) schützen?",
-      "en": "How can you protect yourself from illnesses?"
-    }
-  },
-  {
     "german": "die Symptom",
     "wordType": "noun",
     "article": "die",
@@ -11871,33 +11497,6 @@ const VOCAB_B1_EXTRA = [
     "practiceQuestion": {
       "de": "Welche Symptome (AKK) hast du jetzt?",
       "en": "What symptoms do you have now?"
-    }
-  },
-  {
-    "german": "die Musik",
-    "wordType": "noun",
-    "article": "die",
-    "plural": null,
-    "english": "music",
-    "level": "B1",
-    "related": [
-      "musikalisch (musical)",
-      "das Instrument (instrument)",
-      "komponieren (to compose)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Musik (AKK) ist eine universale Sprache (AKK).",
-        "en": "Music is a universal language."
-      },
-      {
-        "de": "Sie liebt Musik (AKK) von Mozart (DAT).",
-        "en": "She loves Mozart's music."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welche Art von Musik (DAT) magst du am liebsten?",
-      "en": "What kind of music do you like the most?"
     }
   },
   {
@@ -11928,33 +11527,6 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "die Literatur",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Literaturen",
-    "english": "literature",
-    "level": "B1",
-    "related": [
-      "das Buch (book)",
-      "der Autor (author)",
-      "lesen (to read)"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Sie studiert deutsche Literatur (AKK).",
-        "en": "She studies German literature."
-      },
-      {
-        "de": "Die Literatur (AKK) des 20. Jahrhunderts (GEN) ist faszinierend.",
-        "en": "The literature of the 20th century is fascinating."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Welches Buch (AKK) der deutschen Literatur (GEN) empfiehlst du mir?",
-      "en": "Which book of German literature do you recommend to me?"
-    }
-  },
-  {
     "german": "die Geschichte",
     "wordType": "noun",
     "article": "die",
@@ -11982,59 +11554,7 @@ const VOCAB_B1_EXTRA = [
     }
   },
   {
-    "german": "Unternehmen",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Unternehmen",
-    "english": "company",
-    "level": "B1",
-    "related": [
-      "der Betrieb",
-      "gründen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Unternehmen (AKK) für den Alltag.",
-        "en": "I need Unternehmen for everyday life."
-      },
-      {
-        "de": "Unternehmen hilft dem Menschen (DAT) im Alltag.",
-        "en": "Unternehmen helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Unternehmen (AKK) regelmäßig?",
-      "en": "Do you use Unternehmen regularly?"
-    }
-  },
-  {
-    "german": "Wirtschaft",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Wirtschaften",
-    "english": "economy",
-    "level": "B1",
-    "related": [
-      "der Markt",
-      "wachsen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Wirtschaft (AKK) für den Alltag.",
-        "en": "I need Wirtschaft for everyday life."
-      },
-      {
-        "de": "Wirtschaft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Wirtschaft helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Wirtschaft (AKK) regelmäßig?",
-      "en": "Do you use Wirtschaft regularly?"
-    }
-  },
-  {
-    "german": "Umsatz",
+    "german": "der Umsatz",
     "wordType": "noun",
     "article": "der",
     "plural": "die Umsätze",
@@ -12046,21 +11566,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Umsatz (AKK) für den Alltag.",
-        "en": "I need Umsatz for everyday life."
+        "de": "Der Umsatz (NOM) ist um zehn Prozent gestiegen.",
+        "en": "Turnover has risen by ten percent."
       },
       {
-        "de": "Umsatz hilft dem Menschen (DAT) im Alltag.",
-        "en": "Umsatz helps people in everyday life."
+        "de": "Im Dezember macht der Laden den größten Umsatz (AKK).",
+        "en": "The shop makes the biggest turnover in December."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Umsatz (AKK) regelmäßig?",
-      "en": "Do you use Umsatz regularly?"
+      "de": "Wie hoch war der Umsatz im letzten Quartal?",
+      "en": "How high was turnover in the last quarter?"
     }
   },
   {
-    "german": "Gewinn",
+    "german": "der Gewinn",
     "wordType": "noun",
     "article": "der",
     "plural": "die Gewinne",
@@ -12072,21 +11592,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gewinn (AKK) für den Alltag.",
-        "en": "I need Gewinn for everyday life."
+        "de": "Die Firma hat dieses Jahr einen hohen Gewinn (AKK) gemacht.",
+        "en": "The company made a high profit this year."
       },
       {
-        "de": "Gewinn hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gewinn helps people in everyday life."
+        "de": "Der Gewinn (NOM) wird unter den Mitarbeitern (DAT) geteilt.",
+        "en": "The profit is shared among the employees."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gewinn (AKK) regelmäßig?",
-      "en": "Do you use Gewinn regularly?"
+      "de": "Was macht das Unternehmen mit dem Gewinn?",
+      "en": "What does the company do with the profit?"
     }
   },
   {
-    "german": "Verlust",
+    "german": "der Verlust",
     "wordType": "noun",
     "article": "der",
     "plural": "die Verluste",
@@ -12098,21 +11618,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Verlust (AKK) für den Alltag.",
-        "en": "I need Verlust for everyday life."
+        "de": "Das Geschäft hat im ersten Jahr Verluste (AKK) gemacht.",
+        "en": "The business made losses in the first year."
       },
       {
-        "de": "Verlust hilft dem Menschen (DAT) im Alltag.",
-        "en": "Verlust helps people in everyday life."
+        "de": "Der Verlust (NOM) des Schlüssels war ärgerlich.",
+        "en": "Losing the key was annoying."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Verlust (AKK) regelmäßig?",
-      "en": "Do you use Verlust regularly?"
+      "de": "Wie kann die Firma die Verluste reduzieren?",
+      "en": "How can the company reduce its losses?"
     }
   },
   {
-    "german": "Investition",
+    "german": "die Investition",
     "wordType": "noun",
     "article": "die",
     "plural": "die Investitionen",
@@ -12124,47 +11644,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Investition (AKK) für den Alltag.",
-        "en": "I need Investition for everyday life."
+        "de": "Die Investition (NOM) in neue Maschinen hat sich gelohnt.",
+        "en": "The investment in new machines paid off."
       },
       {
-        "de": "Investition hilft dem Menschen (DAT) im Alltag.",
-        "en": "Investition helps people in everyday life."
+        "de": "Bildung ist eine Investition (NOM) in die Zukunft.",
+        "en": "Education is an investment in the future."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Investition (AKK) regelmäßig?",
-      "en": "Do you use Investition regularly?"
+      "de": "Ist eine Wohnung eine gute Investition?",
+      "en": "Is a flat a good investment?"
     }
   },
   {
-    "german": "Kunde",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Kunden",
-    "english": "client/customer",
-    "level": "B1",
-    "related": [
-      "der Vertrag",
-      "beraten"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Kunde (AKK) für den Alltag.",
-        "en": "I need Kunde for everyday life."
-      },
-      {
-        "de": "Kunde hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kunde helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Kunde (AKK) regelmäßig?",
-      "en": "Do you use Kunde regularly?"
-    }
-  },
-  {
-    "german": "Auftrag",
+    "german": "der Auftrag",
     "wordType": "noun",
     "article": "der",
     "plural": "die Aufträge",
@@ -12176,47 +11670,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Auftrag (AKK) für den Alltag.",
-        "en": "I need Auftrag for everyday life."
+        "de": "Die Firma hat einen großen Auftrag (AKK) aus China bekommen.",
+        "en": "The company has received a large order from China."
       },
       {
-        "de": "Auftrag hilft dem Menschen (DAT) im Alltag.",
-        "en": "Auftrag helps people in everyday life."
+        "de": "Ich habe den Auftrag (AKK), den Bericht zu schreiben.",
+        "en": "I've been given the task of writing the report."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Auftrag (AKK) regelmäßig?",
-      "en": "Do you use Auftrag regularly?"
+      "de": "Wer hat den Auftrag erteilt?",
+      "en": "Who placed the order?"
     }
   },
   {
-    "german": "Vertrag",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Verträge",
-    "english": "contract",
-    "level": "B1",
-    "related": [
-      "unterschreiben",
-      "die Firma"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Vertrag (AKK) für den Alltag.",
-        "en": "I need Vertrag for everyday life."
-      },
-      {
-        "de": "Vertrag hilft dem Menschen (DAT) im Alltag.",
-        "en": "Vertrag helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Vertrag (AKK) regelmäßig?",
-      "en": "Do you use Vertrag regularly?"
-    }
-  },
-  {
-    "german": "Verhandlung",
+    "german": "die Verhandlung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Verhandlungen",
@@ -12228,47 +11696,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Verhandlung (AKK) für den Alltag.",
-        "en": "I need Verhandlung for everyday life."
+        "de": "Die Verhandlungen (NOM) über die Löhne dauern noch an.",
+        "en": "The wage negotiations are still ongoing."
       },
       {
-        "de": "Verhandlung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Verhandlung helps people in everyday life."
+        "de": "Nach langer Verhandlung (DAT) haben wir uns geeinigt.",
+        "en": "After lengthy negotiation we reached an agreement."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Verhandlung (AKK) regelmäßig?",
-      "en": "Do you use Verhandlung regularly?"
+      "de": "Wie ist die Verhandlung gelaufen?",
+      "en": "How did the negotiation go?"
     }
   },
   {
-    "german": "Wettbewerb",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Wettbewerbe",
-    "english": "competition",
-    "level": "B1",
-    "related": [
-      "der Markt",
-      "gewinnen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Wettbewerb (AKK) für den Alltag.",
-        "en": "I need Wettbewerb for everyday life."
-      },
-      {
-        "de": "Wettbewerb hilft dem Menschen (DAT) im Alltag.",
-        "en": "Wettbewerb helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Wettbewerb (AKK) regelmäßig?",
-      "en": "Do you use Wettbewerb regularly?"
-    }
-  },
-  {
-    "german": "Marktforschung",
+    "german": "die Marktforschung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Marktforschungen",
@@ -12280,47 +11722,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Marktforschung (AKK) für den Alltag.",
-        "en": "I need Marktforschung for everyday life."
+        "de": "Die Marktforschung (NOM) zeigt, was die Kunden wollen.",
+        "en": "Market research shows what customers want."
       },
       {
-        "de": "Marktforschung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Marktforschung helps people in everyday life."
+        "de": "Sie arbeitet in der Marktforschung (DAT).",
+        "en": "She works in market research."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Marktforschung (AKK) regelmäßig?",
-      "en": "Do you use Marktforschung regularly?"
+      "de": "Warum ist Marktforschung wichtig?",
+      "en": "Why is market research important?"
     }
   },
   {
-    "german": "Lieferung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Lieferungen",
-    "english": "delivery",
-    "level": "B1",
-    "related": [
-      "bestellen",
-      "der Lieferant"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Lieferung (AKK) für den Alltag.",
-        "en": "I need Lieferung for everyday life."
-      },
-      {
-        "de": "Lieferung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Lieferung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Lieferung (AKK) regelmäßig?",
-      "en": "Do you use Lieferung regularly?"
-    }
-  },
-  {
-    "german": "Lieferant",
+    "german": "der Lieferant",
     "wordType": "noun",
     "article": "der",
     "plural": "die Lieferanten",
@@ -12332,47 +11748,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Lieferant (AKK) für den Alltag.",
-        "en": "I need Lieferant for everyday life."
+        "de": "Wir suchen einen neuen Lieferanten (AKK) für Papier.",
+        "en": "We're looking for a new paper supplier."
       },
       {
-        "de": "Lieferant hilft dem Menschen (DAT) im Alltag.",
-        "en": "Lieferant helps people in everyday life."
+        "de": "Der Lieferant (NOM) hat die Ware zu spät geliefert.",
+        "en": "The supplier delivered the goods too late."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Lieferant (AKK) regelmäßig?",
-      "en": "Do you use Lieferant regularly?"
+      "de": "Ist der Lieferant zuverlässig?",
+      "en": "Is the supplier reliable?"
     }
   },
   {
-    "german": "Rechnung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Rechnungen",
-    "english": "invoice",
-    "level": "B1",
-    "related": [
-      "bezahlen",
-      "der Auftrag"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Rechnung (AKK) für den Alltag.",
-        "en": "I need Rechnung for everyday life."
-      },
-      {
-        "de": "Rechnung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Rechnung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Rechnung (AKK) regelmäßig?",
-      "en": "Do you use Rechnung regularly?"
-    }
-  },
-  {
-    "german": "Steuer",
+    "german": "die Steuer",
     "wordType": "noun",
     "article": "die",
     "plural": "die Steuern",
@@ -12384,43 +11774,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Steuer (AKK) für den Alltag.",
-        "en": "I need Steuer for everyday life."
+        "de": "Jeder Bürger muss Steuern (AKK) zahlen.",
+        "en": "Every citizen has to pay taxes."
       },
       {
-        "de": "Steuer hilft dem Menschen (DAT) im Alltag.",
-        "en": "Steuer helps people in everyday life."
+        "de": "Die Steuer (NOM) auf Lebensmittel ist niedriger.",
+        "en": "The tax on food is lower."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Steuer (AKK) regelmäßig?",
-      "en": "Do you use Steuer regularly?"
-    }
-  },
-  {
-    "german": "Arbeitslosigkeit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Arbeitslosigkeiten",
-    "english": "unemployment",
-    "level": "B1",
-    "related": [
-      "die Arbeit",
-      "die Wirtschaft"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Arbeitslosigkeit (AKK) für den Alltag.",
-        "en": "I need Arbeitslosigkeit for everyday life."
-      },
-      {
-        "de": "Arbeitslosigkeit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Arbeitslosigkeit helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Arbeitslosigkeit (AKK) regelmäßig?",
-      "en": "Do you use Arbeitslosigkeit regularly?"
+      "de": "Machst du deine Steuererklärung selbst?",
+      "en": "Do you do your own tax return?"
     }
   },
   {
@@ -12436,17 +11800,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte gründen heute üben (AKK).",
-        "en": "I would like to practise gründen today."
+        "de": "Sie hat 2020 ein eigenes Unternehmen (AKK) gegründet.",
+        "en": "She founded her own company in 2020."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Die Stadt wurde im 12. Jahrhundert gegründet.",
+        "en": "The town was founded in the 12th century."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du gründen heute (AKK) erklären?",
-      "en": "Can you explain gründen today?"
+      "de": "Möchtest du einmal eine Firma gründen?",
+      "en": "Would you like to start a company one day?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gegründet"
     }
   },
   {
@@ -12462,17 +11830,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte investieren heute üben (AKK).",
-        "en": "I would like to practise investieren today."
+        "de": "Die Firma investiert viel Geld (AKK) in neue Technik (AKK).",
+        "en": "The company is investing a lot of money in new technology."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Ich investiere meine Zeit (AKK) lieber in meine Familie (AKK).",
+        "en": "I prefer to invest my time in my family."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du investieren heute (AKK) erklären?",
-      "en": "Can you explain investieren today?"
+      "de": "Wo würdest du dein Geld investieren?",
+      "en": "Where would you invest your money?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "investiert"
     }
   },
   {
@@ -12488,21 +11860,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders wirtschaftlich (NOM).",
-        "en": "That is particularly wirtschaftlich."
+        "de": "Das Land hat wirtschaftliche Probleme (AKK).",
+        "en": "The country has economic problems."
       },
       {
-        "de": "Viele Menschen finden diese Idee wirtschaftlich (AKK).",
-        "en": "Many people find this idea wirtschaftlich."
+        "de": "Ein kleines Auto ist wirtschaftlicher als ein großes.",
+        "en": "A small car is more economical than a big one."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das wirtschaftlich (NOM)?",
-      "en": "Do you find that wirtschaftlich?"
+      "de": "Wie ist die wirtschaftliche Lage in deinem Land?",
+      "en": "What is the economic situation like in your country?"
     }
   },
   {
-    "german": "Klimawandel",
+    "german": "der Klimawandel",
     "wordType": "noun",
     "article": "der",
     "plural": "die Klimawandel",
@@ -12514,21 +11886,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Klimawandel (AKK) für den Alltag.",
-        "en": "I need Klimawandel for everyday life."
+        "de": "Der Klimawandel (NOM) ist ein globales Problem.",
+        "en": "Climate change is a global problem."
       },
       {
-        "de": "Klimawandel hilft dem Menschen (DAT) im Alltag.",
-        "en": "Klimawandel helps people in everyday life."
+        "de": "Wir müssen etwas gegen den Klimawandel (AKK) tun.",
+        "en": "We have to do something about climate change."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Klimawandel (AKK) regelmäßig?",
-      "en": "Do you use Klimawandel regularly?"
+      "de": "Was tust du gegen den Klimawandel?",
+      "en": "What do you do to fight climate change?"
     }
   },
   {
-    "german": "Umweltverschmutzung",
+    "german": "die Umweltverschmutzung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Umweltverschmutzungen",
@@ -12540,21 +11912,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Umweltverschmutzung (AKK) für den Alltag.",
-        "en": "I need Umweltverschmutzung for everyday life."
+        "de": "Die Umweltverschmutzung (NOM) in den Großstädten nimmt zu.",
+        "en": "Environmental pollution in big cities is increasing."
       },
       {
-        "de": "Umweltverschmutzung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Umweltverschmutzung helps people in everyday life."
+        "de": "Plastik ist eine Hauptursache der Umweltverschmutzung (GEN).",
+        "en": "Plastic is a main cause of environmental pollution."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Umweltverschmutzung (AKK) regelmäßig?",
-      "en": "Do you use Umweltverschmutzung regularly?"
+      "de": "Wie kann man die Umweltverschmutzung reduzieren?",
+      "en": "How can environmental pollution be reduced?"
     }
   },
   {
-    "german": "Treibhauseffekt",
+    "german": "der Treibhauseffekt",
     "wordType": "noun",
     "article": "der",
     "plural": "die Treibhauseffekte",
@@ -12566,21 +11938,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Treibhauseffekt (AKK) für den Alltag.",
-        "en": "I need Treibhauseffekt for everyday life."
+        "de": "Der Treibhauseffekt (NOM) führt zur Erderwärmung.",
+        "en": "The greenhouse effect leads to global warming."
       },
       {
-        "de": "Treibhauseffekt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Treibhauseffekt helps people in everyday life."
+        "de": "CO2 verstärkt den Treibhauseffekt (AKK).",
+        "en": "CO2 intensifies the greenhouse effect."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Treibhauseffekt (AKK) regelmäßig?",
-      "en": "Do you use Treibhauseffekt regularly?"
+      "de": "Kannst du den Treibhauseffekt erklären?",
+      "en": "Can you explain the greenhouse effect?"
     }
   },
   {
-    "german": "Erderwärmung",
+    "german": "die Erderwärmung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Erderwärmungen",
@@ -12592,47 +11964,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Erderwärmung (AKK) für den Alltag.",
-        "en": "I need Erderwärmung for everyday life."
+        "de": "Die Erderwärmung (NOM) lässt das Eis schmelzen.",
+        "en": "Global warming is making the ice melt."
       },
       {
-        "de": "Erderwärmung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Erderwärmung helps people in everyday life."
+        "de": "Wissenschaftler warnen vor der Erderwärmung (DAT).",
+        "en": "Scientists warn about global warming."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Erderwärmung (AKK) regelmäßig?",
-      "en": "Do you use Erderwärmung regularly?"
+      "de": "Welche Folgen hat die Erderwärmung?",
+      "en": "What are the consequences of global warming?"
     }
   },
   {
-    "german": "Nachhaltigkeit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Nachhaltigkeiten",
-    "english": "sustainability",
-    "level": "B1",
-    "related": [
-      "umweltfreundlich",
-      "schützen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Nachhaltigkeit (AKK) für den Alltag.",
-        "en": "I need Nachhaltigkeit for everyday life."
-      },
-      {
-        "de": "Nachhaltigkeit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Nachhaltigkeit helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Nachhaltigkeit (AKK) regelmäßig?",
-      "en": "Do you use Nachhaltigkeit regularly?"
-    }
-  },
-  {
-    "german": "erneuerbare Energie",
+    "german": "die erneuerbare Energie",
     "wordType": "noun",
     "article": "die",
     "plural": "die erneuerbaren Energien",
@@ -12644,21 +11990,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche erneuerbare Energie (AKK) für den Alltag.",
-        "en": "I need erneuerbare Energie for everyday life."
+        "de": "Deutschland setzt immer mehr auf erneuerbare Energien (AKK).",
+        "en": "Germany is increasingly relying on renewable energy."
       },
       {
-        "de": "erneuerbare Energie hilft dem Menschen (DAT) im Alltag.",
-        "en": "erneuerbare Energie helps people in everyday life."
+        "de": "Wind und Sonne sind erneuerbare Energien.",
+        "en": "Wind and sun are renewable energies."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du erneuerbare Energie (AKK) regelmäßig?",
-      "en": "Do you use erneuerbare Energie regularly?"
+      "de": "Welche erneuerbare Energie ist in deinem Land wichtig?",
+      "en": "Which renewable energy is important in your country?"
     }
   },
   {
-    "german": "Sonnenenergie",
+    "german": "die Sonnenenergie",
     "wordType": "noun",
     "article": "die",
     "plural": "die Sonnenenergien",
@@ -12670,21 +12016,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Sonnenenergie (AKK) für den Alltag.",
-        "en": "I need Sonnenenergie for everyday life."
+        "de": "Auf unserem Dach (DAT) produzieren wir Sonnenenergie.",
+        "en": "We produce solar energy on our roof."
       },
       {
-        "de": "Sonnenenergie hilft dem Menschen (DAT) im Alltag.",
-        "en": "Sonnenenergie helps people in everyday life."
+        "de": "Die Sonnenenergie (NOM) wird immer günstiger.",
+        "en": "Solar energy is getting cheaper and cheaper."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Sonnenenergie (AKK) regelmäßig?",
-      "en": "Do you use Sonnenenergie regularly?"
+      "de": "Nutzt du Sonnenenergie?",
+      "en": "Do you use solar energy?"
     }
   },
   {
-    "german": "Wasserverschwendung",
+    "german": "die Wasserverschwendung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Wasserverschwendungen",
@@ -12696,47 +12042,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Wasserverschwendung (AKK) für den Alltag.",
-        "en": "I need Wasserverschwendung for everyday life."
+        "de": "Lange Duschen sind Wasserverschwendung.",
+        "en": "Long showers are a waste of water."
       },
       {
-        "de": "Wasserverschwendung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Wasserverschwendung helps people in everyday life."
+        "de": "Wir sollten die Wasserverschwendung (AKK) im Haushalt reduzieren.",
+        "en": "We should reduce water waste in the household."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Wasserverschwendung (AKK) regelmäßig?",
-      "en": "Do you use Wasserverschwendung regularly?"
+      "de": "Wie kann man Wasserverschwendung vermeiden?",
+      "en": "How can you avoid wasting water?"
     }
   },
   {
-    "german": "Mülltrennung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Mülltrennungen",
-    "english": "waste separation",
-    "level": "B1",
-    "related": [
-      "recyceln",
-      "der Abfall"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Mülltrennung (AKK) für den Alltag.",
-        "en": "I need Mülltrennung for everyday life."
-      },
-      {
-        "de": "Mülltrennung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Mülltrennung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Mülltrennung (AKK) regelmäßig?",
-      "en": "Do you use Mülltrennung regularly?"
-    }
-  },
-  {
-    "german": "Recycling",
+    "german": "das Recycling",
     "wordType": "noun",
     "article": "das",
     "plural": "die Recyclings",
@@ -12748,21 +12068,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Recycling (AKK) für den Alltag.",
-        "en": "I need Recycling for everyday life."
+        "de": "Durch Recycling (AKK) spart man Rohstoffe.",
+        "en": "Recycling saves raw materials."
       },
       {
-        "de": "Recycling hilft dem Menschen (DAT) im Alltag.",
-        "en": "Recycling helps people in everyday life."
+        "de": "Das Recycling (NOM) von Plastik ist schwierig.",
+        "en": "Recycling plastic is difficult."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Recycling (AKK) regelmäßig?",
-      "en": "Do you use Recycling regularly?"
+      "de": "Was weißt du über Recycling?",
+      "en": "What do you know about recycling?"
     }
   },
   {
-    "german": "Naturschutz",
+    "german": "der Naturschutz",
     "wordType": "noun",
     "article": "der",
     "plural": "die Naturschutze",
@@ -12774,21 +12094,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Naturschutz (AKK) für den Alltag.",
-        "en": "I need Naturschutz for everyday life."
+        "de": "Der Naturschutz (NOM) ist mir sehr wichtig.",
+        "en": "Nature conservation is very important to me."
       },
       {
-        "de": "Naturschutz hilft dem Menschen (DAT) im Alltag.",
-        "en": "Naturschutz helps people in everyday life."
+        "de": "Dieses Gebiet steht unter Naturschutz (DAT).",
+        "en": "This area is a nature reserve."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Naturschutz (AKK) regelmäßig?",
-      "en": "Do you use Naturschutz regularly?"
+      "de": "Engagierst du dich für den Naturschutz?",
+      "en": "Are you involved in nature conservation?"
     }
   },
   {
-    "german": "Artenvielfalt",
+    "german": "die Artenvielfalt",
     "wordType": "noun",
     "article": "die",
     "plural": "die Artenvielfalten",
@@ -12800,21 +12120,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Artenvielfalt (AKK) für den Alltag.",
-        "en": "I need Artenvielfalt for everyday life."
+        "de": "Die Artenvielfalt (NOM) im Regenwald ist enorm.",
+        "en": "The biodiversity in the rainforest is enormous."
       },
       {
-        "de": "Artenvielfalt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Artenvielfalt helps people in everyday life."
+        "de": "Pestizide bedrohen die Artenvielfalt (AKK).",
+        "en": "Pesticides threaten biodiversity."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Artenvielfalt (AKK) regelmäßig?",
-      "en": "Do you use Artenvielfalt regularly?"
+      "de": "Wie können wir die Artenvielfalt schützen?",
+      "en": "How can we protect biodiversity?"
     }
   },
   {
-    "german": "Lebensraum",
+    "german": "der Lebensraum",
     "wordType": "noun",
     "article": "der",
     "plural": "die Lebensräume",
@@ -12826,21 +12146,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Lebensraum (AKK) für den Alltag.",
-        "en": "I need Lebensraum for everyday life."
+        "de": "Viele Tiere verlieren ihren Lebensraum (AKK).",
+        "en": "Many animals are losing their habitat."
       },
       {
-        "de": "Lebensraum hilft dem Menschen (DAT) im Alltag.",
-        "en": "Lebensraum helps people in everyday life."
+        "de": "Der Wald ist ein wichtiger Lebensraum (NOM) für Vögel.",
+        "en": "The forest is an important habitat for birds."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Lebensraum (AKK) regelmäßig?",
-      "en": "Do you use Lebensraum regularly?"
+      "de": "Was bedroht den Lebensraum der Tiere?",
+      "en": "What threatens the animals' habitat?"
     }
   },
   {
-    "german": "Ökosystem",
+    "german": "das Ökosystem",
     "wordType": "noun",
     "article": "das",
     "plural": "die Ökosysteme",
@@ -12852,21 +12172,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Ökosystem (AKK) für den Alltag.",
-        "en": "I need Ökosystem for everyday life."
+        "de": "Das Ökosystem (NOM) im Meer ist in Gefahr.",
+        "en": "The marine ecosystem is in danger."
       },
       {
-        "de": "Ökosystem hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ökosystem helps people in everyday life."
+        "de": "Jede Pflanze spielt im Ökosystem (DAT) eine Rolle.",
+        "en": "Every plant plays a role in the ecosystem."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Ökosystem (AKK) regelmäßig?",
-      "en": "Do you use Ökosystem regularly?"
+      "de": "Warum ist das Ökosystem so empfindlich?",
+      "en": "Why is the ecosystem so fragile?"
     }
   },
   {
-    "german": "Dürre",
+    "german": "die Dürre",
     "wordType": "noun",
     "article": "die",
     "plural": "die Dürren",
@@ -12878,21 +12198,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Dürre (AKK) für den Alltag.",
-        "en": "I need Dürre for everyday life."
+        "de": "Wegen der Dürre (GEN) gibt es dieses Jahr wenig Getreide.",
+        "en": "Because of the drought there is little grain this year."
       },
       {
-        "de": "Dürre hilft dem Menschen (DAT) im Alltag.",
-        "en": "Dürre helps people in everyday life."
+        "de": "Die Dürre (NOM) dauert schon drei Monate.",
+        "en": "The drought has lasted three months."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Dürre (AKK) regelmäßig?",
-      "en": "Do you use Dürre regularly?"
+      "de": "Welche Folgen hat eine Dürre?",
+      "en": "What are the consequences of a drought?"
     }
   },
   {
-    "german": "Überschwemmung",
+    "german": "die Überschwemmung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Überschwemmungen",
@@ -12904,17 +12224,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Überschwemmung (AKK) für den Alltag.",
-        "en": "I need Überschwemmung for everyday life."
+        "de": "Nach dem Regen gab es eine Überschwemmung (AKK).",
+        "en": "After the rain there was a flood."
       },
       {
-        "de": "Überschwemmung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Überschwemmung helps people in everyday life."
+        "de": "Die Überschwemmung (NOM) hat viele Häuser zerstört.",
+        "en": "The flood destroyed many houses."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Überschwemmung (AKK) regelmäßig?",
-      "en": "Do you use Überschwemmung regularly?"
+      "de": "Gab es in deiner Region schon Überschwemmungen?",
+      "en": "Have there been floods in your region?"
     }
   },
   {
@@ -12930,17 +12250,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte reduzieren heute üben (AKK).",
-        "en": "I would like to practise reduzieren today."
+        "de": "Wir müssen den Energieverbrauch (AKK) reduzieren.",
+        "en": "We have to reduce energy consumption."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Im Sommerschlussverkauf sind die Preise stark reduziert.",
+        "en": "Prices are heavily reduced in the summer sale."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du reduzieren heute (AKK) erklären?",
-      "en": "Can you explain reduzieren today?"
+      "de": "Wie kann man Plastikmüll reduzieren?",
+      "en": "How can plastic waste be reduced?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "reduziert"
     }
   },
   {
@@ -12956,17 +12280,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte wiederverwenden heute üben (AKK).",
-        "en": "I would like to practise wiederverwenden today."
+        "de": "Glasflaschen kann man viele Male wiederverwenden.",
+        "en": "Glass bottles can be reused many times."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Ich verwende alte Gläser (AKK) für Marmelade (AKK) wieder.",
+        "en": "I reuse old jars for jam."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du wiederverwenden heute (AKK) erklären?",
-      "en": "Can you explain wiederverwenden today?"
+      "de": "Was verwendest du zu Hause wieder?",
+      "en": "What do you reuse at home?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "wiederverwendet"
     }
   },
   {
@@ -12982,17 +12310,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders umweltfreundlich (NOM).",
-        "en": "That is particularly umweltfreundlich."
+        "de": "Das Fahrrad ist ein umweltfreundliches Verkehrsmittel.",
+        "en": "The bicycle is an environmentally friendly means of transport."
       },
       {
-        "de": "Viele Menschen finden diese Idee umweltfreundlich (AKK).",
-        "en": "Many people find this idea umweltfreundlich."
+        "de": "Wir kaufen nur umweltfreundliche Putzmittel (AKK).",
+        "en": "We only buy environmentally friendly cleaning products."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das umweltfreundlich (NOM)?",
-      "en": "Do you find that umweltfreundlich?"
+      "de": "Wie lebst du umweltfreundlich?",
+      "en": "How do you live in an environmentally friendly way?"
     }
   },
   {
@@ -13008,21 +12336,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders bedroht (NOM).",
-        "en": "That is particularly bedroht."
+        "de": "Der Eisbär ist vom Aussterben (DAT) bedroht.",
+        "en": "The polar bear is threatened with extinction."
       },
       {
-        "de": "Viele Menschen finden diese Idee bedroht (AKK).",
-        "en": "Many people find this idea bedroht."
+        "de": "Viele bedrohte Tierarten leben im Regenwald (DAT).",
+        "en": "Many endangered species live in the rainforest."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das bedroht (NOM)?",
-      "en": "Do you find that bedroht?"
+      "de": "Welche Tiere sind in deinem Land bedroht?",
+      "en": "Which animals are endangered in your country?"
     }
   },
   {
-    "german": "Regierung",
+    "german": "die Regierung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Regierungen",
@@ -13034,21 +12362,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Regierung (AKK) für den Alltag.",
-        "en": "I need Regierung for everyday life."
+        "de": "Die Regierung (NOM) plant neue Gesetze.",
+        "en": "The government is planning new laws."
       },
       {
-        "de": "Regierung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Regierung helps people in everyday life."
+        "de": "Viele Menschen kritisieren die Regierung (AKK).",
+        "en": "Many people criticise the government."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Regierung (AKK) regelmäßig?",
-      "en": "Do you use Regierung regularly?"
+      "de": "Was denkst du über die Regierung?",
+      "en": "What do you think of the government?"
     }
   },
   {
-    "german": "Parlament",
+    "german": "das Parlament",
     "wordType": "noun",
     "article": "das",
     "plural": "die Parlamente",
@@ -13060,21 +12388,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Parlament (AKK) für den Alltag.",
-        "en": "I need Parlament for everyday life."
+        "de": "Das Parlament (NOM) stimmt heute über das Gesetz ab.",
+        "en": "Parliament votes on the law today."
       },
       {
-        "de": "Parlament hilft dem Menschen (DAT) im Alltag.",
-        "en": "Parlament helps people in everyday life."
+        "de": "Im Parlament (DAT) sitzen Abgeordnete von sechs Parteien.",
+        "en": "Members of six parties sit in parliament."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Parlament (AKK) regelmäßig?",
-      "en": "Do you use Parlament regularly?"
+      "de": "Wie viele Parteien gibt es im Parlament?",
+      "en": "How many parties are there in parliament?"
     }
   },
   {
-    "german": "Wahl",
+    "german": "die Wahl",
     "wordType": "noun",
     "article": "die",
     "plural": "die Wahlen",
@@ -13086,21 +12414,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Wahl (AKK) für den Alltag.",
-        "en": "I need Wahl for everyday life."
+        "de": "Die nächste Wahl (NOM) ist im September.",
+        "en": "The next election is in September."
       },
       {
-        "de": "Wahl hilft dem Menschen (DAT) im Alltag.",
-        "en": "Wahl helps people in everyday life."
+        "de": "Ich gehe am Sonntag zur Wahl (DAT).",
+        "en": "I'm going to vote on Sunday."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Wahl (AKK) regelmäßig?",
-      "en": "Do you use Wahl regularly?"
+      "de": "Darfst du bei der Wahl abstimmen?",
+      "en": "Are you allowed to vote in the election?"
     }
   },
   {
-    "german": "Partei",
+    "german": "die Partei",
     "wordType": "noun",
     "article": "die",
     "plural": "die Parteien",
@@ -13112,21 +12440,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Partei (AKK) für den Alltag.",
-        "en": "I need Partei for everyday life."
+        "de": "Welche Partei (AKK) wählst du?",
+        "en": "Which party are you voting for?"
       },
       {
-        "de": "Partei hilft dem Menschen (DAT) im Alltag.",
-        "en": "Partei helps people in everyday life."
+        "de": "Die Partei (NOM) hat viele junge Mitglieder.",
+        "en": "The party has many young members."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Partei (AKK) regelmäßig?",
-      "en": "Do you use Partei regularly?"
+      "de": "Bist du Mitglied in einer Partei?",
+      "en": "Are you a member of a party?"
     }
   },
   {
-    "german": "Politiker",
+    "german": "der Politiker",
     "wordType": "noun",
     "article": "der",
     "plural": "die Politiker",
@@ -13138,21 +12466,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Politiker (AKK) für den Alltag.",
-        "en": "I need Politiker for everyday life."
+        "de": "Der Politiker (NOM) beantwortet Fragen der Bürger (GEN).",
+        "en": "The politician answers citizens' questions."
       },
       {
-        "de": "Politiker hilft dem Menschen (DAT) im Alltag.",
-        "en": "Politiker helps people in everyday life."
+        "de": "Viele Menschen vertrauen den Politikern (DAT) nicht.",
+        "en": "Many people don't trust politicians."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Politiker (AKK) regelmäßig?",
-      "en": "Do you use Politiker regularly?"
+      "de": "Welchen Politiker findest du gut?",
+      "en": "Which politician do you like?"
     }
   },
   {
-    "german": "Bürger",
+    "german": "der Bürger",
     "wordType": "noun",
     "article": "der",
     "plural": "die Bürger",
@@ -13164,21 +12492,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Bürger (AKK) für den Alltag.",
-        "en": "I need Bürger for everyday life."
+        "de": "Die Bürger (NOM) der Stadt protestieren gegen den Lärm.",
+        "en": "The town's citizens are protesting against the noise."
       },
       {
-        "de": "Bürger hilft dem Menschen (DAT) im Alltag.",
-        "en": "Bürger helps people in everyday life."
+        "de": "Die Stadt informiert die Bürger (AKK) über die Baustelle (AKK).",
+        "en": "The town informs citizens about the building site."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Bürger (AKK) regelmäßig?",
-      "en": "Do you use Bürger regularly?"
+      "de": "Welche Rechte haben die Bürger?",
+      "en": "What rights do the citizens have?"
     }
   },
   {
-    "german": "Bürgerin",
+    "german": "die Bürgerin",
     "wordType": "noun",
     "article": "die",
     "plural": "die Bürgerinnen",
@@ -13190,21 +12518,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Bürgerin (AKK) für den Alltag.",
-        "en": "I need Bürgerin for everyday life."
+        "de": "Jede Bürgerin (NOM) darf ihre Meinung sagen.",
+        "en": "Every citizen may express her opinion."
       },
       {
-        "de": "Bürgerin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Bürgerin helps people in everyday life."
+        "de": "Die Bürgermeisterin spricht mit einer Bürgerin (DAT).",
+        "en": "The mayor talks to a citizen."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Bürgerin (AKK) regelmäßig?",
-      "en": "Do you use Bürgerin regularly?"
+      "de": "Ist sie Bürgerin dieser Stadt?",
+      "en": "Is she a citizen of this town?"
     }
   },
   {
-    "german": "Gesetz",
+    "german": "das Gesetz",
     "wordType": "noun",
     "article": "das",
     "plural": "die Gesetze",
@@ -13216,21 +12544,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gesetz (AKK) für den Alltag.",
-        "en": "I need Gesetz for everyday life."
+        "de": "Das neue Gesetz (NOM) tritt im Januar in Kraft.",
+        "en": "The new law comes into force in January."
       },
       {
-        "de": "Gesetz hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gesetz helps people in everyday life."
+        "de": "Jeder muss sich an das Gesetz (AKK) halten.",
+        "en": "Everyone has to obey the law."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gesetz (AKK) regelmäßig?",
-      "en": "Do you use Gesetz regularly?"
+      "de": "Welches Gesetz findest du wichtig?",
+      "en": "Which law do you consider important?"
     }
   },
   {
-    "german": "Abgeordnete",
+    "german": "der Abgeordnete",
     "wordType": "noun",
     "article": "der",
     "plural": "die Abgeordneten",
@@ -13242,21 +12570,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Abgeordnete (AKK) für den Alltag.",
-        "en": "I need Abgeordnete for everyday life."
+        "de": "Der Abgeordnete (NOM) spricht im Parlament.",
+        "en": "The member of parliament speaks in parliament."
       },
       {
-        "de": "Abgeordnete hilft dem Menschen (DAT) im Alltag.",
-        "en": "Abgeordnete helps people in everyday life."
+        "de": "Ich schreibe dem Abgeordneten (DAT) einen Brief.",
+        "en": "I'm writing a letter to the MP."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Abgeordnete (AKK) regelmäßig?",
-      "en": "Do you use Abgeordnete regularly?"
+      "de": "Wer ist der Abgeordnete für deinen Wahlkreis?",
+      "en": "Who is the MP for your constituency?"
     }
   },
   {
-    "german": "Demokratie",
+    "german": "die Demokratie",
     "wordType": "noun",
     "article": "die",
     "plural": "die Demokratien",
@@ -13268,21 +12596,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Demokratie (AKK) für den Alltag.",
-        "en": "I need Demokratie for everyday life."
+        "de": "In einer Demokratie (DAT) wählen die Bürger die Regierung.",
+        "en": "In a democracy the citizens elect the government."
       },
       {
-        "de": "Demokratie hilft dem Menschen (DAT) im Alltag.",
-        "en": "Demokratie helps people in everyday life."
+        "de": "Die Demokratie (NOM) braucht aktive Bürger.",
+        "en": "Democracy needs active citizens."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Demokratie (AKK) regelmäßig?",
-      "en": "Do you use Demokratie regularly?"
+      "de": "Was ist für dich das Wichtigste an der Demokratie?",
+      "en": "What is most important to you about democracy?"
     }
   },
   {
-    "german": "Meinungsfreiheit",
+    "german": "die Meinungsfreiheit",
     "wordType": "noun",
     "article": "die",
     "plural": "die Meinungsfreiheiten",
@@ -13294,47 +12622,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Meinungsfreiheit (AKK) für den Alltag.",
-        "en": "I need Meinungsfreiheit for everyday life."
+        "de": "Meinungsfreiheit ist ein Grundrecht.",
+        "en": "Freedom of speech is a fundamental right."
       },
       {
-        "de": "Meinungsfreiheit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Meinungsfreiheit helps people in everyday life."
+        "de": "Die Verfassung schützt die Meinungsfreiheit (AKK).",
+        "en": "The constitution protects freedom of speech."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Meinungsfreiheit (AKK) regelmäßig?",
-      "en": "Do you use Meinungsfreiheit regularly?"
+      "de": "Gibt es Grenzen der Meinungsfreiheit?",
+      "en": "Are there limits to freedom of speech?"
     }
   },
   {
-    "german": "Mehrheit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Mehrheiten",
-    "english": "majority",
-    "level": "B1",
-    "related": [
-      "abstimmen",
-      "die Wahl"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Mehrheit (AKK) für den Alltag.",
-        "en": "I need Mehrheit for everyday life."
-      },
-      {
-        "de": "Mehrheit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Mehrheit helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Mehrheit (AKK) regelmäßig?",
-      "en": "Do you use Mehrheit regularly?"
-    }
-  },
-  {
-    "german": "Opposition",
+    "german": "die Opposition",
     "wordType": "noun",
     "article": "die",
     "plural": "die Oppositionen",
@@ -13346,21 +12648,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Opposition (AKK) für den Alltag.",
-        "en": "I need Opposition for everyday life."
+        "de": "Die Opposition (NOM) kritisiert den Plan der Regierung.",
+        "en": "The opposition criticises the government's plan."
       },
       {
-        "de": "Opposition hilft dem Menschen (DAT) im Alltag.",
-        "en": "Opposition helps people in everyday life."
+        "de": "Die Partei ist seit vier Jahren in der Opposition (DAT).",
+        "en": "The party has been in opposition for four years."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Opposition (AKK) regelmäßig?",
-      "en": "Do you use Opposition regularly?"
+      "de": "Welche Rolle hat die Opposition?",
+      "en": "What role does the opposition have?"
     }
   },
   {
-    "german": "Ministerium",
+    "german": "das Ministerium",
     "wordType": "noun",
     "article": "das",
     "plural": "die Ministerien",
@@ -13372,21 +12674,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Ministerium (AKK) für den Alltag.",
-        "en": "I need Ministerium for everyday life."
+        "de": "Das Ministerium (NOM) hat neue Regeln veröffentlicht.",
+        "en": "The ministry has published new rules."
       },
       {
-        "de": "Ministerium hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ministerium helps people in everyday life."
+        "de": "Sie arbeitet im Gesundheitsministerium (DAT).",
+        "en": "She works at the Ministry of Health."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Ministerium (AKK) regelmäßig?",
-      "en": "Do you use Ministerium regularly?"
+      "de": "Welches Ministerium ist dafür zuständig?",
+      "en": "Which ministry is responsible for that?"
     }
   },
   {
-    "german": "Staatsbürger",
+    "german": "der Staatsbürger",
     "wordType": "noun",
     "article": "der",
     "plural": "die Staatsbürger",
@@ -13398,21 +12700,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Staatsbürger (AKK) für den Alltag.",
-        "en": "I need Staatsbürger for everyday life."
+        "de": "Er ist deutscher Staatsbürger.",
+        "en": "He is a German citizen."
       },
       {
-        "de": "Staatsbürger hilft dem Menschen (DAT) im Alltag.",
-        "en": "Staatsbürger helps people in everyday life."
+        "de": "Als Staatsbürger (NOM) hat man Rechte und Pflichten.",
+        "en": "As a citizen you have rights and duties."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Staatsbürger (AKK) regelmäßig?",
-      "en": "Do you use Staatsbürger regularly?"
+      "de": "Welche Staatsbürgerschaft hast du?",
+      "en": "What citizenship do you have?"
     }
   },
   {
-    "german": "Wahlkampf",
+    "german": "der Wahlkampf",
     "wordType": "noun",
     "article": "der",
     "plural": "die Wahlkämpfe",
@@ -13424,17 +12726,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Wahlkampf (AKK) für den Alltag.",
-        "en": "I need Wahlkampf for everyday life."
+        "de": "Im Wahlkampf (DAT) versprechen die Parteien viel.",
+        "en": "During the election campaign the parties promise a lot."
       },
       {
-        "de": "Wahlkampf hilft dem Menschen (DAT) im Alltag.",
-        "en": "Wahlkampf helps people in everyday life."
+        "de": "Der Wahlkampf (NOM) beginnt im Sommer.",
+        "en": "The election campaign starts in summer."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Wahlkampf (AKK) regelmäßig?",
-      "en": "Do you use Wahlkampf regularly?"
+      "de": "Interessierst du dich für den Wahlkampf?",
+      "en": "Are you interested in the election campaign?"
     }
   },
   {
@@ -13450,17 +12752,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte regieren heute üben (AKK).",
-        "en": "I would like to practise regieren today."
+        "de": "Die Partei regiert seit acht Jahren.",
+        "en": "The party has been governing for eight years."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Der König regierte das Land (AKK) 40 Jahre lang.",
+        "en": "The king ruled the country for 40 years."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du regieren heute (AKK) erklären?",
-      "en": "Can you explain regieren today?"
+      "de": "Wer regiert zurzeit in deinem Land?",
+      "en": "Who is currently governing your country?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "regiert"
     }
   },
   {
@@ -13476,17 +12782,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte abstimmen heute üben (AKK).",
-        "en": "I would like to practise abstimmen today."
+        "de": "Das Parlament stimmt heute über das neue Gesetz (AKK) ab.",
+        "en": "Parliament votes on the new law today."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Wir stimmen im Team (DAT) über das Reiseziel (AKK) ab.",
+        "en": "We're voting on the destination in the team."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du abstimmen heute (AKK) erklären?",
-      "en": "Can you explain abstimmen today?"
+      "de": "Worüber stimmt ihr morgen ab?",
+      "en": "What are you voting on tomorrow?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgestimmt"
     }
   },
   {
@@ -13502,17 +12812,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders parlamentarisch (NOM).",
-        "en": "That is particularly parlamentarisch."
+        "de": "Deutschland ist eine parlamentarische Demokratie.",
+        "en": "Germany is a parliamentary democracy."
       },
       {
-        "de": "Viele Menschen finden diese Idee parlamentarisch (AKK).",
-        "en": "Many people find this idea parlamentarisch."
+        "de": "Die parlamentarische Sitzung dauerte bis Mitternacht.",
+        "en": "The parliamentary session lasted until midnight."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das parlamentarisch (NOM)?",
-      "en": "Do you find that parlamentarisch?"
+      "de": "Ist dein Land eine parlamentarische Demokratie?",
+      "en": "Is your country a parliamentary democracy?"
     }
   },
   {
@@ -13528,47 +12838,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders offiziell (NOM).",
-        "en": "That is particularly offiziell."
+        "de": "Deutsch ist eine offizielle Sprache der EU.",
+        "en": "German is an official language of the EU."
       },
       {
-        "de": "Viele Menschen finden diese Idee offiziell (AKK).",
-        "en": "Many people find this idea offiziell."
+        "de": "Das Ergebnis ist noch nicht offiziell.",
+        "en": "The result isn't official yet."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das offiziell (NOM)?",
-      "en": "Do you find that offiziell?"
+      "de": "Wie viele offizielle Sprachen hat die Schweiz?",
+      "en": "How many official languages does Switzerland have?"
     }
   },
   {
-    "german": "Ausstellung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Ausstellungen",
-    "english": "exhibition",
-    "level": "B1",
-    "related": [
-      "das Museum",
-      "besuchen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Ausstellung (AKK) für den Alltag.",
-        "en": "I need Ausstellung for everyday life."
-      },
-      {
-        "de": "Ausstellung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ausstellung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Ausstellung (AKK) regelmäßig?",
-      "en": "Do you use Ausstellung regularly?"
-    }
-  },
-  {
-    "german": "Kunstwerk",
+    "german": "das Kunstwerk",
     "wordType": "noun",
     "article": "das",
     "plural": "die Kunstwerke",
@@ -13580,21 +12864,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Kunstwerk (AKK) für den Alltag.",
-        "en": "I need Kunstwerk for everyday life."
+        "de": "Das Kunstwerk (NOM) ist über eine Million Euro wert.",
+        "en": "The work of art is worth over a million euros."
       },
       {
-        "de": "Kunstwerk hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kunstwerk helps people in everyday life."
+        "de": "Im Museum (DAT) sieht man viele Kunstwerke (AKK).",
+        "en": "You see many works of art in the museum."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Kunstwerk (AKK) regelmäßig?",
-      "en": "Do you use Kunstwerk regularly?"
+      "de": "Welches Kunstwerk gefällt dir am besten?",
+      "en": "Which work of art do you like best?"
     }
   },
   {
-    "german": "Künstler",
+    "german": "der Künstler",
     "wordType": "noun",
     "article": "der",
     "plural": "die Künstler",
@@ -13606,21 +12890,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Künstler (AKK) für den Alltag.",
-        "en": "I need Künstler for everyday life."
+        "de": "Der Künstler (NOM) stellt seine Bilder in Berlin aus.",
+        "en": "The artist is exhibiting his paintings in Berlin."
       },
       {
-        "de": "Künstler hilft dem Menschen (DAT) im Alltag.",
-        "en": "Künstler helps people in everyday life."
+        "de": "Ich habe den Künstler (AKK) bei der Ausstellung getroffen.",
+        "en": "I met the artist at the exhibition."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Künstler (AKK) regelmäßig?",
-      "en": "Do you use Künstler regularly?"
+      "de": "Welchen Künstler magst du?",
+      "en": "Which artist do you like?"
     }
   },
   {
-    "german": "Künstlerin",
+    "german": "die Künstlerin",
     "wordType": "noun",
     "article": "die",
     "plural": "die Künstlerinnen",
@@ -13632,21 +12916,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Künstlerin (AKK) für den Alltag.",
-        "en": "I need Künstlerin for everyday life."
+        "de": "Die Künstlerin (NOM) malt vor allem Landschaften.",
+        "en": "The artist mainly paints landscapes."
       },
       {
-        "de": "Künstlerin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Künstlerin helps people in everyday life."
+        "de": "Wir sprechen mit der Künstlerin (DAT) über ihre Arbeit.",
+        "en": "We talk to the artist about her work."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Künstlerin (AKK) regelmäßig?",
-      "en": "Do you use Künstlerin regularly?"
+      "de": "Kennst du eine deutsche Künstlerin?",
+      "en": "Do you know a German artist?"
     }
   },
   {
-    "german": "Gemälde",
+    "german": "das Gemälde",
     "wordType": "noun",
     "article": "das",
     "plural": "die Gemälde",
@@ -13658,21 +12942,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gemälde (AKK) für den Alltag.",
-        "en": "I need Gemälde for everyday life."
+        "de": "Das Gemälde (NOM) hängt im Louvre.",
+        "en": "The painting hangs in the Louvre."
       },
       {
-        "de": "Gemälde hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gemälde helps people in everyday life."
+        "de": "Sie hat ein altes Gemälde (AKK) geerbt.",
+        "en": "She inherited an old painting."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gemälde (AKK) regelmäßig?",
-      "en": "Do you use Gemälde regularly?"
+      "de": "Von wem ist das Gemälde?",
+      "en": "Who is the painting by?"
     }
   },
   {
-    "german": "Skulptur",
+    "german": "die Skulptur",
     "wordType": "noun",
     "article": "die",
     "plural": "die Skulpturen",
@@ -13684,21 +12968,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Skulptur (AKK) für den Alltag.",
-        "en": "I need Skulptur for everyday life."
+        "de": "Vor dem Rathaus (DAT) steht eine moderne Skulptur.",
+        "en": "There's a modern sculpture in front of the town hall."
       },
       {
-        "de": "Skulptur hilft dem Menschen (DAT) im Alltag.",
-        "en": "Skulptur helps people in everyday life."
+        "de": "Der Künstler arbeitet an einer Skulptur (DAT) aus Holz.",
+        "en": "The artist is working on a wooden sculpture."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Skulptur (AKK) regelmäßig?",
-      "en": "Do you use Skulptur regularly?"
+      "de": "Was stellt die Skulptur dar?",
+      "en": "What does the sculpture represent?"
     }
   },
   {
-    "german": "Bühne",
+    "german": "die Bühne",
     "wordType": "noun",
     "article": "die",
     "plural": "die Bühnen",
@@ -13710,21 +12994,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Bühne (AKK) für den Alltag.",
-        "en": "I need Bühne for everyday life."
+        "de": "Die Schauspieler stehen auf der Bühne (DAT).",
+        "en": "The actors are on stage."
       },
       {
-        "de": "Bühne hilft dem Menschen (DAT) im Alltag.",
-        "en": "Bühne helps people in everyday life."
+        "de": "Nach dem Konzert kommt die Band noch einmal auf die Bühne (AKK).",
+        "en": "After the concert the band comes back on stage."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Bühne (AKK) regelmäßig?",
-      "en": "Do you use Bühne regularly?"
+      "de": "Hast du schon mal auf einer Bühne gestanden?",
+      "en": "Have you ever been on stage?"
     }
   },
   {
-    "german": "Aufführung",
+    "german": "die Aufführung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Aufführungen",
@@ -13736,21 +13020,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Aufführung (AKK) für den Alltag.",
-        "en": "I need Aufführung for everyday life."
+        "de": "Die Aufführung (NOM) beginnt um 19:30 Uhr.",
+        "en": "The performance starts at 7:30 p.m."
       },
       {
-        "de": "Aufführung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Aufführung helps people in everyday life."
+        "de": "Nach der Aufführung (DAT) gehen wir essen.",
+        "en": "After the performance we're going out to eat."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Aufführung (AKK) regelmäßig?",
-      "en": "Do you use Aufführung regularly?"
+      "de": "Wie hat dir die Aufführung gefallen?",
+      "en": "How did you like the performance?"
     }
   },
   {
-    "german": "Schauspieler",
+    "german": "der Schauspieler",
     "wordType": "noun",
     "article": "der",
     "plural": "die Schauspieler",
@@ -13762,21 +13046,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schauspieler (AKK) für den Alltag.",
-        "en": "I need Schauspieler for everyday life."
+        "de": "Der Schauspieler (NOM) hat einen Preis gewonnen.",
+        "en": "The actor has won an award."
       },
       {
-        "de": "Schauspieler hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schauspieler helps people in everyday life."
+        "de": "Ich möchte ein Autogramm von dem Schauspieler (DAT).",
+        "en": "I'd like the actor's autograph."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schauspieler (AKK) regelmäßig?",
-      "en": "Do you use Schauspieler regularly?"
+      "de": "Wer ist dein Lieblingsschauspieler?",
+      "en": "Who is your favourite actor?"
     }
   },
   {
-    "german": "Schauspielerin",
+    "german": "die Schauspielerin",
     "wordType": "noun",
     "article": "die",
     "plural": "die Schauspielerinnen",
@@ -13788,21 +13072,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schauspielerin (AKK) für den Alltag.",
-        "en": "I need Schauspielerin for everyday life."
+        "de": "Die Schauspielerin (NOM) spielt die Hauptrolle.",
+        "en": "The actress plays the lead role."
       },
       {
-        "de": "Schauspielerin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schauspielerin helps people in everyday life."
+        "de": "Alle sprechen über die neue Schauspielerin (AKK).",
+        "en": "Everyone is talking about the new actress."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schauspielerin (AKK) regelmäßig?",
-      "en": "Do you use Schauspielerin regularly?"
+      "de": "Welche Schauspielerin findest du gut?",
+      "en": "Which actress do you like?"
     }
   },
   {
-    "german": "Drehbuch",
+    "german": "das Drehbuch",
     "wordType": "noun",
     "article": "das",
     "plural": "die Drehbücher",
@@ -13814,21 +13098,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Drehbuch (AKK) für den Alltag.",
-        "en": "I need Drehbuch for everyday life."
+        "de": "Das Drehbuch (NOM) basiert auf einem Roman.",
+        "en": "The screenplay is based on a novel."
       },
       {
-        "de": "Drehbuch hilft dem Menschen (DAT) im Alltag.",
-        "en": "Drehbuch helps people in everyday life."
+        "de": "Sie schreibt gerade ein Drehbuch (AKK) für eine Serie.",
+        "en": "She's currently writing a screenplay for a series."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Drehbuch (AKK) regelmäßig?",
-      "en": "Do you use Drehbuch regularly?"
+      "de": "Wer hat das Drehbuch geschrieben?",
+      "en": "Who wrote the screenplay?"
     }
   },
   {
-    "german": "Regisseur",
+    "german": "der Regisseur",
     "wordType": "noun",
     "article": "der",
     "plural": "die Regisseure",
@@ -13840,47 +13124,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Regisseur (AKK) für den Alltag.",
-        "en": "I need Regisseur for everyday life."
+        "de": "Der Regisseur (NOM) dreht einen Film in Hamburg.",
+        "en": "The director is shooting a film in Hamburg."
       },
       {
-        "de": "Regisseur hilft dem Menschen (DAT) im Alltag.",
-        "en": "Regisseur helps people in everyday life."
+        "de": "Die Schauspieler sprechen mit dem Regisseur (DAT).",
+        "en": "The actors talk to the director."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Regisseur (AKK) regelmäßig?",
-      "en": "Do you use Regisseur regularly?"
+      "de": "Welchen Regisseur magst du?",
+      "en": "Which director do you like?"
     }
   },
   {
-    "german": "Literatur",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Literaturen",
-    "english": "literature",
-    "level": "B1",
-    "related": [
-      "der Roman",
-      "lesen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Literatur (AKK) für den Alltag.",
-        "en": "I need Literatur for everyday life."
-      },
-      {
-        "de": "Literatur hilft dem Menschen (DAT) im Alltag.",
-        "en": "Literatur helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Literatur (AKK) regelmäßig?",
-      "en": "Do you use Literatur regularly?"
-    }
-  },
-  {
-    "german": "Gedicht",
+    "german": "das Gedicht",
     "wordType": "noun",
     "article": "das",
     "plural": "die Gedichte",
@@ -13892,21 +13150,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gedicht (AKK) für den Alltag.",
-        "en": "I need Gedicht for everyday life."
+        "de": "Die Kinder lernen ein Gedicht (AKK) auswendig.",
+        "en": "The children are learning a poem by heart."
       },
       {
-        "de": "Gedicht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gedicht helps people in everyday life."
+        "de": "Das Gedicht (NOM) ist von Goethe.",
+        "en": "The poem is by Goethe."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gedicht (AKK) regelmäßig?",
-      "en": "Do you use Gedicht regularly?"
+      "de": "Kennst du ein deutsches Gedicht?",
+      "en": "Do you know a German poem?"
     }
   },
   {
-    "german": "Dichter",
+    "german": "der Dichter",
     "wordType": "noun",
     "article": "der",
     "plural": "die Dichter",
@@ -13918,95 +13176,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Dichter (AKK) für den Alltag.",
-        "en": "I need Dichter for everyday life."
+        "de": "Der Dichter (NOM) lebte im 18. Jahrhundert.",
+        "en": "The poet lived in the 18th century."
       },
       {
-        "de": "Dichter hilft dem Menschen (DAT) im Alltag.",
-        "en": "Dichter helps people in everyday life."
+        "de": "In der Schule lesen wir Texte von einem bekannten Dichter (DAT).",
+        "en": "At school we read texts by a famous poet."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Dichter (AKK) regelmäßig?",
-      "en": "Do you use Dichter regularly?"
-    }
-  },
-  {
-    "german": "Kultur",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Kulturen",
-    "english": "culture",
-    "level": "B1",
-    "related": [
-      "die Tradition",
-      "vielfältig"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Kultur (AKK) für den Alltag.",
-        "en": "I need Kultur for everyday life."
-      },
-      {
-        "de": "Kultur hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kultur helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Kultur (AKK) regelmäßig?",
-      "en": "Do you use Kultur regularly?"
-    }
-  },
-  {
-    "german": "Tradition",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Traditionen",
-    "english": "tradition",
-    "level": "B1",
-    "related": [
-      "die Kultur",
-      "feiern"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Tradition (AKK) für den Alltag.",
-        "en": "I need Tradition for everyday life."
-      },
-      {
-        "de": "Tradition hilft dem Menschen (DAT) im Alltag.",
-        "en": "Tradition helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Tradition (AKK) regelmäßig?",
-      "en": "Do you use Tradition regularly?"
-    }
-  },
-  {
-    "german": "Museum",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Museen",
-    "english": "museum",
-    "level": "B1",
-    "related": [
-      "die Ausstellung",
-      "besichtigen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Museum (AKK) für den Alltag.",
-        "en": "I need Museum for everyday life."
-      },
-      {
-        "de": "Museum hilft dem Menschen (DAT) im Alltag.",
-        "en": "Museum helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Museum (AKK) regelmäßig?",
-      "en": "Do you use Museum regularly?"
+      "de": "Welchen Dichter liest du gern?",
+      "en": "Which poet do you like reading?"
     }
   },
   {
@@ -14022,17 +13202,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte aufführen heute üben (AKK).",
-        "en": "I would like to practise aufführen today."
+        "de": "Die Schüler führen ein Theaterstück (AKK) auf.",
+        "en": "The pupils are performing a play."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Das Stück wurde zum ersten Mal 1800 aufgeführt.",
+        "en": "The play was first performed in 1800."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du aufführen heute (AKK) erklären?",
-      "en": "Can you explain aufführen today?"
+      "de": "Welches Stück wird heute aufgeführt?",
+      "en": "Which play is being performed today?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "aufgeführt"
     }
   },
   {
@@ -14048,47 +13232,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders beeindruckend (NOM).",
-        "en": "That is particularly beeindruckend."
+        "de": "Die Aussicht vom Berg (DAT) ist beeindruckend.",
+        "en": "The view from the mountain is impressive."
       },
       {
-        "de": "Viele Menschen finden diese Idee beeindruckend (AKK).",
-        "en": "Many people find this idea beeindruckend."
+        "de": "Sie hat eine beeindruckende Rede (AKK) gehalten.",
+        "en": "She gave an impressive speech."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das beeindruckend (NOM)?",
-      "en": "Do you find that beeindruckend?"
+      "de": "Was fandest du in der Ausstellung besonders beeindruckend?",
+      "en": "What did you find particularly impressive in the exhibition?"
     }
   },
   {
-    "german": "Forschung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Forschungen",
-    "english": "research",
-    "level": "B1",
-    "related": [
-      "forschen",
-      "die Wissenschaft"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Forschung (AKK) für den Alltag.",
-        "en": "I need Forschung for everyday life."
-      },
-      {
-        "de": "Forschung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Forschung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Forschung (AKK) regelmäßig?",
-      "en": "Do you use Forschung regularly?"
-    }
-  },
-  {
-    "german": "Wissenschaftler",
+    "german": "der Wissenschaftler",
     "wordType": "noun",
     "article": "der",
     "plural": "die Wissenschaftler",
@@ -14100,21 +13258,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Wissenschaftler (AKK) für den Alltag.",
-        "en": "I need Wissenschaftler for everyday life."
+        "de": "Der Wissenschaftler (NOM) arbeitet an einem neuen Impfstoff.",
+        "en": "The scientist is working on a new vaccine."
       },
       {
-        "de": "Wissenschaftler hilft dem Menschen (DAT) im Alltag.",
-        "en": "Wissenschaftler helps people in everyday life."
+        "de": "Wissenschaftler haben eine neue Tierart entdeckt.",
+        "en": "Scientists have discovered a new species of animal."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Wissenschaftler (AKK) regelmäßig?",
-      "en": "Do you use Wissenschaftler regularly?"
+      "de": "Möchtest du Wissenschaftler werden?",
+      "en": "Would you like to become a scientist?"
     }
   },
   {
-    "german": "Experiment",
+    "german": "das Experiment",
     "wordType": "noun",
     "article": "das",
     "plural": "die Experimente",
@@ -14126,21 +13284,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Experiment (AKK) für den Alltag.",
-        "en": "I need Experiment for everyday life."
+        "de": "Im Chemieunterricht machen wir ein Experiment (AKK).",
+        "en": "We're doing an experiment in chemistry class."
       },
       {
-        "de": "Experiment hilft dem Menschen (DAT) im Alltag.",
-        "en": "Experiment helps people in everyday life."
+        "de": "Das Experiment (NOM) hat leider nicht funktioniert.",
+        "en": "Unfortunately the experiment didn't work."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Experiment (AKK) regelmäßig?",
-      "en": "Do you use Experiment regularly?"
+      "de": "Was war das Ergebnis des Experiments?",
+      "en": "What was the result of the experiment?"
     }
   },
   {
-    "german": "Labor",
+    "german": "das Labor",
     "wordType": "noun",
     "article": "das",
     "plural": "die Labore",
@@ -14152,73 +13310,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Labor (AKK) für den Alltag.",
-        "en": "I need Labor for everyday life."
+        "de": "Die Blutprobe wird im Labor (DAT) untersucht.",
+        "en": "The blood sample is analysed in the laboratory."
       },
       {
-        "de": "Labor hilft dem Menschen (DAT) im Alltag.",
-        "en": "Labor helps people in everyday life."
+        "de": "Sie arbeitet als Chemikerin in einem Labor (DAT).",
+        "en": "She works as a chemist in a laboratory."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Labor (AKK) regelmäßig?",
-      "en": "Do you use Labor regularly?"
+      "de": "Was macht man in einem Labor?",
+      "en": "What do people do in a laboratory?"
     }
   },
   {
-    "german": "Erfindung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Erfindungen",
-    "english": "invention",
-    "level": "B1",
-    "related": [
-      "erfinden",
-      "die Technik"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Erfindung (AKK) für den Alltag.",
-        "en": "I need Erfindung for everyday life."
-      },
-      {
-        "de": "Erfindung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Erfindung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Erfindung (AKK) regelmäßig?",
-      "en": "Do you use Erfindung regularly?"
-    }
-  },
-  {
-    "german": "Entwicklung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Entwicklungen",
-    "english": "development",
-    "level": "B1",
-    "related": [
-      "entwickeln",
-      "die Forschung"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Entwicklung (AKK) für den Alltag.",
-        "en": "I need Entwicklung for everyday life."
-      },
-      {
-        "de": "Entwicklung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Entwicklung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Entwicklung (AKK) regelmäßig?",
-      "en": "Do you use Entwicklung regularly?"
-    }
-  },
-  {
-    "german": "Entdeckung",
+    "german": "die Entdeckung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Entdeckungen",
@@ -14230,21 +13336,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Entdeckung (AKK) für den Alltag.",
-        "en": "I need Entdeckung for everyday life."
+        "de": "Die Entdeckung (NOM) von Penicillin hat viele Leben gerettet.",
+        "en": "The discovery of penicillin saved many lives."
       },
       {
-        "de": "Entdeckung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Entdeckung helps people in everyday life."
+        "de": "Die Forscher haben eine wichtige Entdeckung (AKK) gemacht.",
+        "en": "The researchers made an important discovery."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Entdeckung (AKK) regelmäßig?",
-      "en": "Do you use Entdeckung regularly?"
+      "de": "Welche Entdeckung hat die Welt verändert?",
+      "en": "Which discovery changed the world?"
     }
   },
   {
-    "german": "Roboter",
+    "german": "der Roboter",
     "wordType": "noun",
     "article": "der",
     "plural": "die Roboter",
@@ -14256,21 +13362,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Roboter (AKK) für den Alltag.",
-        "en": "I need Roboter for everyday life."
+        "de": "In der Fabrik arbeiten viele Roboter.",
+        "en": "Many robots work in the factory."
       },
       {
-        "de": "Roboter hilft dem Menschen (DAT) im Alltag.",
-        "en": "Roboter helps people in everyday life."
+        "de": "Der Roboter (NOM) kann sogar Staub saugen.",
+        "en": "The robot can even vacuum."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Roboter (AKK) regelmäßig?",
-      "en": "Do you use Roboter regularly?"
+      "de": "Würdest du einen Roboter im Haushalt benutzen?",
+      "en": "Would you use a robot at home?"
     }
   },
   {
-    "german": "künstliche Intelligenz",
+    "german": "die künstliche Intelligenz",
     "wordType": "noun",
     "article": "die",
     "plural": "die künstlichen Intelligenzen",
@@ -14282,21 +13388,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche künstliche Intelligenz (AKK) für den Alltag.",
-        "en": "I need künstliche Intelligenz for everyday life."
+        "de": "Künstliche Intelligenz verändert die Arbeitswelt.",
+        "en": "Artificial intelligence is changing the world of work."
       },
       {
-        "de": "künstliche Intelligenz hilft dem Menschen (DAT) im Alltag.",
-        "en": "künstliche Intelligenz helps people in everyday life."
+        "de": "Viele Firmen setzen künstliche Intelligenz (AKK) im Kundenservice ein.",
+        "en": "Many companies use artificial intelligence in customer service."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du künstliche Intelligenz (AKK) regelmäßig?",
-      "en": "Do you use künstliche Intelligenz regularly?"
+      "de": "Hast du Angst vor künstlicher Intelligenz?",
+      "en": "Are you afraid of artificial intelligence?"
     }
   },
   {
-    "german": "Datenschutz",
+    "german": "der Datenschutz",
     "wordType": "noun",
     "article": "der",
     "plural": "die Datenschutze",
@@ -14308,47 +13414,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Datenschutz (AKK) für den Alltag.",
-        "en": "I need Datenschutz for everyday life."
+        "de": "Der Datenschutz (NOM) ist in Deutschland sehr streng.",
+        "en": "Data protection is very strict in Germany."
       },
       {
-        "de": "Datenschutz hilft dem Menschen (DAT) im Alltag.",
-        "en": "Datenschutz helps people in everyday life."
+        "de": "Die App achtet auf den Datenschutz (AKK).",
+        "en": "The app respects data protection."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Datenschutz (AKK) regelmäßig?",
-      "en": "Do you use Datenschutz regularly?"
+      "de": "Wie wichtig ist dir Datenschutz?",
+      "en": "How important is data protection to you?"
     }
   },
   {
-    "german": "Datenbank",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Datenbanken",
-    "english": "database",
-    "level": "B1",
-    "related": [
-      "die Daten",
-      "speichern"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Datenbank (AKK) für den Alltag.",
-        "en": "I need Datenbank for everyday life."
-      },
-      {
-        "de": "Datenbank hilft dem Menschen (DAT) im Alltag.",
-        "en": "Datenbank helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Datenbank (AKK) regelmäßig?",
-      "en": "Do you use Datenbank regularly?"
-    }
-  },
-  {
-    "german": "Netzwerk",
+    "german": "das Netzwerk",
     "wordType": "noun",
     "article": "das",
     "plural": "die Netzwerke",
@@ -14360,21 +13440,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Netzwerk (AKK) für den Alltag.",
-        "en": "I need Netzwerk for everyday life."
+        "de": "Das Netzwerk (NOM) im Büro funktioniert heute nicht.",
+        "en": "The office network isn't working today."
       },
       {
-        "de": "Netzwerk hilft dem Menschen (DAT) im Alltag.",
-        "en": "Netzwerk helps people in everyday life."
+        "de": "Ein gutes Netzwerk (NOM) hilft bei der Jobsuche.",
+        "en": "A good network helps with the job search."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Netzwerk (AKK) regelmäßig?",
-      "en": "Do you use Netzwerk regularly?"
+      "de": "Wie groß ist dein berufliches Netzwerk?",
+      "en": "How big is your professional network?"
     }
   },
   {
-    "german": "Software",
+    "german": "die Software",
     "wordType": "noun",
     "article": "die",
     "plural": "die Softwares",
@@ -14386,47 +13466,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Software (AKK) für den Alltag.",
-        "en": "I need Software for everyday life."
+        "de": "Die Software (NOM) muss aktualisiert werden.",
+        "en": "The software needs to be updated."
       },
       {
-        "de": "Software hilft dem Menschen (DAT) im Alltag.",
-        "en": "Software helps people in everyday life."
+        "de": "Wir arbeiten mit einer neuen Software (DAT).",
+        "en": "We work with new software."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Software (AKK) regelmäßig?",
-      "en": "Do you use Software regularly?"
+      "de": "Welche Software benutzt du bei der Arbeit?",
+      "en": "Which software do you use at work?"
     }
   },
   {
-    "german": "Fortschritt",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Fortschritte",
-    "english": "progress",
-    "level": "B1",
-    "related": [
-      "die Entwicklung",
-      "verbessern"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Fortschritt (AKK) für den Alltag.",
-        "en": "I need Fortschritt for everyday life."
-      },
-      {
-        "de": "Fortschritt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fortschritt helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Fortschritt (AKK) regelmäßig?",
-      "en": "Do you use Fortschritt regularly?"
-    }
-  },
-  {
-    "german": "Theorie",
+    "german": "die Theorie",
     "wordType": "noun",
     "article": "die",
     "plural": "die Theorien",
@@ -14438,21 +13492,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Theorie (AKK) für den Alltag.",
-        "en": "I need Theorie for everyday life."
+        "de": "In der Theorie (DAT) klingt das gut, aber in der Praxis ist es schwierig.",
+        "en": "In theory that sounds good, but in practice it's difficult."
       },
       {
-        "de": "Theorie hilft dem Menschen (DAT) im Alltag.",
-        "en": "Theorie helps people in everyday life."
+        "de": "Der Lehrer erklärt die Theorie (AKK) mit einem Beispiel.",
+        "en": "The teacher explains the theory with an example."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Theorie (AKK) regelmäßig?",
-      "en": "Do you use Theorie regularly?"
+      "de": "Glaubst du an diese Theorie?",
+      "en": "Do you believe in this theory?"
     }
   },
   {
-    "german": "Methode",
+    "german": "die Methode",
     "wordType": "noun",
     "article": "die",
     "plural": "die Methoden",
@@ -14464,17 +13518,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Methode (AKK) für den Alltag.",
-        "en": "I need Methode for everyday life."
+        "de": "Diese Methode (NOM) hilft beim Vokabellernen.",
+        "en": "This method helps with learning vocabulary."
       },
       {
-        "de": "Methode hilft dem Menschen (DAT) im Alltag.",
-        "en": "Methode helps people in everyday life."
+        "de": "Wir probieren eine neue Methode (AKK) aus.",
+        "en": "We're trying out a new method."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Methode (AKK) regelmäßig?",
-      "en": "Do you use Methode regularly?"
+      "de": "Welche Methode findest du am besten?",
+      "en": "Which method do you think is best?"
     }
   },
   {
@@ -14490,17 +13544,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte erforschen heute üben (AKK).",
-        "en": "I would like to practise erforschen today."
+        "de": "Wissenschaftler erforschen die Ursachen (AKK) der Krankheit.",
+        "en": "Scientists are researching the causes of the disease."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Die Kinder erforschen den Wald (AKK) hinter dem Haus.",
+        "en": "The children are exploring the forest behind the house."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du erforschen heute (AKK) erklären?",
-      "en": "Can you explain erforschen today?"
+      "de": "Was würdest du gern erforschen?",
+      "en": "What would you like to research?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erforscht"
     }
   },
   {
@@ -14516,17 +13574,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte programmieren heute üben (AKK).",
-        "en": "I would like to practise programmieren today."
+        "de": "Er programmiert eine App (AKK) für Sprachschüler.",
+        "en": "He's programming an app for language learners."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "In der Schule lernen Kinder heute schon programmieren.",
+        "en": "Children nowadays already learn to program at school."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du programmieren heute (AKK) erklären?",
-      "en": "Can you explain programmieren today?"
+      "de": "Kannst du programmieren?",
+      "en": "Can you program?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "programmiert"
     }
   },
   {
@@ -14542,17 +13604,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders technisch (NOM).",
-        "en": "That is particularly technisch."
+        "de": "Wegen technischer Probleme (GEN) fällt der Zug aus.",
+        "en": "The train is cancelled due to technical problems."
       },
       {
-        "de": "Viele Menschen finden diese Idee technisch (AKK).",
-        "en": "Many people find this idea technisch."
+        "de": "Er macht eine technische Ausbildung (AKK).",
+        "en": "He's doing technical training."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das technisch (NOM)?",
-      "en": "Do you find that technisch?"
+      "de": "Interessierst du dich für technische Dinge?",
+      "en": "Are you interested in technical things?"
     }
   },
   {
@@ -14568,21 +13630,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders wissenschaftlich (NOM).",
-        "en": "That is particularly wissenschaftlich."
+        "de": "Die Studie ist wissenschaftlich gut gemacht.",
+        "en": "The study is scientifically sound."
       },
       {
-        "de": "Viele Menschen finden diese Idee wissenschaftlich (AKK).",
-        "en": "Many people find this idea wissenschaftlich."
+        "de": "Sie arbeitet als wissenschaftliche Mitarbeiterin an der Uni (DAT).",
+        "en": "She works as a research assistant at the university."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das wissenschaftlich (NOM)?",
-      "en": "Do you find that wissenschaftlich?"
+      "de": "Liest du gern wissenschaftliche Artikel?",
+      "en": "Do you like reading scientific articles?"
     }
   },
   {
-    "german": "Nachrichtensendung",
+    "german": "die Nachrichtensendung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Nachrichtensendungen",
@@ -14594,21 +13656,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Nachrichtensendung (AKK) für den Alltag.",
-        "en": "I need Nachrichtensendung for everyday life."
+        "de": "Ich sehe jeden Abend die Nachrichtensendung (AKK) um 20 Uhr.",
+        "en": "I watch the 8 p.m. news broadcast every evening."
       },
       {
-        "de": "Nachrichtensendung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Nachrichtensendung helps people in everyday life."
+        "de": "In der Nachrichtensendung (DAT) wurde über die Wahl berichtet.",
+        "en": "The news broadcast reported on the election."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Nachrichtensendung (AKK) regelmäßig?",
-      "en": "Do you use Nachrichtensendung regularly?"
+      "de": "Welche Nachrichtensendung siehst du?",
+      "en": "Which news programme do you watch?"
     }
   },
   {
-    "german": "Zeitungsartikel",
+    "german": "der Zeitungsartikel",
     "wordType": "noun",
     "article": "der",
     "plural": "die Zeitungsartikel",
@@ -14620,21 +13682,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Zeitungsartikel (AKK) für den Alltag.",
-        "en": "I need Zeitungsartikel for everyday life."
+        "de": "Ich habe einen interessanten Zeitungsartikel (AKK) über Berlin gelesen.",
+        "en": "I read an interesting newspaper article about Berlin."
       },
       {
-        "de": "Zeitungsartikel hilft dem Menschen (DAT) im Alltag.",
-        "en": "Zeitungsartikel helps people in everyday life."
+        "de": "Der Zeitungsartikel (NOM) erschien gestern.",
+        "en": "The newspaper article appeared yesterday."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Zeitungsartikel (AKK) regelmäßig?",
-      "en": "Do you use Zeitungsartikel regularly?"
+      "de": "Worum geht es in dem Zeitungsartikel?",
+      "en": "What is the newspaper article about?"
     }
   },
   {
-    "german": "Journalist",
+    "german": "der Journalist",
     "wordType": "noun",
     "article": "der",
     "plural": "die Journalisten",
@@ -14646,21 +13708,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Journalist (AKK) für den Alltag.",
-        "en": "I need Journalist for everyday life."
+        "de": "Der Journalist (NOM) interviewt den Bürgermeister.",
+        "en": "The journalist interviews the mayor."
       },
       {
-        "de": "Journalist hilft dem Menschen (DAT) im Alltag.",
-        "en": "Journalist helps people in everyday life."
+        "de": "Sie spricht mit einem Journalisten (DAT) über ihr Buch.",
+        "en": "She talks to a journalist about her book."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Journalist (AKK) regelmäßig?",
-      "en": "Do you use Journalist regularly?"
+      "de": "Möchtest du als Journalist arbeiten?",
+      "en": "Would you like to work as a journalist?"
     }
   },
   {
-    "german": "Journalistin",
+    "german": "die Journalistin",
     "wordType": "noun",
     "article": "die",
     "plural": "die Journalistinnen",
@@ -14672,21 +13734,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Journalistin (AKK) für den Alltag.",
-        "en": "I need Journalistin for everyday life."
+        "de": "Die Journalistin (NOM) schreibt für eine große Zeitung.",
+        "en": "The journalist writes for a big newspaper."
       },
       {
-        "de": "Journalistin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Journalistin helps people in everyday life."
+        "de": "Wir beantworten die Fragen (AKK) der Journalistin (GEN).",
+        "en": "We answer the journalist's questions."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Journalistin (AKK) regelmäßig?",
-      "en": "Do you use Journalistin regularly?"
+      "de": "Kennst du eine bekannte Journalistin?",
+      "en": "Do you know a famous journalist?"
     }
   },
   {
-    "german": "Presse",
+    "german": "die Presse",
     "wordType": "noun",
     "article": "die",
     "plural": "die Pressen",
@@ -14698,21 +13760,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Presse (AKK) für den Alltag.",
-        "en": "I need Presse for everyday life."
+        "de": "Die Presse (NOM) berichtet ausführlich über den Skandal.",
+        "en": "The press is reporting extensively on the scandal."
       },
       {
-        "de": "Presse hilft dem Menschen (DAT) im Alltag.",
-        "en": "Presse helps people in everyday life."
+        "de": "Der Minister gibt der Presse (DAT) ein Interview.",
+        "en": "The minister gives the press an interview."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Presse (AKK) regelmäßig?",
-      "en": "Do you use Presse regularly?"
+      "de": "Ist die Presse in deinem Land frei?",
+      "en": "Is the press free in your country?"
     }
   },
   {
-    "german": "Bericht",
+    "german": "der Bericht",
     "wordType": "noun",
     "article": "der",
     "plural": "die Berichte",
@@ -14724,21 +13786,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Bericht (AKK) für den Alltag.",
-        "en": "I need Bericht for everyday life."
+        "de": "Ich muss bis Freitag einen Bericht (AKK) schreiben.",
+        "en": "I have to write a report by Friday."
       },
       {
-        "de": "Bericht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Bericht helps people in everyday life."
+        "de": "Laut Bericht (DAT) ist die Zahl der Touristen gestiegen.",
+        "en": "According to the report the number of tourists has risen."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Bericht (AKK) regelmäßig?",
-      "en": "Do you use Bericht regularly?"
+      "de": "Hast du den Bericht gelesen?",
+      "en": "Have you read the report?"
     }
   },
   {
-    "german": "Interview",
+    "german": "das Interview",
     "wordType": "noun",
     "article": "das",
     "plural": "die Interviews",
@@ -14750,47 +13812,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Interview (AKK) für den Alltag.",
-        "en": "I need Interview for everyday life."
+        "de": "Die Schauspielerin gibt ein Interview (AKK) im Radio.",
+        "en": "The actress gives a radio interview."
       },
       {
-        "de": "Interview hilft dem Menschen (DAT) im Alltag.",
-        "en": "Interview helps people in everyday life."
+        "de": "Im Interview (DAT) spricht er über seine Kindheit.",
+        "en": "In the interview he talks about his childhood."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Interview (AKK) regelmäßig?",
-      "en": "Do you use Interview regularly?"
+      "de": "Hast du schon mal ein Interview gegeben?",
+      "en": "Have you ever given an interview?"
     }
   },
   {
-    "german": "Werbung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Werbungen",
-    "english": "advertising",
-    "level": "B1",
-    "related": [
-      "das Produkt",
-      "verkaufen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Werbung (AKK) für den Alltag.",
-        "en": "I need Werbung for everyday life."
-      },
-      {
-        "de": "Werbung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Werbung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Werbung (AKK) regelmäßig?",
-      "en": "Do you use Werbung regularly?"
-    }
-  },
-  {
-    "german": "Anzeige",
+    "german": "die Anzeige",
     "wordType": "noun",
     "article": "die",
     "plural": "die Anzeigen",
@@ -14802,21 +13838,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Anzeige (AKK) für den Alltag.",
-        "en": "I need Anzeige for everyday life."
+        "de": "Ich habe eine Anzeige (AKK) in der Zeitung gelesen.",
+        "en": "I read an advert in the newspaper."
       },
       {
-        "de": "Anzeige hilft dem Menschen (DAT) im Alltag.",
-        "en": "Anzeige helps people in everyday life."
+        "de": "Er gibt eine Anzeige (AKK) für sein altes Auto auf.",
+        "en": "He's placing an advert for his old car."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Anzeige (AKK) regelmäßig?",
-      "en": "Do you use Anzeige regularly?"
+      "de": "Hast du auf die Anzeige geantwortet?",
+      "en": "Did you reply to the advert?"
     }
   },
   {
-    "german": "Quelle",
+    "german": "die Quelle",
     "wordType": "noun",
     "article": "die",
     "plural": "die Quellen",
@@ -14828,47 +13864,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Quelle (AKK) für den Alltag.",
-        "en": "I need Quelle for everyday life."
+        "de": "Gib bitte immer die Quelle (AKK) an.",
+        "en": "Please always state the source."
       },
       {
-        "de": "Quelle hilft dem Menschen (DAT) im Alltag.",
-        "en": "Quelle helps people in everyday life."
+        "de": "Das Internet ist nicht immer eine sichere Quelle.",
+        "en": "The internet is not always a reliable source."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Quelle (AKK) regelmäßig?",
-      "en": "Do you use Quelle regularly?"
+      "de": "Aus welcher Quelle hast du die Information?",
+      "en": "Which source did you get the information from?"
     }
   },
   {
-    "german": "Information",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Informationen",
-    "english": "information",
-    "level": "B1",
-    "related": [
-      "die Quelle",
-      "mitteilen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Information (AKK) für den Alltag.",
-        "en": "I need Information for everyday life."
-      },
-      {
-        "de": "Information hilft dem Menschen (DAT) im Alltag.",
-        "en": "Information helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Information (AKK) regelmäßig?",
-      "en": "Do you use Information regularly?"
-    }
-  },
-  {
-    "german": "Mitteilung",
+    "german": "die Mitteilung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Mitteilungen",
@@ -14880,21 +13890,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Mitteilung (AKK) für den Alltag.",
-        "en": "I need Mitteilung for everyday life."
+        "de": "Wir haben eine wichtige Mitteilung (AKK) von der Schule bekommen.",
+        "en": "We've received an important notice from the school."
       },
       {
-        "de": "Mitteilung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Mitteilung helps people in everyday life."
+        "de": "Die Mitteilung (NOM) hängt am schwarzen Brett.",
+        "en": "The announcement is on the notice board."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Mitteilung (AKK) regelmäßig?",
-      "en": "Do you use Mitteilung regularly?"
+      "de": "Hast du die Mitteilung gelesen?",
+      "en": "Have you read the announcement?"
     }
   },
   {
-    "german": "Kommentar",
+    "german": "der Kommentar",
     "wordType": "noun",
     "article": "der",
     "plural": "die Kommentare",
@@ -14906,47 +13916,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Kommentar (AKK) für den Alltag.",
-        "en": "I need Kommentar for everyday life."
+        "de": "Unter dem Video (DAT) stehen viele Kommentare.",
+        "en": "There are lots of comments under the video."
       },
       {
-        "de": "Kommentar hilft dem Menschen (DAT) im Alltag.",
-        "en": "Kommentar helps people in everyday life."
+        "de": "Er schreibt einen Kommentar (AKK) zu dem Artikel.",
+        "en": "He writes a comment on the article."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Kommentar (AKK) regelmäßig?",
-      "en": "Do you use Kommentar regularly?"
+      "de": "Liest du die Kommentare im Internet?",
+      "en": "Do you read comments online?"
     }
   },
   {
-    "german": "Meinung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Meinungen",
-    "english": "opinion",
-    "level": "B1",
-    "related": [
-      "denken",
-      "diskutieren"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Meinung (AKK) für den Alltag.",
-        "en": "I need Meinung for everyday life."
-      },
-      {
-        "de": "Meinung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Meinung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Meinung (AKK) regelmäßig?",
-      "en": "Do you use Meinung regularly?"
-    }
-  },
-  {
-    "german": "soziales Netzwerk",
+    "german": "das soziale Netzwerk",
     "wordType": "noun",
     "article": "das",
     "plural": "die sozialen Netzwerke",
@@ -14958,21 +13942,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche soziales Netzwerk (AKK) für den Alltag.",
-        "en": "I need soziales Netzwerk for everyday life."
+        "de": "Sie teilt ihre Fotos (AKK) in einem sozialen Netzwerk (DAT).",
+        "en": "She shares her photos on a social network."
       },
       {
-        "de": "soziales Netzwerk hilft dem Menschen (DAT) im Alltag.",
-        "en": "soziales Netzwerk helps people in everyday life."
+        "de": "Das soziale Netzwerk (NOM) hat Millionen Nutzer.",
+        "en": "The social network has millions of users."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du soziales Netzwerk (AKK) regelmäßig?",
-      "en": "Do you use soziales Netzwerk regularly?"
+      "de": "Welches soziale Netzwerk benutzt du?",
+      "en": "Which social network do you use?"
     }
   },
   {
-    "german": "Veröffentlichung",
+    "german": "die Veröffentlichung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Veröffentlichungen",
@@ -14984,17 +13968,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Veröffentlichung (AKK) für den Alltag.",
-        "en": "I need Veröffentlichung for everyday life."
+        "de": "Die Veröffentlichung (NOM) des Buches ist im Mai geplant.",
+        "en": "The book's publication is planned for May."
       },
       {
-        "de": "Veröffentlichung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Veröffentlichung helps people in everyday life."
+        "de": "Nach der Veröffentlichung (DAT) gab es viel Kritik.",
+        "en": "After publication there was a lot of criticism."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Veröffentlichung (AKK) regelmäßig?",
-      "en": "Do you use Veröffentlichung regularly?"
+      "de": "Wann ist die Veröffentlichung?",
+      "en": "When is the publication date?"
     }
   },
   {
@@ -15010,17 +13994,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte berichten heute üben (AKK).",
-        "en": "I would like to practise berichten today."
+        "de": "Die Zeitung berichtet über den Unfall (AKK).",
+        "en": "The newspaper reports on the accident."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Sie hat mir (DAT) von ihrer Reise (DAT) berichtet.",
+        "en": "She told me about her trip."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du berichten heute (AKK) erklären?",
-      "en": "Can you explain berichten today?"
+      "de": "Kannst du von deinem ersten Arbeitstag berichten?",
+      "en": "Can you tell us about your first day at work?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "berichtet"
     }
   },
   {
@@ -15036,17 +14024,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte recherchieren heute üben (AKK).",
-        "en": "I would like to practise recherchieren today."
+        "de": "Ich recherchiere im Internet (DAT) für meinen Vortrag (AKK).",
+        "en": "I'm researching online for my presentation."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Die Journalistin hat lange zu dem Thema (DAT) recherchiert.",
+        "en": "The journalist researched the topic for a long time."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du recherchieren heute (AKK) erklären?",
-      "en": "Can you explain recherchieren today?"
+      "de": "Wie recherchierst du Informationen?",
+      "en": "How do you research information?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "recherchiert"
     }
   },
   {
@@ -15062,17 +14054,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders öffentlich (NOM).",
-        "en": "That is particularly öffentlich."
+        "de": "Ich fahre mit öffentlichen Verkehrsmitteln (DAT) zur Arbeit.",
+        "en": "I take public transport to work."
       },
       {
-        "de": "Viele Menschen finden diese Idee öffentlich (AKK).",
-        "en": "Many people find this idea öffentlich."
+        "de": "Rauchen ist an öffentlichen Orten (DAT) verboten.",
+        "en": "Smoking is prohibited in public places."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das öffentlich (NOM)?",
-      "en": "Do you find that öffentlich?"
+      "de": "Sprichst du gern öffentlich?",
+      "en": "Do you like speaking in public?"
     }
   },
   {
@@ -15088,21 +14080,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders glaubwürdig (NOM).",
-        "en": "That is particularly glaubwürdig."
+        "de": "Die Geschichte klingt nicht sehr glaubwürdig.",
+        "en": "The story doesn't sound very credible."
       },
       {
-        "de": "Viele Menschen finden diese Idee glaubwürdig (AKK).",
-        "en": "Many people find this idea glaubwürdig."
+        "de": "Wir brauchen glaubwürdige Quellen (AKK) für den Bericht.",
+        "en": "We need credible sources for the report."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das glaubwürdig (NOM)?",
-      "en": "Do you find that glaubwürdig?"
+      "de": "Welche Nachrichtenquellen findest du glaubwürdig?",
+      "en": "Which news sources do you find credible?"
     }
   },
   {
-    "german": "Recht",
+    "german": "das Recht",
     "wordType": "noun",
     "article": "das",
     "plural": "die Rechte",
@@ -15114,21 +14106,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Recht (AKK) für den Alltag.",
-        "en": "I need Recht for everyday life."
+        "de": "Jeder Mensch hat das Recht (AKK) auf Bildung.",
+        "en": "Every person has the right to education."
       },
       {
-        "de": "Recht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Recht helps people in everyday life."
+        "de": "Da hast du recht!",
+        "en": "You're right about that!"
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Recht (AKK) regelmäßig?",
-      "en": "Do you use Recht regularly?"
+      "de": "Welche Rechte haben Mieter in Deutschland?",
+      "en": "What rights do tenants have in Germany?"
     }
   },
   {
-    "german": "Gericht",
+    "german": "das Gericht",
     "wordType": "noun",
     "article": "das",
     "plural": "die Gerichte",
@@ -15140,21 +14132,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gericht (AKK) für den Alltag.",
-        "en": "I need Gericht for everyday life."
+        "de": "Der Fall kommt nächste Woche vor Gericht (AKK).",
+        "en": "The case goes to court next week."
       },
       {
-        "de": "Gericht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gericht helps people in everyday life."
+        "de": "Das Gericht (NOM) hat den Mann freigesprochen.",
+        "en": "The court acquitted the man."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gericht (AKK) regelmäßig?",
-      "en": "Do you use Gericht regularly?"
+      "de": "Musstest du schon mal vor Gericht aussagen?",
+      "en": "Have you ever had to testify in court?"
     }
   },
   {
-    "german": "Richter",
+    "german": "der Richter",
     "wordType": "noun",
     "article": "der",
     "plural": "die Richter",
@@ -15166,21 +14158,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Richter (AKK) für den Alltag.",
-        "en": "I need Richter for everyday life."
+        "de": "Der Richter (NOM) verkündet das Urteil.",
+        "en": "The judge announces the verdict."
       },
       {
-        "de": "Richter hilft dem Menschen (DAT) im Alltag.",
-        "en": "Richter helps people in everyday life."
+        "de": "Die Zeugin antwortet dem Richter (DAT).",
+        "en": "The witness answers the judge."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Richter (AKK) regelmäßig?",
-      "en": "Do you use Richter regularly?"
+      "de": "Wie wird man Richter?",
+      "en": "How do you become a judge?"
     }
   },
   {
-    "german": "Anwalt",
+    "german": "der Anwalt",
     "wordType": "noun",
     "article": "der",
     "plural": "die Anwälte",
@@ -15192,21 +14184,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Anwalt (AKK) für den Alltag.",
-        "en": "I need Anwalt for everyday life."
+        "de": "Ich brauche einen Anwalt (AKK) für den Mietvertrag.",
+        "en": "I need a lawyer for the rental contract."
       },
       {
-        "de": "Anwalt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Anwalt helps people in everyday life."
+        "de": "Der Anwalt (NOM) berät seine Mandanten.",
+        "en": "The lawyer advises his clients."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Anwalt (AKK) regelmäßig?",
-      "en": "Do you use Anwalt regularly?"
+      "de": "Kennst du einen guten Anwalt?",
+      "en": "Do you know a good lawyer?"
     }
   },
   {
-    "german": "Anwältin",
+    "german": "die Anwältin",
     "wordType": "noun",
     "article": "die",
     "plural": "die Anwältinnen",
@@ -15218,21 +14210,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Anwältin (AKK) für den Alltag.",
-        "en": "I need Anwältin for everyday life."
+        "de": "Die Anwältin (NOM) verteidigt ihren Mandanten.",
+        "en": "The lawyer defends her client."
       },
       {
-        "de": "Anwältin hilft dem Menschen (DAT) im Alltag.",
-        "en": "Anwältin helps people in everyday life."
+        "de": "Ich habe einen Termin bei einer Anwältin (DAT).",
+        "en": "I have an appointment with a lawyer."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Anwältin (AKK) regelmäßig?",
-      "en": "Do you use Anwältin regularly?"
+      "de": "Was kostet ein Gespräch mit der Anwältin?",
+      "en": "How much does a consultation with the lawyer cost?"
     }
   },
   {
-    "german": "Klage",
+    "german": "die Klage",
     "wordType": "noun",
     "article": "die",
     "plural": "die Klagen",
@@ -15244,21 +14236,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Klage (AKK) für den Alltag.",
-        "en": "I need Klage for everyday life."
+        "de": "Die Nachbarn reichen eine Klage (AKK) gegen die Firma ein.",
+        "en": "The neighbours file a lawsuit against the company."
       },
       {
-        "de": "Klage hilft dem Menschen (DAT) im Alltag.",
-        "en": "Klage helps people in everyday life."
+        "de": "Das Gericht hat die Klage (AKK) abgewiesen.",
+        "en": "The court dismissed the lawsuit."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Klage (AKK) regelmäßig?",
-      "en": "Do you use Klage regularly?"
+      "de": "Warum hat er Klage erhoben?",
+      "en": "Why did he file a lawsuit?"
     }
   },
   {
-    "german": "Urteil",
+    "german": "das Urteil",
     "wordType": "noun",
     "article": "das",
     "plural": "die Urteile",
@@ -15270,21 +14262,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Urteil (AKK) für den Alltag.",
-        "en": "I need Urteil for everyday life."
+        "de": "Das Urteil (NOM) wird morgen verkündet.",
+        "en": "The verdict will be announced tomorrow."
       },
       {
-        "de": "Urteil hilft dem Menschen (DAT) im Alltag.",
-        "en": "Urteil helps people in everyday life."
+        "de": "Bilde dir kein Urteil (AKK), bevor du alles weißt.",
+        "en": "Don't make a judgement before you know everything."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Urteil (AKK) regelmäßig?",
-      "en": "Do you use Urteil regularly?"
+      "de": "Bist du mit dem Urteil einverstanden?",
+      "en": "Do you agree with the verdict?"
     }
   },
   {
-    "german": "Beweis",
+    "german": "der Beweis",
     "wordType": "noun",
     "article": "der",
     "plural": "die Beweise",
@@ -15296,21 +14288,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Beweis (AKK) für den Alltag.",
-        "en": "I need Beweis for everyday life."
+        "de": "Die Polizei hat keine Beweise (AKK) gefunden.",
+        "en": "The police found no evidence."
       },
       {
-        "de": "Beweis hilft dem Menschen (DAT) im Alltag.",
-        "en": "Beweis helps people in everyday life."
+        "de": "Das Foto ist ein klarer Beweis (NOM).",
+        "en": "The photo is clear evidence."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Beweis (AKK) regelmäßig?",
-      "en": "Do you use Beweis regularly?"
+      "de": "Gibt es einen Beweis dafür?",
+      "en": "Is there any proof of that?"
     }
   },
   {
-    "german": "Zeuge",
+    "german": "der Zeuge",
     "wordType": "noun",
     "article": "der",
     "plural": "die Zeugen",
@@ -15322,21 +14314,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Zeuge (AKK) für den Alltag.",
-        "en": "I need Zeuge for everyday life."
+        "de": "Der Zeuge (NOM) hat den Unfall genau gesehen.",
+        "en": "The witness saw the accident clearly."
       },
       {
-        "de": "Zeuge hilft dem Menschen (DAT) im Alltag.",
-        "en": "Zeuge helps people in everyday life."
+        "de": "Die Polizei sucht Zeugen (AKK).",
+        "en": "The police are looking for witnesses."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Zeuge (AKK) regelmäßig?",
-      "en": "Do you use Zeuge regularly?"
+      "de": "Warst du schon mal Zeuge eines Unfalls?",
+      "en": "Have you ever witnessed an accident?"
     }
   },
   {
-    "german": "Prozess",
+    "german": "der Prozess",
     "wordType": "noun",
     "article": "der",
     "plural": "die Prozesse",
@@ -15348,21 +14340,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Prozess (AKK) für den Alltag.",
-        "en": "I need Prozess for everyday life."
+        "de": "Der Prozess (NOM) dauert schon drei Monate.",
+        "en": "The trial has been going on for three months."
       },
       {
-        "de": "Prozess hilft dem Menschen (DAT) im Alltag.",
-        "en": "Prozess helps people in everyday life."
+        "de": "Lernen ist ein langer Prozess.",
+        "en": "Learning is a long process."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Prozess (AKK) regelmäßig?",
-      "en": "Do you use Prozess regularly?"
+      "de": "Wie lange dauert der Prozess?",
+      "en": "How long does the process take?"
     }
   },
   {
-    "german": "Schuld",
+    "german": "die Schuld",
     "wordType": "noun",
     "article": "die",
     "plural": "die Schulden",
@@ -15374,47 +14366,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schuld (AKK) für den Alltag.",
-        "en": "I need Schuld for everyday life."
+        "de": "Es ist nicht deine Schuld.",
+        "en": "It's not your fault."
       },
       {
-        "de": "Schuld hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schuld helps people in everyday life."
+        "de": "Er hat Schulden (AKK) bei der Bank.",
+        "en": "He has debts with the bank."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schuld (AKK) regelmäßig?",
-      "en": "Do you use Schuld regularly?"
+      "de": "Wer hat Schuld an dem Unfall?",
+      "en": "Who is to blame for the accident?"
     }
   },
   {
-    "german": "Verantwortung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Verantwortungen",
-    "english": "responsibility",
-    "level": "B1",
-    "related": [
-      "die Pflicht",
-      "übernehmen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Verantwortung (AKK) für den Alltag.",
-        "en": "I need Verantwortung for everyday life."
-      },
-      {
-        "de": "Verantwortung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Verantwortung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Verantwortung (AKK) regelmäßig?",
-      "en": "Do you use Verantwortung regularly?"
-    }
-  },
-  {
-    "german": "Pflicht",
+    "german": "die Pflicht",
     "wordType": "noun",
     "article": "die",
     "plural": "die Pflichten",
@@ -15426,21 +14392,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Pflicht (AKK) für den Alltag.",
-        "en": "I need Pflicht for everyday life."
+        "de": "In Deutschland gibt es eine Schulpflicht.",
+        "en": "In Germany school attendance is compulsory."
       },
       {
-        "de": "Pflicht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Pflicht helps people in everyday life."
+        "de": "Es ist meine Pflicht (NOM), dir zu helfen.",
+        "en": "It's my duty to help you."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Pflicht (AKK) regelmäßig?",
-      "en": "Do you use Pflicht regularly?"
+      "de": "Welche Pflichten hast du zu Hause?",
+      "en": "What duties do you have at home?"
     }
   },
   {
-    "german": "Rechte",
+    "german": "die Rechte",
     "wordType": "noun",
     "article": "die",
     "plural": "die Rechte",
@@ -15452,69 +14418,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Rechte (AKK) für den Alltag.",
-        "en": "I need Rechte for everyday life."
+        "de": "Die Rechte (AKK) der Arbeitnehmer stehen im Gesetz.",
+        "en": "Employees' rights are set out in law."
       },
       {
-        "de": "Rechte hilft dem Menschen (DAT) im Alltag.",
-        "en": "Rechte helps people in everyday life."
+        "de": "Die Organisation kämpft für die Rechte (AKK) von Kindern.",
+        "en": "The organisation fights for children's rights."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Rechte (AKK) regelmäßig?",
-      "en": "Do you use Rechte regularly?"
-    }
-  },
-  {
-    "german": "Verbot",
-    "wordType": "noun",
-    "article": "das",
-    "plural": "die Verbote",
-    "english": "ban/prohibition",
-    "level": "B1",
-    "related": [
-      "verbieten",
-      "das Gesetz"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Verbot (AKK) für den Alltag.",
-        "en": "I need Verbot for everyday life."
-      },
-      {
-        "de": "Verbot hilft dem Menschen (DAT) im Alltag.",
-        "en": "Verbot helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Verbot (AKK) regelmäßig?",
-      "en": "Do you use Verbot regularly?"
-    }
-  },
-  {
-    "german": "Erlaubnis",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Erlaubnisse",
-    "english": "permission",
-    "level": "B1",
-    "related": [
-      "erlauben",
-      "beantragen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Erlaubnis (AKK) für den Alltag.",
-        "en": "I need Erlaubnis for everyday life."
-      },
-      {
-        "de": "Erlaubnis hilft dem Menschen (DAT) im Alltag.",
-        "en": "Erlaubnis helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Erlaubnis (AKK) regelmäßig?",
-      "en": "Do you use Erlaubnis regularly?"
+      "de": "Kennst du deine Rechte als Mieter?",
+      "en": "Do you know your rights as a tenant?"
     }
   },
   {
@@ -15530,17 +14444,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders rechtmäßig (NOM).",
-        "en": "That is particularly rechtmäßig."
+        "de": "Er ist der rechtmäßige Besitzer des Hauses (GEN).",
+        "en": "He is the lawful owner of the house."
       },
       {
-        "de": "Viele Menschen finden diese Idee rechtmäßig (AKK).",
-        "en": "Many people find this idea rechtmäßig."
+        "de": "Das Gericht hat entschieden, dass die Kündigung rechtmäßig war.",
+        "en": "The court ruled that the dismissal was lawful."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das rechtmäßig (NOM)?",
-      "en": "Do you find that rechtmäßig?"
+      "de": "War die Entscheidung rechtmäßig?",
+      "en": "Was the decision lawful?"
     }
   },
   {
@@ -15556,17 +14470,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders legal (NOM).",
-        "en": "That is particularly legal."
+        "de": "In Deutschland ist das legal.",
+        "en": "That is legal in Germany."
       },
       {
-        "de": "Viele Menschen finden diese Idee legal (AKK).",
-        "en": "Many people find this idea legal."
+        "de": "Er arbeitet legal mit einer Arbeitserlaubnis (DAT).",
+        "en": "He works legally with a work permit."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das legal (NOM)?",
-      "en": "Do you find that legal?"
+      "de": "Ist es legal, hier zu campen?",
+      "en": "Is it legal to camp here?"
     }
   },
   {
@@ -15582,17 +14496,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte klagen heute üben (AKK).",
-        "en": "I would like to practise klagen today."
+        "de": "Der Mieter klagt gegen den Vermieter (AKK).",
+        "en": "The tenant is suing the landlord."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Sie klagt oft über Rückenschmerzen (AKK).",
+        "en": "She often complains of back pain."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du klagen heute (AKK) erklären?",
-      "en": "Can you explain klagen today?"
+      "de": "Worüber klagst du?",
+      "en": "What are you complaining about?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geklagt"
     }
   },
   {
@@ -15608,21 +14526,25 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte beweisen heute üben (AKK).",
-        "en": "I would like to practise beweisen today."
+        "de": "Kannst du das beweisen?",
+        "en": "Can you prove that?"
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Der Anwalt hat die Unschuld (AKK) seines Mandanten bewiesen.",
+        "en": "The lawyer proved his client's innocence."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du beweisen heute (AKK) erklären?",
-      "en": "Can you explain beweisen today?"
+      "de": "Wie willst du beweisen, dass du recht hast?",
+      "en": "How do you intend to prove you're right?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "bewiesen"
     }
   },
   {
-    "german": "Abenteuer",
+    "german": "das Abenteuer",
     "wordType": "noun",
     "article": "das",
     "plural": "die Abenteuer",
@@ -15634,21 +14556,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Abenteuer (AKK) für den Alltag.",
-        "en": "I need Abenteuer for everyday life."
+        "de": "Die Reise durch Afrika war ein echtes Abenteuer.",
+        "en": "The trip through Africa was a real adventure."
       },
       {
-        "de": "Abenteuer hilft dem Menschen (DAT) im Alltag.",
-        "en": "Abenteuer helps people in everyday life."
+        "de": "Die Kinder lieben Geschichten über Abenteuer (AKK).",
+        "en": "The children love adventure stories."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Abenteuer (AKK) regelmäßig?",
-      "en": "Do you use Abenteuer regularly?"
+      "de": "Was war dein größtes Abenteuer?",
+      "en": "What was your biggest adventure?"
     }
   },
   {
-    "german": "Entdeckungsreise",
+    "german": "die Entdeckungsreise",
     "wordType": "noun",
     "article": "die",
     "plural": "die Entdeckungsreisen",
@@ -15660,21 +14582,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Entdeckungsreise (AKK) für den Alltag.",
-        "en": "I need Entdeckungsreise for everyday life."
+        "de": "Kolumbus machte eine Entdeckungsreise (AKK) nach Westen.",
+        "en": "Columbus made a voyage of discovery to the west."
       },
       {
-        "de": "Entdeckungsreise hilft dem Menschen (DAT) im Alltag.",
-        "en": "Entdeckungsreise helps people in everyday life."
+        "de": "Der Besuch im Museum wird für die Kinder zur Entdeckungsreise (DAT).",
+        "en": "The museum visit becomes a voyage of discovery for the children."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Entdeckungsreise (AKK) regelmäßig?",
-      "en": "Do you use Entdeckungsreise regularly?"
+      "de": "Wohin würdest du eine Entdeckungsreise machen?",
+      "en": "Where would you go on a voyage of discovery?"
     }
   },
   {
-    "german": "Reiseziel",
+    "german": "das Reiseziel",
     "wordType": "noun",
     "article": "das",
     "plural": "die Reiseziele",
@@ -15686,21 +14608,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Reiseziel (AKK) für den Alltag.",
-        "en": "I need Reiseziel for everyday life."
+        "de": "Italien ist ein beliebtes Reiseziel.",
+        "en": "Italy is a popular destination."
       },
       {
-        "de": "Reiseziel hilft dem Menschen (DAT) im Alltag.",
-        "en": "Reiseziel helps people in everyday life."
+        "de": "Wir haben unser Reiseziel (AKK) am Abend erreicht.",
+        "en": "We reached our destination in the evening."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Reiseziel (AKK) regelmäßig?",
-      "en": "Do you use Reiseziel regularly?"
+      "de": "Was ist dein nächstes Reiseziel?",
+      "en": "What is your next destination?"
     }
   },
   {
-    "german": "Reiseroute",
+    "german": "die Reiseroute",
     "wordType": "noun",
     "article": "die",
     "plural": "die Reiserouten",
@@ -15712,21 +14634,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Reiseroute (AKK) für den Alltag.",
-        "en": "I need Reiseroute for everyday life."
+        "de": "Wir planen die Reiseroute (AKK) durch Skandinavien.",
+        "en": "We're planning the route through Scandinavia."
       },
       {
-        "de": "Reiseroute hilft dem Menschen (DAT) im Alltag.",
-        "en": "Reiseroute helps people in everyday life."
+        "de": "Die Reiseroute (NOM) führt an der Küste entlang.",
+        "en": "The route runs along the coast."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Reiseroute (AKK) regelmäßig?",
-      "en": "Do you use Reiseroute regularly?"
+      "de": "Hast du die Reiseroute schon geplant?",
+      "en": "Have you planned the route yet?"
     }
   },
   {
-    "german": "Grenzübergang",
+    "german": "der Grenzübergang",
     "wordType": "noun",
     "article": "der",
     "plural": "die Grenzübergänge",
@@ -15738,21 +14660,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Grenzübergang (AKK) für den Alltag.",
-        "en": "I need Grenzübergang for everyday life."
+        "de": "Am Grenzübergang (DAT) mussten wir eine Stunde warten.",
+        "en": "We had to wait an hour at the border crossing."
       },
       {
-        "de": "Grenzübergang hilft dem Menschen (DAT) im Alltag.",
-        "en": "Grenzübergang helps people in everyday life."
+        "de": "Der Grenzübergang (NOM) ist nachts geschlossen.",
+        "en": "The border crossing is closed at night."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Grenzübergang (AKK) regelmäßig?",
-      "en": "Do you use Grenzübergang regularly?"
+      "de": "Wo ist der nächste Grenzübergang?",
+      "en": "Where is the nearest border crossing?"
     }
   },
   {
-    "german": "Einreise",
+    "german": "die Einreise",
     "wordType": "noun",
     "article": "die",
     "plural": "die Einreisen",
@@ -15764,21 +14686,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Einreise (AKK) für den Alltag.",
-        "en": "I need Einreise for everyday life."
+        "de": "Für die Einreise (AKK) braucht man einen gültigen Pass.",
+        "en": "You need a valid passport for entry."
       },
       {
-        "de": "Einreise hilft dem Menschen (DAT) im Alltag.",
-        "en": "Einreise helps people in everyday life."
+        "de": "Bei der Einreise (DAT) wird das Gepäck kontrolliert.",
+        "en": "Luggage is checked on entry."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Einreise (AKK) regelmäßig?",
-      "en": "Do you use Einreise regularly?"
+      "de": "Welche Dokumente brauche ich für die Einreise?",
+      "en": "Which documents do I need for entry?"
     }
   },
   {
-    "german": "Ausreise",
+    "german": "die Ausreise",
     "wordType": "noun",
     "article": "die",
     "plural": "die Ausreisen",
@@ -15790,21 +14712,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Ausreise (AKK) für den Alltag.",
-        "en": "I need Ausreise for everyday life."
+        "de": "Vor der Ausreise (DAT) muss man die Steuern bezahlen.",
+        "en": "You have to pay the taxes before leaving the country."
       },
       {
-        "de": "Ausreise hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ausreise helps people in everyday life."
+        "de": "Die Ausreise (NOM) war problemlos.",
+        "en": "Leaving the country was problem-free."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Ausreise (AKK) regelmäßig?",
-      "en": "Do you use Ausreise regularly?"
+      "de": "Wann ist deine Ausreise geplant?",
+      "en": "When are you planning to leave the country?"
     }
   },
   {
-    "german": "Visum",
+    "german": "das Visum",
     "wordType": "noun",
     "article": "das",
     "plural": "die Visa",
@@ -15816,21 +14738,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Visum (AKK) für den Alltag.",
-        "en": "I need Visum for everyday life."
+        "de": "Für die USA brauche ich ein Visum.",
+        "en": "I need a visa for the USA."
       },
       {
-        "de": "Visum hilft dem Menschen (DAT) im Alltag.",
-        "en": "Visum helps people in everyday life."
+        "de": "Das Visum (NOM) ist drei Monate gültig.",
+        "en": "The visa is valid for three months."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Visum (AKK) regelmäßig?",
-      "en": "Do you use Visum regularly?"
+      "de": "Wie lange dauert es, ein Visum zu bekommen?",
+      "en": "How long does it take to get a visa?"
     }
   },
   {
-    "german": "Reiseversicherung",
+    "german": "die Reiseversicherung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Reiseversicherungen",
@@ -15842,21 +14764,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Reiseversicherung (AKK) für den Alltag.",
-        "en": "I need Reiseversicherung for everyday life."
+        "de": "Vor dem Urlaub schließe ich eine Reiseversicherung (AKK) ab.",
+        "en": "Before the holiday I take out travel insurance."
       },
       {
-        "de": "Reiseversicherung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Reiseversicherung helps people in everyday life."
+        "de": "Die Reiseversicherung (NOM) zahlt bei Krankheit im Ausland.",
+        "en": "The travel insurance pays if you get ill abroad."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Reiseversicherung (AKK) regelmäßig?",
-      "en": "Do you use Reiseversicherung regularly?"
+      "de": "Hast du eine Reiseversicherung?",
+      "en": "Do you have travel insurance?"
     }
   },
   {
-    "german": "Reiseveranstalter",
+    "german": "der Reiseveranstalter",
     "wordType": "noun",
     "article": "der",
     "plural": "die Reiseveranstalter",
@@ -15868,21 +14790,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Reiseveranstalter (AKK) für den Alltag.",
-        "en": "I need Reiseveranstalter for everyday life."
+        "de": "Der Reiseveranstalter (NOM) hat die Reise leider abgesagt.",
+        "en": "Unfortunately the tour operator cancelled the trip."
       },
       {
-        "de": "Reiseveranstalter hilft dem Menschen (DAT) im Alltag.",
-        "en": "Reiseveranstalter helps people in everyday life."
+        "de": "Wir buchen bei einem bekannten Reiseveranstalter (DAT).",
+        "en": "We're booking with a well-known tour operator."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Reiseveranstalter (AKK) regelmäßig?",
-      "en": "Do you use Reiseveranstalter regularly?"
+      "de": "Mit welchem Reiseveranstalter bist du gereist?",
+      "en": "Which tour operator did you travel with?"
     }
   },
   {
-    "german": "Küstengebiet",
+    "german": "das Küstengebiet",
     "wordType": "noun",
     "article": "das",
     "plural": "die Küstengebiete",
@@ -15894,21 +14816,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Küstengebiet (AKK) für den Alltag.",
-        "en": "I need Küstengebiet for everyday life."
+        "de": "Im Küstengebiet (DAT) ist das Klima milder.",
+        "en": "The climate is milder in the coastal region."
       },
       {
-        "de": "Küstengebiet hilft dem Menschen (DAT) im Alltag.",
-        "en": "Küstengebiet helps people in everyday life."
+        "de": "Viele Touristen besuchen im Sommer das Küstengebiet (AKK).",
+        "en": "Many tourists visit the coastal region in summer."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Küstengebiet (AKK) regelmäßig?",
-      "en": "Do you use Küstengebiet regularly?"
+      "de": "Wohnst du lieber im Küstengebiet oder in den Bergen?",
+      "en": "Would you rather live on the coast or in the mountains?"
     }
   },
   {
-    "german": "Gebirgsregion",
+    "german": "die Gebirgsregion",
     "wordType": "noun",
     "article": "die",
     "plural": "die Gebirgsregionen",
@@ -15920,21 +14842,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gebirgsregion (AKK) für den Alltag.",
-        "en": "I need Gebirgsregion for everyday life."
+        "de": "In der Gebirgsregion (DAT) schneit es oft schon im Oktober.",
+        "en": "In the mountain region it often snows as early as October."
       },
       {
-        "de": "Gebirgsregion hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gebirgsregion helps people in everyday life."
+        "de": "Die Gebirgsregion (NOM) ist ideal zum Wandern.",
+        "en": "The mountain region is ideal for hiking."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gebirgsregion (AKK) regelmäßig?",
-      "en": "Do you use Gebirgsregion regularly?"
+      "de": "Welche Gebirgsregion möchtest du besuchen?",
+      "en": "Which mountain region would you like to visit?"
     }
   },
   {
-    "german": "Wanderweg",
+    "german": "der Wanderweg",
     "wordType": "noun",
     "article": "der",
     "plural": "die Wanderwege",
@@ -15946,21 +14868,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Wanderweg (AKK) für den Alltag.",
-        "en": "I need Wanderweg for everyday life."
+        "de": "Der Wanderweg (NOM) ist gut markiert.",
+        "en": "The hiking trail is well marked."
       },
       {
-        "de": "Wanderweg hilft dem Menschen (DAT) im Alltag.",
-        "en": "Wanderweg helps people in everyday life."
+        "de": "Wir folgen dem Wanderweg (DAT) bis zum See.",
+        "en": "We follow the hiking trail to the lake."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Wanderweg (AKK) regelmäßig?",
-      "en": "Do you use Wanderweg regularly?"
+      "de": "Wie lang ist der Wanderweg?",
+      "en": "How long is the hiking trail?"
     }
   },
   {
-    "german": "Landkarte",
+    "german": "die Landkarte",
     "wordType": "noun",
     "article": "die",
     "plural": "die Landkarten",
@@ -15972,21 +14894,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Landkarte (AKK) für den Alltag.",
-        "en": "I need Landkarte for everyday life."
+        "de": "Ohne Landkarte (AKK) hätten wir uns verlaufen.",
+        "en": "Without a map we would have got lost."
       },
       {
-        "de": "Landkarte hilft dem Menschen (DAT) im Alltag.",
-        "en": "Landkarte helps people in everyday life."
+        "de": "Zeig mir den Ort (AKK) auf der Landkarte (DAT).",
+        "en": "Show me the place on the map."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Landkarte (AKK) regelmäßig?",
-      "en": "Do you use Landkarte regularly?"
+      "de": "Benutzt du noch eine Landkarte oder nur das Handy?",
+      "en": "Do you still use a map or just your phone?"
     }
   },
   {
-    "german": "Expedition",
+    "german": "die Expedition",
     "wordType": "noun",
     "article": "die",
     "plural": "die Expeditionen",
@@ -15998,21 +14920,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Expedition (AKK) für den Alltag.",
-        "en": "I need Expedition for everyday life."
+        "de": "Die Expedition (NOM) zum Nordpol dauerte zwei Monate.",
+        "en": "The expedition to the North Pole lasted two months."
       },
       {
-        "de": "Expedition hilft dem Menschen (DAT) im Alltag.",
-        "en": "Expedition helps people in everyday life."
+        "de": "Er nimmt an einer Expedition (DAT) in den Regenwald teil.",
+        "en": "He's taking part in an expedition to the rainforest."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Expedition (AKK) regelmäßig?",
-      "en": "Do you use Expedition regularly?"
+      "de": "Würdest du an einer Expedition teilnehmen?",
+      "en": "Would you take part in an expedition?"
     }
   },
   {
-    "german": "Reisebericht",
+    "german": "der Reisebericht",
     "wordType": "noun",
     "article": "der",
     "plural": "die Reiseberichte",
@@ -16024,17 +14946,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Reisebericht (AKK) für den Alltag.",
-        "en": "I need Reisebericht for everyday life."
+        "de": "Sie schreibt einen Reisebericht (AKK) für ihren Blog.",
+        "en": "She's writing a travel report for her blog."
       },
       {
-        "de": "Reisebericht hilft dem Menschen (DAT) im Alltag.",
-        "en": "Reisebericht helps people in everyday life."
+        "de": "Der Reisebericht (NOM) macht Lust auf Urlaub.",
+        "en": "The travel report makes you want to go on holiday."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Reisebericht (AKK) regelmäßig?",
-      "en": "Do you use Reisebericht regularly?"
+      "de": "Liest du gern Reiseberichte?",
+      "en": "Do you like reading travel reports?"
     }
   },
   {
@@ -16050,17 +14972,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte erkunden heute üben (AKK).",
-        "en": "I would like to practise erkunden today."
+        "de": "Am ersten Tag erkunden wir die Altstadt (AKK) zu Fuß.",
+        "en": "On the first day we explore the old town on foot."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Mit dem Fahrrad (DAT) kann man die Gegend (AKK) gut erkunden.",
+        "en": "You can explore the area well by bike."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du erkunden heute (AKK) erklären?",
-      "en": "Can you explain erkunden today?"
+      "de": "Welche Stadt möchtest du gern erkunden?",
+      "en": "Which city would you like to explore?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erkundet"
     }
   },
   {
@@ -16076,17 +15002,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte überqueren heute üben (AKK).",
-        "en": "I would like to practise überqueren today."
+        "de": "Wir überqueren die Grenze (AKK) nach Österreich.",
+        "en": "We cross the border into Austria."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Überquere die Straße (AKK) nur bei Grün!",
+        "en": "Only cross the road when the light is green!"
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du überqueren heute (AKK) erklären?",
-      "en": "Can you explain überqueren today?"
+      "de": "Wie lange dauert es, den See zu überqueren?",
+      "en": "How long does it take to cross the lake?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "überquert"
     }
   },
   {
@@ -16102,17 +15032,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders abgelegen (NOM).",
-        "en": "That is particularly abgelegen."
+        "de": "Das Hotel liegt in einem abgelegenen Tal (DAT).",
+        "en": "The hotel is in a remote valley."
       },
       {
-        "de": "Viele Menschen finden diese Idee abgelegen (AKK).",
-        "en": "Many people find this idea abgelegen."
+        "de": "Ohne Auto ist das Dorf sehr abgelegen.",
+        "en": "Without a car the village is very remote."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das abgelegen (NOM)?",
-      "en": "Do you find that abgelegen?"
+      "de": "Würdest du gern in einer abgelegenen Gegend wohnen?",
+      "en": "Would you like to live in a remote area?"
     }
   },
   {
@@ -16128,21 +15058,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders unvergesslich (NOM).",
-        "en": "That is particularly unvergesslich."
+        "de": "Die Reise nach Island war ein unvergessliches Erlebnis.",
+        "en": "The trip to Iceland was an unforgettable experience."
       },
       {
-        "de": "Viele Menschen finden diese Idee unvergesslich (AKK).",
-        "en": "Many people find this idea unvergesslich."
+        "de": "Danke für den unvergesslichen Abend (AKK)!",
+        "en": "Thank you for the unforgettable evening!"
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das unvergesslich (NOM)?",
-      "en": "Do you find that unvergesslich?"
+      "de": "Was war dein unvergesslichster Urlaub?",
+      "en": "What was your most unforgettable holiday?"
     }
   },
   {
-    "german": "Zielsetzung",
+    "german": "die Zielsetzung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Zielsetzungen",
@@ -16154,21 +15084,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Zielsetzung (AKK) für den Alltag.",
-        "en": "I need Zielsetzung for everyday life."
+        "de": "Eine klare Zielsetzung (NOM) hilft beim Lernen.",
+        "en": "Clear goal setting helps with learning."
       },
       {
-        "de": "Zielsetzung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Zielsetzung helps people in everyday life."
+        "de": "Die Zielsetzung (NOM) des Projekts ist ehrgeizig.",
+        "en": "The project's objectives are ambitious."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Zielsetzung (AKK) regelmäßig?",
-      "en": "Do you use Zielsetzung regularly?"
+      "de": "Wie wichtig ist dir Zielsetzung?",
+      "en": "How important is goal setting to you?"
     }
   },
   {
-    "german": "Selbstvertrauen",
+    "german": "das Selbstvertrauen",
     "wordType": "noun",
     "article": "das",
     "plural": "die Selbstvertrauen",
@@ -16180,21 +15110,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Selbstvertrauen (AKK) für den Alltag.",
-        "en": "I need Selbstvertrauen for everyday life."
+        "de": "Nach dem Kurs hat sie mehr Selbstvertrauen.",
+        "en": "After the course she has more self-confidence."
       },
       {
-        "de": "Selbstvertrauen hilft dem Menschen (DAT) im Alltag.",
-        "en": "Selbstvertrauen helps people in everyday life."
+        "de": "Erfolg stärkt das Selbstvertrauen (AKK).",
+        "en": "Success boosts self-confidence."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Selbstvertrauen (AKK) regelmäßig?",
-      "en": "Do you use Selbstvertrauen regularly?"
+      "de": "Wie kann man sein Selbstvertrauen stärken?",
+      "en": "How can you boost your self-confidence?"
     }
   },
   {
-    "german": "Stärke",
+    "german": "die Stärke",
     "wordType": "noun",
     "article": "die",
     "plural": "die Stärken",
@@ -16206,21 +15136,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Stärke (AKK) für den Alltag.",
-        "en": "I need Stärke for everyday life."
+        "de": "Teamarbeit ist eine meiner Stärken.",
+        "en": "Teamwork is one of my strengths."
       },
       {
-        "de": "Stärke hilft dem Menschen (DAT) im Alltag.",
-        "en": "Stärke helps people in everyday life."
+        "de": "Nennen Sie bitte Ihre größte Stärke (AKK).",
+        "en": "Please name your greatest strength."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Stärke (AKK) regelmäßig?",
-      "en": "Do you use Stärke regularly?"
+      "de": "Was ist deine größte Stärke?",
+      "en": "What is your greatest strength?"
     }
   },
   {
-    "german": "Schwäche",
+    "german": "die Schwäche",
     "wordType": "noun",
     "article": "die",
     "plural": "die Schwächen",
@@ -16232,125 +15162,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Schwäche (AKK) für den Alltag.",
-        "en": "I need Schwäche for everyday life."
+        "de": "Ungeduld ist meine größte Schwäche.",
+        "en": "Impatience is my biggest weakness."
       },
       {
-        "de": "Schwäche hilft dem Menschen (DAT) im Alltag.",
-        "en": "Schwäche helps people in everyday life."
+        "de": "Jeder Mensch hat Stärken und Schwächen.",
+        "en": "Everyone has strengths and weaknesses."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Schwäche (AKK) regelmäßig?",
-      "en": "Do you use Schwäche regularly?"
+      "de": "Wie gehst du mit deinen Schwächen um?",
+      "en": "How do you deal with your weaknesses?"
     }
   },
   {
-    "german": "Fähigkeit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Fähigkeiten",
-    "english": "ability/skill",
-    "level": "B1",
-    "related": [
-      "lernen",
-      "entwickeln"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Fähigkeit (AKK) für den Alltag.",
-        "en": "I need Fähigkeit for everyday life."
-      },
-      {
-        "de": "Fähigkeit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fähigkeit helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Fähigkeit (AKK) regelmäßig?",
-      "en": "Do you use Fähigkeit regularly?"
-    }
-  },
-  {
-    "german": "Erfahrung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Erfahrungen",
-    "english": "experience",
-    "level": "B1",
-    "related": [
-      "lernen",
-      "der Beruf"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Erfahrung (AKK) für den Alltag.",
-        "en": "I need Erfahrung for everyday life."
-      },
-      {
-        "de": "Erfahrung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Erfahrung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Erfahrung (AKK) regelmäßig?",
-      "en": "Do you use Erfahrung regularly?"
-    }
-  },
-  {
-    "german": "Gewohnheit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Gewohnheiten",
-    "english": "habit",
-    "level": "B1",
-    "related": [
-      "ändern",
-      "regelmäßig"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Gewohnheit (AKK) für den Alltag.",
-        "en": "I need Gewohnheit for everyday life."
-      },
-      {
-        "de": "Gewohnheit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gewohnheit helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Gewohnheit (AKK) regelmäßig?",
-      "en": "Do you use Gewohnheit regularly?"
-    }
-  },
-  {
-    "german": "Entscheidung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Entscheidungen",
-    "english": "decision",
-    "level": "B1",
-    "related": [
-      "entscheiden",
-      "wählen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Entscheidung (AKK) für den Alltag.",
-        "en": "I need Entscheidung for everyday life."
-      },
-      {
-        "de": "Entscheidung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Entscheidung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Entscheidung (AKK) regelmäßig?",
-      "en": "Do you use Entscheidung regularly?"
-    }
-  },
-  {
-    "german": "Motivation",
+    "german": "die Motivation",
     "wordType": "noun",
     "article": "die",
     "plural": "die Motivationen",
@@ -16362,21 +15188,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Motivation (AKK) für den Alltag.",
-        "en": "I need Motivation for everyday life."
+        "de": "Ohne Motivation (AKK) lernt man nicht gut.",
+        "en": "You don't learn well without motivation."
       },
       {
-        "de": "Motivation hilft dem Menschen (DAT) im Alltag.",
-        "en": "Motivation helps people in everyday life."
+        "de": "Die Motivation (NOM) im Team ist sehr hoch.",
+        "en": "Motivation in the team is very high."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Motivation (AKK) regelmäßig?",
-      "en": "Do you use Motivation regularly?"
+      "de": "Was ist deine Motivation, Deutsch zu lernen?",
+      "en": "What is your motivation for learning German?"
     }
   },
   {
-    "german": "Erfolg",
+    "german": "der Erfolg",
     "wordType": "noun",
     "article": "der",
     "plural": "die Erfolge",
@@ -16388,21 +15214,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Erfolg (AKK) für den Alltag.",
-        "en": "I need Erfolg for everyday life."
+        "de": "Viel Erfolg bei der Prüfung (DAT)!",
+        "en": "Good luck in the exam!"
       },
       {
-        "de": "Erfolg hilft dem Menschen (DAT) im Alltag.",
-        "en": "Erfolg helps people in everyday life."
+        "de": "Der Erfolg (NOM) kam nach vielen Jahren harter Arbeit.",
+        "en": "Success came after many years of hard work."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Erfolg (AKK) regelmäßig?",
-      "en": "Do you use Erfolg regularly?"
+      "de": "Was bedeutet Erfolg für dich?",
+      "en": "What does success mean to you?"
     }
   },
   {
-    "german": "Misserfolg",
+    "german": "der Misserfolg",
     "wordType": "noun",
     "article": "der",
     "plural": "die Misserfolge",
@@ -16414,47 +15240,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Misserfolg (AKK) für den Alltag.",
-        "en": "I need Misserfolg for everyday life."
+        "de": "Aus einem Misserfolg (DAT) kann man viel lernen.",
+        "en": "You can learn a lot from a failure."
       },
       {
-        "de": "Misserfolg hilft dem Menschen (DAT) im Alltag.",
-        "en": "Misserfolg helps people in everyday life."
+        "de": "Der Film war ein Misserfolg (NOM) an der Kinokasse.",
+        "en": "The film was a box-office failure."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Misserfolg (AKK) regelmäßig?",
-      "en": "Do you use Misserfolg regularly?"
+      "de": "Wie gehst du mit Misserfolgen um?",
+      "en": "How do you deal with failure?"
     }
   },
   {
-    "german": "Fortbildung",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Fortbildungen",
-    "english": "further training",
-    "level": "B1",
-    "related": [
-      "lernen",
-      "der Beruf"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Fortbildung (AKK) für den Alltag.",
-        "en": "I need Fortbildung for everyday life."
-      },
-      {
-        "de": "Fortbildung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Fortbildung helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Fortbildung (AKK) regelmäßig?",
-      "en": "Do you use Fortbildung regularly?"
-    }
-  },
-  {
-    "german": "Zeitmanagement",
+    "german": "das Zeitmanagement",
     "wordType": "noun",
     "article": "das",
     "plural": "die Zeitmanagements",
@@ -16466,47 +15266,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Zeitmanagement (AKK) für den Alltag.",
-        "en": "I need Zeitmanagement for everyday life."
+        "de": "Gutes Zeitmanagement ist im Studium wichtig.",
+        "en": "Good time management is important at university."
       },
       {
-        "de": "Zeitmanagement hilft dem Menschen (DAT) im Alltag.",
-        "en": "Zeitmanagement helps people in everyday life."
+        "de": "Im Seminar lernen wir Tipps zum Zeitmanagement (DAT).",
+        "en": "In the seminar we learn tips on time management."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Zeitmanagement (AKK) regelmäßig?",
-      "en": "Do you use Zeitmanagement regularly?"
+      "de": "Wie ist dein Zeitmanagement?",
+      "en": "How is your time management?"
     }
   },
   {
-    "german": "Lebenslauf",
-    "wordType": "noun",
-    "article": "der",
-    "plural": "die Lebensläufe",
-    "english": "curriculum vitae",
-    "level": "B1",
-    "related": [
-      "der Beruf",
-      "die Bewerbung"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Lebenslauf (AKK) für den Alltag.",
-        "en": "I need Lebenslauf for everyday life."
-      },
-      {
-        "de": "Lebenslauf hilft dem Menschen (DAT) im Alltag.",
-        "en": "Lebenslauf helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Lebenslauf (AKK) regelmäßig?",
-      "en": "Do you use Lebenslauf regularly?"
-    }
-  },
-  {
-    "german": "Priorität",
+    "german": "die Priorität",
     "wordType": "noun",
     "article": "die",
     "plural": "die Prioritäten",
@@ -16518,21 +15292,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Priorität (AKK) für den Alltag.",
-        "en": "I need Priorität for everyday life."
+        "de": "Die Gesundheit hat für mich Priorität.",
+        "en": "Health is a priority for me."
       },
       {
-        "de": "Priorität hilft dem Menschen (DAT) im Alltag.",
-        "en": "Priorität helps people in everyday life."
+        "de": "Wir müssen Prioritäten (AKK) setzen.",
+        "en": "We have to set priorities."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Priorität (AKK) regelmäßig?",
-      "en": "Do you use Priorität regularly?"
+      "de": "Was hat für dich höchste Priorität?",
+      "en": "What is your top priority?"
     }
   },
   {
-    "german": "Feedback",
+    "german": "das Feedback",
     "wordType": "noun",
     "article": "das",
     "plural": "die Feedbacks",
@@ -16544,43 +15318,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Feedback (AKK) für den Alltag.",
-        "en": "I need Feedback for everyday life."
+        "de": "Danke für dein Feedback (AKK)!",
+        "en": "Thanks for your feedback!"
       },
       {
-        "de": "Feedback hilft dem Menschen (DAT) im Alltag.",
-        "en": "Feedback helps people in everyday life."
+        "de": "Der Chef gibt mir regelmäßig Feedback.",
+        "en": "The boss gives me feedback regularly."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Feedback (AKK) regelmäßig?",
-      "en": "Do you use Feedback regularly?"
-    }
-  },
-  {
-    "german": "entscheiden",
-    "wordType": "verb",
-    "article": "",
-    "plural": "",
-    "english": "to decide",
-    "level": "B1",
-    "related": [
-      "die Wahl",
-      "die Entscheidung"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich möchte entscheiden heute üben (AKK).",
-        "en": "I would like to practise entscheiden today."
-      },
-      {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Kannst du entscheiden heute (AKK) erklären?",
-      "en": "Can you explain entscheiden today?"
+      "de": "Wie gehst du mit negativem Feedback um?",
+      "en": "How do you deal with negative feedback?"
     }
   },
   {
@@ -16596,17 +15344,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich möchte sich verbessern heute üben (AKK).",
-        "en": "I would like to practise sich verbessern today."
+        "de": "Mein Deutsch hat sich (AKK) im letzten Jahr sehr verbessert.",
+        "en": "My German has improved a lot in the last year."
       },
       {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
+        "de": "Er möchte sich in Mathe (DAT) verbessern.",
+        "en": "He wants to improve in maths."
       }
     ],
     "practiceQuestion": {
-      "de": "Kannst du sich verbessern heute (AKK) erklären?",
-      "en": "Can you explain sich verbessern today?"
+      "de": "Wie kann ich mich beim Sprechen verbessern?",
+      "en": "How can I improve my speaking?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verbessert"
     }
   },
   {
@@ -16622,17 +15374,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders zielstrebig (NOM).",
-        "en": "That is particularly zielstrebig."
+        "de": "Sie ist sehr zielstrebig und hat ihr Studium (AKK) schnell beendet.",
+        "en": "She is very determined and finished her degree quickly."
       },
       {
-        "de": "Viele Menschen finden diese Idee zielstrebig (AKK).",
-        "en": "Many people find this idea zielstrebig."
+        "de": "Zielstrebige Mitarbeiter (NOM) sind bei Firmen beliebt.",
+        "en": "Goal-oriented employees are popular with companies."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das zielstrebig (NOM)?",
-      "en": "Do you find that zielstrebig?"
+      "de": "Würdest du dich als zielstrebig beschreiben?",
+      "en": "Would you describe yourself as goal-oriented?"
     }
   },
   {
@@ -16648,73 +15400,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders selbstbewusst (NOM).",
-        "en": "That is particularly selbstbewusst."
+        "de": "Nach dem Kurs spricht sie viel selbstbewusster.",
+        "en": "After the course she speaks much more confidently."
       },
       {
-        "de": "Viele Menschen finden diese Idee selbstbewusst (AKK).",
-        "en": "Many people find this idea selbstbewusst."
+        "de": "Er tritt im Vorstellungsgespräch (DAT) selbstbewusst auf.",
+        "en": "He comes across confidently in the job interview."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das selbstbewusst (NOM)?",
-      "en": "Do you find that selbstbewusst?"
+      "de": "Wie wird man selbstbewusster?",
+      "en": "How do you become more self-confident?"
     }
   },
   {
-    "german": "Gesellschaft",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Gesellschaften",
-    "english": "society",
-    "level": "B1",
-    "related": [
-      "sozial",
-      "die Kultur"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Gesellschaft (AKK) für den Alltag.",
-        "en": "I need Gesellschaft for everyday life."
-      },
-      {
-        "de": "Gesellschaft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gesellschaft helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Gesellschaft (AKK) regelmäßig?",
-      "en": "Do you use Gesellschaft regularly?"
-    }
-  },
-  {
-    "german": "Gemeinschaft",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Gemeinschaften",
-    "english": "community",
-    "level": "B1",
-    "related": [
-      "zusammenleben",
-      "helfen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Gemeinschaft (AKK) für den Alltag.",
-        "en": "I need Gemeinschaft for everyday life."
-      },
-      {
-        "de": "Gemeinschaft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gemeinschaft helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Gemeinschaft (AKK) regelmäßig?",
-      "en": "Do you use Gemeinschaft regularly?"
-    }
-  },
-  {
-    "german": "Gleichberechtigung",
+    "german": "die Gleichberechtigung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Gleichberechtigungen",
@@ -16726,21 +15426,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Gleichberechtigung (AKK) für den Alltag.",
-        "en": "I need Gleichberechtigung for everyday life."
+        "de": "Die Gleichberechtigung (NOM) von Mann und Frau steht im Grundgesetz.",
+        "en": "Equal rights for men and women are in the Basic Law."
       },
       {
-        "de": "Gleichberechtigung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Gleichberechtigung helps people in everyday life."
+        "de": "Wir kämpfen für Gleichberechtigung (AKK) am Arbeitsplatz.",
+        "en": "We're fighting for equal rights in the workplace."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Gleichberechtigung (AKK) regelmäßig?",
-      "en": "Do you use Gleichberechtigung regularly?"
+      "de": "Gibt es in deinem Land Gleichberechtigung?",
+      "en": "Is there equality in your country?"
     }
   },
   {
-    "german": "Armut",
+    "german": "die Armut",
     "wordType": "noun",
     "article": "die",
     "plural": "die Armut",
@@ -16752,21 +15452,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Armut (AKK) für den Alltag.",
-        "en": "I need Armut for everyday life."
+        "de": "Viele Organisationen kämpfen gegen die Armut (AKK).",
+        "en": "Many organisations fight against poverty."
       },
       {
-        "de": "Armut hilft dem Menschen (DAT) im Alltag.",
-        "en": "Armut helps people in everyday life."
+        "de": "Armut ist auch in reichen Ländern ein Problem.",
+        "en": "Poverty is a problem even in rich countries."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Armut (AKK) regelmäßig?",
-      "en": "Do you use Armut regularly?"
+      "de": "Wie kann man Armut bekämpfen?",
+      "en": "How can poverty be fought?"
     }
   },
   {
-    "german": "Reichtum",
+    "german": "der Reichtum",
     "wordType": "noun",
     "article": "der",
     "plural": "die Reichtümer",
@@ -16778,21 +15478,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Reichtum (AKK) für den Alltag.",
-        "en": "I need Reichtum for everyday life."
+        "de": "Reichtum allein macht nicht glücklich.",
+        "en": "Wealth alone doesn't make you happy."
       },
       {
-        "de": "Reichtum hilft dem Menschen (DAT) im Alltag.",
-        "en": "Reichtum helps people in everyday life."
+        "de": "Der Reichtum (NOM) des Landes kommt vom Öl.",
+        "en": "The country's wealth comes from oil."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Reichtum (AKK) regelmäßig?",
-      "en": "Do you use Reichtum regularly?"
+      "de": "Ist Reichtum für dich wichtig?",
+      "en": "Is wealth important to you?"
     }
   },
   {
-    "german": "Obdachlosigkeit",
+    "german": "die Obdachlosigkeit",
     "wordType": "noun",
     "article": "die",
     "plural": "die Obdachlosigkeiten",
@@ -16804,73 +15504,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Obdachlosigkeit (AKK) für den Alltag.",
-        "en": "I need Obdachlosigkeit for everyday life."
+        "de": "Die Obdachlosigkeit (NOM) in Großstädten nimmt zu.",
+        "en": "Homelessness in big cities is increasing."
       },
       {
-        "de": "Obdachlosigkeit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Obdachlosigkeit helps people in everyday life."
+        "de": "Der Verein hilft Menschen in der Obdachlosigkeit (DAT).",
+        "en": "The association helps homeless people."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Obdachlosigkeit (AKK) regelmäßig?",
-      "en": "Do you use Obdachlosigkeit regularly?"
+      "de": "Was kann man gegen Obdachlosigkeit tun?",
+      "en": "What can be done about homelessness?"
     }
   },
   {
-    "german": "Integration",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Integrationen",
-    "english": "integration",
-    "level": "B1",
-    "related": [
-      "integrieren",
-      "die Gesellschaft"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Integration (AKK) für den Alltag.",
-        "en": "I need Integration for everyday life."
-      },
-      {
-        "de": "Integration hilft dem Menschen (DAT) im Alltag.",
-        "en": "Integration helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Integration (AKK) regelmäßig?",
-      "en": "Do you use Integration regularly?"
-    }
-  },
-  {
-    "german": "Migration",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Migrationen",
-    "english": "migration",
-    "level": "B1",
-    "related": [
-      "einwandern",
-      "das Land"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Migration (AKK) für den Alltag.",
-        "en": "I need Migration for everyday life."
-      },
-      {
-        "de": "Migration hilft dem Menschen (DAT) im Alltag.",
-        "en": "Migration helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Migration (AKK) regelmäßig?",
-      "en": "Do you use Migration regularly?"
-    }
-  },
-  {
-    "german": "Einwanderer",
+    "german": "der Einwanderer",
     "wordType": "noun",
     "article": "der",
     "plural": "die Einwanderer",
@@ -16882,47 +15530,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Einwanderer (AKK) für den Alltag.",
-        "en": "I need Einwanderer for everyday life."
+        "de": "Viele Einwanderer (NOM) lernen in Integrationskursen Deutsch.",
+        "en": "Many immigrants learn German in integration courses."
       },
       {
-        "de": "Einwanderer hilft dem Menschen (DAT) im Alltag.",
-        "en": "Einwanderer helps people in everyday life."
+        "de": "Die Stadt unterstützt die Einwanderer (AKK) bei der Wohnungssuche.",
+        "en": "The town supports immigrants in finding housing."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Einwanderer (AKK) regelmäßig?",
-      "en": "Do you use Einwanderer regularly?"
+      "de": "Woher kommen die meisten Einwanderer in deinem Land?",
+      "en": "Where do most immigrants in your country come from?"
     }
   },
   {
-    "german": "Minderheit",
-    "wordType": "noun",
-    "article": "die",
-    "plural": "die Minderheiten",
-    "english": "minority",
-    "level": "B1",
-    "related": [
-      "die Mehrheit",
-      "schützen"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich brauche Minderheit (AKK) für den Alltag.",
-        "en": "I need Minderheit for everyday life."
-      },
-      {
-        "de": "Minderheit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Minderheit helps people in everyday life."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Benutzt du Minderheit (AKK) regelmäßig?",
-      "en": "Do you use Minderheit regularly?"
-    }
-  },
-  {
-    "german": "Bevölkerungsmehrheit",
+    "german": "die Bevölkerungsmehrheit",
     "wordType": "noun",
     "article": "die",
     "plural": "die Bevölkerungsmehrheiten",
@@ -16934,21 +15556,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Bevölkerungsmehrheit (AKK) für den Alltag.",
-        "en": "I need Bevölkerungsmehrheit for everyday life."
+        "de": "Die Bevölkerungsmehrheit (NOM) ist für das neue Gesetz.",
+        "en": "The majority of the population supports the new law."
       },
       {
-        "de": "Bevölkerungsmehrheit hilft dem Menschen (DAT) im Alltag.",
-        "en": "Bevölkerungsmehrheit helps people in everyday life."
+        "de": "Die Partei vertritt nicht die Bevölkerungsmehrheit (AKK).",
+        "en": "The party doesn't represent the majority of the population."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Bevölkerungsmehrheit (AKK) regelmäßig?",
-      "en": "Do you use Bevölkerungsmehrheit regularly?"
+      "de": "Was denkt die Bevölkerungsmehrheit darüber?",
+      "en": "What does the majority of the population think about it?"
     }
   },
   {
-    "german": "Diskriminierung",
+    "german": "die Diskriminierung",
     "wordType": "noun",
     "article": "die",
     "plural": "die Diskriminierungen",
@@ -16960,21 +15582,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Diskriminierung (AKK) für den Alltag.",
-        "en": "I need Diskriminierung for everyday life."
+        "de": "Diskriminierung am Arbeitsplatz ist verboten.",
+        "en": "Discrimination in the workplace is prohibited."
       },
       {
-        "de": "Diskriminierung hilft dem Menschen (DAT) im Alltag.",
-        "en": "Diskriminierung helps people in everyday life."
+        "de": "Das Gesetz schützt vor Diskriminierung (DAT).",
+        "en": "The law protects against discrimination."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Diskriminierung (AKK) regelmäßig?",
-      "en": "Do you use Diskriminierung regularly?"
+      "de": "Hast du schon Diskriminierung erlebt?",
+      "en": "Have you ever experienced discrimination?"
     }
   },
   {
-    "german": "Vorurteil",
+    "german": "das Vorurteil",
     "wordType": "noun",
     "article": "das",
     "plural": "die Vorurteile",
@@ -16986,21 +15608,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Vorurteil (AKK) für den Alltag.",
-        "en": "I need Vorurteil for everyday life."
+        "de": "Viele Vorurteile (NOM) entstehen aus Unwissen.",
+        "en": "Many prejudices arise from ignorance."
       },
       {
-        "de": "Vorurteil hilft dem Menschen (DAT) im Alltag.",
-        "en": "Vorurteil helps people in everyday life."
+        "de": "Wir müssen Vorurteile (AKK) abbauen.",
+        "en": "We must break down prejudices."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Vorurteil (AKK) regelmäßig?",
-      "en": "Do you use Vorurteil regularly?"
+      "de": "Welche Vorurteile gibt es über dein Land?",
+      "en": "What prejudices are there about your country?"
     }
   },
   {
-    "german": "Ehrenamt",
+    "german": "das Ehrenamt",
     "wordType": "noun",
     "article": "das",
     "plural": "die Ehrenämter",
@@ -17012,21 +15634,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Ehrenamt (AKK) für den Alltag.",
-        "en": "I need Ehrenamt for everyday life."
+        "de": "Sie arbeitet im Ehrenamt (DAT) bei der Tafel.",
+        "en": "She volunteers at the food bank."
       },
       {
-        "de": "Ehrenamt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Ehrenamt helps people in everyday life."
+        "de": "Viele Deutsche haben ein Ehrenamt (AKK).",
+        "en": "Many Germans do voluntary work."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Ehrenamt (AKK) regelmäßig?",
-      "en": "Do you use Ehrenamt regularly?"
+      "de": "Hast du ein Ehrenamt?",
+      "en": "Do you do any voluntary work?"
     }
   },
   {
-    "german": "Nachbarschaft",
+    "german": "die Nachbarschaft",
     "wordType": "noun",
     "article": "die",
     "plural": "die Nachbarschaften",
@@ -17038,21 +15660,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Nachbarschaft (AKK) für den Alltag.",
-        "en": "I need Nachbarschaft for everyday life."
+        "de": "In unserer Nachbarschaft (DAT) gibt es viele Familien mit Kindern.",
+        "en": "There are many families with children in our neighbourhood."
       },
       {
-        "de": "Nachbarschaft hilft dem Menschen (DAT) im Alltag.",
-        "en": "Nachbarschaft helps people in everyday life."
+        "de": "Die Nachbarschaft (NOM) feiert jeden Sommer ein Straßenfest.",
+        "en": "The neighbourhood holds a street party every summer."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Nachbarschaft (AKK) regelmäßig?",
-      "en": "Do you use Nachbarschaft regularly?"
+      "de": "Wie ist die Nachbarschaft bei dir?",
+      "en": "What's your neighbourhood like?"
     }
   },
   {
-    "german": "Sozialhilfe",
+    "german": "die Sozialhilfe",
     "wordType": "noun",
     "article": "die",
     "plural": "die Sozialhilfen",
@@ -17064,21 +15686,21 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Sozialhilfe (AKK) für den Alltag.",
-        "en": "I need Sozialhilfe for everyday life."
+        "de": "Er bekommt seit einem Jahr Sozialhilfe.",
+        "en": "He has been receiving social welfare for a year."
       },
       {
-        "de": "Sozialhilfe hilft dem Menschen (DAT) im Alltag.",
-        "en": "Sozialhilfe helps people in everyday life."
+        "de": "Die Sozialhilfe (NOM) hilft Menschen ohne Einkommen.",
+        "en": "Social welfare helps people without income."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Sozialhilfe (AKK) regelmäßig?",
-      "en": "Do you use Sozialhilfe regularly?"
+      "de": "Wer hat in Deutschland Anspruch auf Sozialhilfe?",
+      "en": "Who is entitled to social welfare in Germany?"
     }
   },
   {
-    "german": "Arbeitsmarkt",
+    "german": "der Arbeitsmarkt",
     "wordType": "noun",
     "article": "der",
     "plural": "die Arbeitsmärkte",
@@ -17090,43 +15712,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Ich brauche Arbeitsmarkt (AKK) für den Alltag.",
-        "en": "I need Arbeitsmarkt for everyday life."
+        "de": "Auf dem Arbeitsmarkt (DAT) werden Pflegekräfte gesucht.",
+        "en": "Care workers are in demand on the job market."
       },
       {
-        "de": "Arbeitsmarkt hilft dem Menschen (DAT) im Alltag.",
-        "en": "Arbeitsmarkt helps people in everyday life."
+        "de": "Die Lage (NOM) auf dem Arbeitsmarkt hat sich verbessert.",
+        "en": "The situation on the job market has improved."
       }
     ],
     "practiceQuestion": {
-      "de": "Benutzt du Arbeitsmarkt (AKK) regelmäßig?",
-      "en": "Do you use Arbeitsmarkt regularly?"
-    }
-  },
-  {
-    "german": "teilnehmen",
-    "wordType": "verb",
-    "article": "",
-    "plural": "",
-    "english": "to participate",
-    "level": "B1",
-    "related": [
-      "die Gemeinschaft",
-      "die Gesellschaft"
-    ],
-    "exampleSentences": [
-      {
-        "de": "Ich möchte teilnehmen heute üben (AKK).",
-        "en": "I would like to practise teilnehmen today."
-      },
-      {
-        "de": "Meine Lehrerin gibt mir (DAT) ein Beispiel.",
-        "en": "My teacher gives me an example."
-      }
-    ],
-    "practiceQuestion": {
-      "de": "Kannst du teilnehmen heute (AKK) erklären?",
-      "en": "Can you explain teilnehmen today?"
+      "de": "Wie ist der Arbeitsmarkt in deiner Branche?",
+      "en": "What's the job market like in your sector?"
     }
   },
   {
@@ -17142,17 +15738,17 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders benachteiligt (NOM).",
-        "en": "That is particularly benachteiligt."
+        "de": "Frauen werden bei der Bezahlung oft benachteiligt.",
+        "en": "Women are often disadvantaged when it comes to pay."
       },
       {
-        "de": "Viele Menschen finden diese Idee benachteiligt (AKK).",
-        "en": "Many people find this idea benachteiligt."
+        "de": "Das Projekt hilft benachteiligten Kindern (DAT).",
+        "en": "The project helps disadvantaged children."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das benachteiligt (NOM)?",
-      "en": "Do you find that benachteiligt?"
+      "de": "Welche Gruppen sind in der Gesellschaft benachteiligt?",
+      "en": "Which groups are disadvantaged in society?"
     }
   },
   {
@@ -17168,17 +15764,10619 @@ const VOCAB_B1_EXTRA = [
     ],
     "exampleSentences": [
       {
-        "de": "Das ist besonders gesellschaftlich (NOM).",
-        "en": "That is particularly gesellschaftlich."
+        "de": "Ehrenamt hat einen großen gesellschaftlichen Wert (AKK).",
+        "en": "Voluntary work has great social value."
       },
       {
-        "de": "Viele Menschen finden diese Idee gesellschaftlich (AKK).",
-        "en": "Many people find this idea gesellschaftlich."
+        "de": "Armut ist ein gesellschaftliches Problem.",
+        "en": "Poverty is a social problem."
       }
     ],
     "practiceQuestion": {
-      "de": "Findest du das gesellschaftlich (NOM)?",
-      "en": "Do you find that gesellschaftlich?"
+      "de": "Welche gesellschaftlichen Themen interessieren dich?",
+      "en": "Which social issues interest you?"
+    }
+  },
+  {
+    "german": "die Teamarbeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "teamwork",
+    "level": "B1",
+    "related": [
+      "das Team (team)",
+      "die Zusammenarbeit (cooperation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ohne gute Teamarbeit (AKK) schaffen wir das Projekt nicht rechtzeitig.",
+        "en": "Without good teamwork, we won't finish the project on time."
+      },
+      {
+        "de": "Die neue Chefin legt großen Wert auf Teamarbeit.",
+        "en": "The new boss places great value on teamwork."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie würdest du die Teamarbeit (AKK) in deiner Abteilung beschreiben?",
+      "en": "How would you describe the teamwork in your department?"
+    }
+  },
+  {
+    "german": "die Fristverlängerung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Fristverlängerungen",
+    "english": "deadline extension",
+    "level": "B1",
+    "related": [
+      "die Frist (deadline)",
+      "verlängern (to extend)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich habe beim Kunden um eine Fristverlängerung (AKK) gebeten.",
+        "en": "I asked the client for a deadline extension."
+      },
+      {
+        "de": "Ohne Fristverlängerung schaffen wir den Bericht nie bis Montag.",
+        "en": "Without a deadline extension, we'll never finish the report by Monday."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon eine Fristverlängerung (AKK) beantragt?",
+      "en": "Have you already requested a deadline extension?"
+    }
+  },
+  {
+    "german": "der Projektleiter",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Projektleiter",
+    "english": "project manager",
+    "level": "B1",
+    "related": [
+      "das Projekt (project)",
+      "leiten (to lead)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Projektleiter hat heute Morgen alle zur Besprechung eingeladen.",
+        "en": "The project manager invited everyone to the meeting this morning."
+      },
+      {
+        "de": "Sprich doch mal mit dem Projektleiter (DAT), bevor du die Zahlen änderst.",
+        "en": "Talk to the project manager before you change the figures."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer ist eigentlich der Projektleiter (NOM) für das neue Kundenprojekt?",
+      "en": "Who is actually the project manager for the new client project?"
+    }
+  },
+  {
+    "german": "die Zusammenarbeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "cooperation, collaboration",
+    "level": "B1",
+    "related": [
+      "zusammenarbeiten (to work together)",
+      "das Team (team)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Zusammenarbeit zwischen Marketing und Vertrieb läuft seit Monaten holprig.",
+        "en": "The cooperation between marketing and sales has been bumpy for months."
+      },
+      {
+        "de": "Wir freuen uns auf eine gute Zusammenarbeit (AKK) mit dem neuen Partnerunternehmen.",
+        "en": "We look forward to good cooperation with the new partner company."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie bewertest du die Zusammenarbeit (AKK) mit deinen Kollegen?",
+      "en": "How do you rate the cooperation with your colleagues?"
+    }
+  },
+  {
+    "german": "die Leistungsbeurteilung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Leistungsbeurteilungen",
+    "english": "performance review",
+    "level": "B1",
+    "related": [
+      "die Leistung (performance)",
+      "beurteilen (to assess)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei der Leistungsbeurteilung (DAT) wurde ihr Engagement besonders gelobt.",
+        "en": "During the performance review, her commitment was especially praised."
+      },
+      {
+        "de": "Jedes Jahr im Dezember steht die Leistungsbeurteilung (NOM) für alle Mitarbeiter an.",
+        "en": "Every December, the performance review for all employees is due."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was erwartest du von deiner nächsten Leistungsbeurteilung (DAT)?",
+      "en": "What do you expect from your next performance review?"
+    }
+  },
+  {
+    "german": "der Vorgesetzte",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Vorgesetzten",
+    "english": "supervisor, superior",
+    "level": "B1",
+    "related": [
+      "die Vorgesetzte (female supervisor)",
+      "der Chef (boss)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Vorgesetzter hat mir gestern ein ausführliches Feedback gegeben.",
+        "en": "My supervisor gave me detailed feedback yesterday."
+      },
+      {
+        "de": "Sie wollte den Vorschlag zuerst mit ihrem Vorgesetzten (DAT) besprechen.",
+        "en": "She wanted to discuss the suggestion with her supervisor first."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Musst du Überstunden immer mit deinem Vorgesetzten (DAT) absprechen?",
+      "en": "Do you always have to arrange overtime with your supervisor?"
+    }
+  },
+  {
+    "german": "die Meinungsverschiedenheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Meinungsverschiedenheiten",
+    "english": "disagreement, difference of opinion",
+    "level": "B1",
+    "related": [
+      "anderer Meinung sein (to disagree)",
+      "der Streit (argument)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Zwischen den beiden Teams gab es eine Meinungsverschiedenheit (AKK) über den Zeitplan.",
+        "en": "There was a disagreement between the two teams about the schedule."
+      },
+      {
+        "de": "Kleine Meinungsverschiedenheiten gehören in jedem Büro zum Alltag.",
+        "en": "Small disagreements are part of everyday life in any office."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie löst ihr Meinungsverschiedenheiten (AKK) im Team meistens?",
+      "en": "How does your team usually resolve disagreements?"
+    }
+  },
+  {
+    "german": "der Zeitdruck",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "time pressure",
+    "level": "B1",
+    "related": [
+      "die Frist (deadline)",
+      "stressig (stressful)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Unter diesem Zeitdruck (DAT) können wir die Qualität kaum noch garantieren.",
+        "en": "Under this time pressure, we can barely guarantee the quality anymore."
+      },
+      {
+        "de": "Der Zeitdruck vor der Messe war so groß, dass niemand mehr Pause machte.",
+        "en": "The time pressure before the trade fair was so great that nobody took a break anymore."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie gehst du normalerweise mit Zeitdruck (DAT) um?",
+      "en": "How do you usually deal with time pressure?"
+    }
+  },
+  {
+    "german": "die Flexibilität",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "flexibility",
+    "level": "B1",
+    "related": [
+      "flexibel (flexible)",
+      "die Anpassungsfähigkeit (adaptability)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Stellenanzeige wurde viel Flexibilität (NOM) von den Bewerbern verlangt.",
+        "en": "The job ad demanded a lot of flexibility from applicants."
+      },
+      {
+        "de": "Seine Flexibilität (AKK) bei den Arbeitszeiten schätzt das ganze Team.",
+        "en": "The whole team appreciates his flexibility with working hours."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viel Flexibilität (AKK) erwartest du von deinem Arbeitgeber?",
+      "en": "How much flexibility do you expect from your employer?"
+    }
+  },
+  {
+    "german": "der Arbeitsalltag",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "everyday work routine",
+    "level": "B1",
+    "related": [
+      "der Alltag (everyday life)",
+      "die Routine (routine)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Arbeitsalltag (DAT) bleibt oft kaum Zeit für ein längeres Gespräch.",
+        "en": "In the daily work routine, there is often barely time for a longer conversation."
+      },
+      {
+        "de": "Nach dem Urlaub fiel ihr der Arbeitsalltag (NOM) schwerer als sonst.",
+        "en": "After the vacation, the everyday work routine felt harder to her than usual."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie sieht dein typischer Arbeitsalltag (NOM) aus?",
+      "en": "What does your typical workday routine look like?"
+    }
+  },
+  {
+    "german": "die Arbeitsbelastung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Arbeitsbelastungen",
+    "english": "workload",
+    "level": "B1",
+    "related": [
+      "belasten (to burden)",
+      "der Stress (stress)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seit zwei Kollegen gekündigt haben, ist die Arbeitsbelastung (NOM) deutlich gestiegen.",
+        "en": "Since two colleagues quit, the workload has clearly increased."
+      },
+      {
+        "de": "Die hohe Arbeitsbelastung (AKK) machte vielen im Team zu schaffen.",
+        "en": "The high workload was taking a toll on many people on the team."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was würdest du gegen die hohe Arbeitsbelastung (AKK) im Team unternehmen?",
+      "en": "What would you do about the high workload on the team?"
+    }
+  },
+  {
+    "german": "die Zielvereinbarung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Zielvereinbarungen",
+    "english": "goal agreement, target agreement",
+    "level": "B1",
+    "related": [
+      "das Ziel (goal)",
+      "vereinbaren (to agree on)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Zielvereinbarung (DAT) steht, dass sie drei neue Kunden gewinnen soll.",
+        "en": "The goal agreement states that she is supposed to win three new clients."
+      },
+      {
+        "de": "Jedes Jahr treffen wir mit unserem Chef eine neue Zielvereinbarung (AKK).",
+        "en": "Every year we make a new goal agreement with our boss."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wurde deine Zielvereinbarung (NOM) für dieses Jahr schon unterschrieben?",
+      "en": "Has your goal agreement for this year already been signed?"
+    }
+  },
+  {
+    "german": "die Anerkennung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Anerkennungen",
+    "english": "recognition, appreciation",
+    "level": "B1",
+    "related": [
+      "anerkennen (to acknowledge)",
+      "das Lob (praise)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für ihren Einsatz beim Projekt bekam sie viel Anerkennung (AKK) von der Geschäftsleitung.",
+        "en": "For her commitment to the project, she received a lot of recognition from management."
+      },
+      {
+        "de": "Manchmal reicht schon ein kurzes Wort der Anerkennung (GEN), um jemanden zu motivieren.",
+        "en": "Sometimes a short word of recognition is enough to motivate someone."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bekommst du für deine Arbeit genug Anerkennung (AKK)?",
+      "en": "Do you get enough recognition for your work?"
+    }
+  },
+  {
+    "german": "der Druck",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "pressure",
+    "level": "B1",
+    "related": [
+      "unter Druck stehen (to be under pressure)",
+      "stressig (stressful)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Druck von oben wurde immer größer, je näher der Abgabetermin rückte.",
+        "en": "The pressure from above kept growing the closer the deadline got."
+      },
+      {
+        "de": "Sie lässt sich von dem Druck (DAT) im Büro nicht aus der Ruhe bringen.",
+        "en": "She doesn't let the pressure at the office rattle her."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie reagierst du, wenn du starken Druck (AKK) bei der Arbeit spürst?",
+      "en": "How do you react when you feel strong pressure at work?"
+    }
+  },
+  {
+    "german": "das Teammitglied",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Teammitglieder",
+    "english": "team member",
+    "level": "B1",
+    "related": [
+      "das Team (team)",
+      "der Kollege (colleague)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Jedes Teammitglied sollte seinen Teil der Präsentation selbst vorbereiten.",
+        "en": "Every team member should prepare their own part of the presentation."
+      },
+      {
+        "de": "Sie begrüßte das neue Teammitglied (AKK) herzlich am ersten Arbeitstag.",
+        "en": "She warmly welcomed the new team member on their first day of work."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Teammitglieder (AKK) habt ihr aktuell in eurer Abteilung?",
+      "en": "How many team members do you currently have in your department?"
+    }
+  },
+  {
+    "german": "die Hierarchie",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Hierarchien",
+    "english": "hierarchy",
+    "level": "B1",
+    "related": [
+      "die Abteilung (department)",
+      "der Rang (rank)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In diesem Start-up gibt es kaum feste Hierarchien.",
+        "en": "In this start-up there are hardly any fixed hierarchies."
+      },
+      {
+        "de": "Entscheidungen müssen hier oft durch mehrere Ebenen der Hierarchie (GEN).",
+        "en": "Decisions often have to go through several levels of the hierarchy here."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie flach ist die Hierarchie (NOM) in deinem Unternehmen?",
+      "en": "How flat is the hierarchy in your company?"
+    }
+  },
+  {
+    "german": "die Arbeitsatmosphäre",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Arbeitsatmosphären",
+    "english": "work atmosphere",
+    "level": "B1",
+    "related": [
+      "das Arbeitsklima (work climate)",
+      "angenehm (pleasant)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seit der Streit beigelegt wurde, ist die Arbeitsatmosphäre (NOM) wieder entspannt.",
+        "en": "Since the conflict was settled, the work atmosphere is relaxed again."
+      },
+      {
+        "de": "Eine schlechte Arbeitsatmosphäre (AKK) spürt man schon beim Betreten des Büros.",
+        "en": "You can sense a bad work atmosphere as soon as you enter the office."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie würdest du die Arbeitsatmosphäre (AKK) in deinem Team beschreiben?",
+      "en": "How would you describe the work atmosphere on your team?"
+    }
+  },
+  {
+    "german": "der Betriebsausflug",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Betriebsausflüge",
+    "english": "company outing",
+    "level": "B1",
+    "related": [
+      "der Betrieb (company, operation)",
+      "der Ausflug (trip)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Beim Betriebsausflug (DAT) lernte sie endlich auch Kollegen aus anderen Abteilungen kennen.",
+        "en": "At the company outing, she finally got to know colleagues from other departments too."
+      },
+      {
+        "de": "Dieses Jahr organisiert die Personalabteilung einen Betriebsausflug (AKK) ans Meer.",
+        "en": "This year HR is organizing a company outing to the sea."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wohin ging euer letzter Betriebsausflug (NOM)?",
+      "en": "Where did your last company outing go to?"
+    }
+  },
+  {
+    "german": "das Mitarbeitergespräch",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Mitarbeitergespräche",
+    "english": "employee review meeting",
+    "level": "B1",
+    "related": [
+      "der Mitarbeiter (employee)",
+      "das Gespräch (conversation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Mitarbeitergespräch (DAT) ging es vor allem um ihre Weiterentwicklung im Unternehmen.",
+        "en": "The employee review meeting was mainly about her further development in the company."
+      },
+      {
+        "de": "Vor dem Mitarbeitergespräch (DAT) war er sichtlich nervös.",
+        "en": "He was visibly nervous before the employee review meeting."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie bereitest du dich auf ein Mitarbeitergespräch (AKK) vor?",
+      "en": "How do you prepare for an employee review meeting?"
+    }
+  },
+  {
+    "german": "die Stellenbeschreibung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Stellenbeschreibungen",
+    "english": "job description",
+    "level": "B1",
+    "related": [
+      "die Stelle (position)",
+      "die Aufgabe (task)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Laut Stellenbeschreibung (DAT) sollte er auch Praktikanten betreuen.",
+        "en": "According to the job description, he was also supposed to supervise interns."
+      },
+      {
+        "de": "Die Stellenbeschreibung (AKK) passte kaum zu den Aufgaben, die sie am Ende übernahm.",
+        "en": "The job description barely matched the tasks she ended up taking on."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Entspricht deine tägliche Arbeit noch der Stellenbeschreibung (DAT)?",
+      "en": "Does your daily work still match the job description?"
+    }
+  },
+  {
+    "german": "die Absprache",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Absprachen",
+    "english": "arrangement, agreement",
+    "level": "B1",
+    "related": [
+      "absprechen (to arrange, agree on)",
+      "die Vereinbarung (agreement)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ohne Absprache (AKK) mit dem Kunden hat er den Liefertermin geändert.",
+        "en": "He changed the delivery date without arrangement with the client."
+      },
+      {
+        "de": "Laut Absprache (DAT) sollte Frau Keller die Präsentation übernehmen.",
+        "en": "According to the arrangement, Ms. Keller was supposed to take over the presentation."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gab es dazu eine klare Absprache (AKK) im Team?",
+      "en": "Was there a clear arrangement about that within the team?"
+    }
+  },
+  {
+    "german": "der Zuständigkeitsbereich",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Zuständigkeitsbereiche",
+    "english": "area of responsibility",
+    "level": "B1",
+    "related": [
+      "zuständig sein für (to be responsible for)",
+      "die Aufgabe (task)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Reklamation fällt nicht in meinen Zuständigkeitsbereich (AKK), sondern in den von Herrn Vogel.",
+        "en": "The complaint doesn't fall into my area of responsibility, but into Mr. Vogel's."
+      },
+      {
+        "de": "Nach der Umstrukturierung wurde ihr Zuständigkeitsbereich (NOM) deutlich erweitert.",
+        "en": "After the restructuring, her area of responsibility was significantly expanded."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was genau gehört zu deinem Zuständigkeitsbereich (DAT)?",
+      "en": "What exactly belongs to your area of responsibility?"
+    }
+  },
+  {
+    "german": "die Eigeninitiative",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "initiative, proactiveness",
+    "level": "B1",
+    "related": [
+      "eigenständig (independent)",
+      "handeln (to act)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ohne Eigeninitiative (AKK) wird man in dieser Firma kaum befördert.",
+        "en": "Without initiative, you'll hardly get promoted at this company."
+      },
+      {
+        "de": "Er hat aus eigener Initiative eine neue Software für das Team vorgeschlagen.",
+        "en": "On his own initiative, he proposed new software for the team."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viel Eigeninitiative (AKK) wird bei dir im Job erwartet?",
+      "en": "How much initiative is expected of you at your job?"
+    }
+  },
+  {
+    "german": "die Teamsitzung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Teamsitzungen",
+    "english": "team meeting",
+    "level": "B1",
+    "related": [
+      "das Team (team)",
+      "die Sitzung (meeting)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Teamsitzung (DAT) wurde über die neuen Urlaubsregeln diskutiert.",
+        "en": "The new vacation rules were discussed at the team meeting."
+      },
+      {
+        "de": "Die wöchentliche Teamsitzung (NOM) fällt diese Woche wegen der Feiertage aus.",
+        "en": "The weekly team meeting is cancelled this week due to the holidays."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Worüber habt ihr in der letzten Teamsitzung (DAT) gesprochen?",
+      "en": "What did you talk about in the last team meeting?"
+    }
+  },
+  {
+    "german": "das Arbeitsklima",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Arbeitsklimas",
+    "english": "work climate",
+    "level": "B1",
+    "related": [
+      "die Arbeitsatmosphäre (work atmosphere)",
+      "das Team (team)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ein gutes Arbeitsklima (AKK) ist für viele wichtiger als ein hohes Gehalt.",
+        "en": "A good work climate is more important to many than a high salary."
+      },
+      {
+        "de": "Seit der neue Abteilungsleiter da ist, hat sich das Arbeitsklima (NOM) spürbar verändert.",
+        "en": "Since the new department head arrived, the work climate has noticeably changed."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was könnte das Arbeitsklima (AKK) in eurem Büro verbessern?",
+      "en": "What could improve the work climate in your office?"
+    }
+  },
+  {
+    "german": "die Fehlerkultur",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Fehlerkulturen",
+    "english": "culture around mistakes, error culture",
+    "level": "B1",
+    "related": [
+      "der Fehler (mistake)",
+      "die Kultur (culture)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In einer offenen Fehlerkultur (DAT) trauen sich Mitarbeiter eher, Probleme anzusprechen.",
+        "en": "In an open error culture, employees are more likely to dare to address problems."
+      },
+      {
+        "de": "Die fehlende Fehlerkultur (NOM) führte dazu, dass niemand Probleme meldete.",
+        "en": "The lack of an error culture meant that nobody reported problems."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie würdest du die Fehlerkultur (AKK) in deinem Unternehmen beschreiben?",
+      "en": "How would you describe the error culture at your company?"
+    }
+  },
+  {
+    "german": "der Stellenwechsel",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Stellenwechsel",
+    "english": "job change",
+    "level": "B1",
+    "related": [
+      "die Stelle (position)",
+      "kündigen (to quit)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach fünf Jahren im selben Job wagte sie endlich den Stellenwechsel (AKK).",
+        "en": "After five years in the same job, she finally dared to change jobs."
+      },
+      {
+        "de": "Ein Stellenwechsel (NOM) bedeutet oft auch eine neue Stadt und neue Kollegen.",
+        "en": "A job change often also means a new city and new colleagues."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Denkst du gerade über einen Stellenwechsel (AKK) nach?",
+      "en": "Are you currently thinking about changing jobs?"
+    }
+  },
+  {
+    "german": "die Kompetenz",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Kompetenzen",
+    "english": "competence, skill",
+    "level": "B1",
+    "related": [
+      "kompetent (competent)",
+      "die Fähigkeit (ability)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die neue Position braucht man vor allem soziale Kompetenz (AKK).",
+        "en": "For the new position, you mainly need social competence."
+      },
+      {
+        "de": "Seine fachliche Kompetenz (NOM) wurde von allen Kollegen respektiert.",
+        "en": "His professional competence was respected by all colleagues."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Kompetenzen (AKK) möchtest du in den nächsten Jahren noch ausbauen?",
+      "en": "Which skills would you like to develop further in the coming years?"
+    }
+  },
+  {
+    "german": "die Zuverlässigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "reliability",
+    "level": "B1",
+    "related": [
+      "zuverlässig (reliable)",
+      "das Vertrauen (trust)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ihre Zuverlässigkeit (NOM) machte sie zur ersten Ansprechpartnerin bei dringenden Fällen.",
+        "en": "Her reliability made her the first point of contact in urgent cases."
+      },
+      {
+        "de": "Der Kunde lobte vor allem die Zuverlässigkeit (AKK) des Lieferanten.",
+        "en": "The client especially praised the supplier's reliability."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wichtig ist Zuverlässigkeit (NOM) für dich bei der Arbeit im Team?",
+      "en": "How important is reliability to you when working in a team?"
+    }
+  },
+  {
+    "german": "der Zeitplan",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Zeitpläne",
+    "english": "schedule, timeline",
+    "level": "B1",
+    "related": [
+      "der Termin (appointment)",
+      "planen (to plan)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Zeitplan (NOM) für das Projekt ist leider viel zu eng kalkuliert.",
+        "en": "The schedule for the project is unfortunately calculated far too tightly."
+      },
+      {
+        "de": "Wegen der Lieferverzögerung müssen wir den ganzen Zeitplan (AKK) überarbeiten.",
+        "en": "Because of the delivery delay, we have to revise the whole schedule."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Liegt euer Projekt noch im Zeitplan (DAT)?",
+      "en": "Is your project still on schedule?"
+    }
+  },
+  {
+    "german": "die Abgabefrist",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Abgabefristen",
+    "english": "submission deadline",
+    "level": "B1",
+    "related": [
+      "abgeben (to submit)",
+      "die Frist (deadline)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Abgabefrist (NOM) für den Bericht wurde kurzfristig auf Freitag vorgezogen.",
+        "en": "The submission deadline for the report was moved up to Friday at short notice."
+      },
+      {
+        "de": "Ich habe die Abgabefrist (AKK) für das Angebot leider knapp verpasst.",
+        "en": "I unfortunately just missed the submission deadline for the offer."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann genau ist die Abgabefrist (NOM) für euer Projekt?",
+      "en": "When exactly is the submission deadline for your project?"
+    }
+  },
+  {
+    "german": "die Delegation",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Delegationen",
+    "english": "delegation (of tasks)",
+    "level": "B1",
+    "related": [
+      "delegieren (to delegate)",
+      "übertragen (to hand over)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Durch bessere Delegation (AKK) von Aufgaben hat sie deutlich mehr Freiraum gewonnen.",
+        "en": "Through better delegation of tasks, she gained significantly more freedom."
+      },
+      {
+        "de": "Ihm fällt die Delegation (NOM) von Verantwortung an sein Team schwer.",
+        "en": "He finds it hard to delegate responsibility to his team."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Fällt dir die Delegation (NOM) von Aufgaben leicht oder schwer?",
+      "en": "Do you find delegating tasks easy or hard?"
+    }
+  },
+  {
+    "german": "der Führungsstil",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Führungsstile",
+    "english": "leadership style",
+    "level": "B1",
+    "related": [
+      "führen (to lead)",
+      "der Chef (boss)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sein autoritärer Führungsstil (NOM) sorgte im Team immer wieder für Unmut.",
+        "en": "His authoritarian leadership style repeatedly caused discontent on the team."
+      },
+      {
+        "de": "Mit ihrem kooperativen Führungsstil (DAT) hat sie das Vertrauen der Mitarbeiter gewonnen.",
+        "en": "With her cooperative leadership style, she earned the employees' trust."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie würdest du deinen eigenen Führungsstil (AKK) beschreiben?",
+      "en": "How would you describe your own leadership style?"
+    }
+  },
+  {
+    "german": "der Interessenkonflikt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Interessenkonflikte",
+    "english": "conflict of interest",
+    "level": "B1",
+    "related": [
+      "das Interesse (interest)",
+      "der Konflikt (conflict)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Weil er selbst Aktien der Firma besitzt, besteht hier ein klarer Interessenkonflikt (NOM).",
+        "en": "Since he owns shares in the company himself, there is a clear conflict of interest here."
+      },
+      {
+        "de": "Sie meldete den möglichen Interessenkonflikt (AKK) sofort ihrer Vorgesetzten.",
+        "en": "She immediately reported the possible conflict of interest to her supervisor."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie geht man am besten mit einem Interessenkonflikt (DAT) im Job um?",
+      "en": "What is the best way to deal with a conflict of interest at work?"
+    }
+  },
+  {
+    "german": "die Auseinandersetzung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Auseinandersetzungen",
+    "english": "dispute, confrontation",
+    "level": "B1",
+    "related": [
+      "sich auseinandersetzen mit (to deal with, confront)",
+      "der Streit (argument)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der heftigen Auseinandersetzung (DAT) sprachen die beiden Kollegen tagelang nicht miteinander.",
+        "en": "After the heated dispute, the two colleagues didn't speak to each other for days."
+      },
+      {
+        "de": "Eine sachliche Auseinandersetzung (AKK) mit der Kritik hätte ihr gutgetan.",
+        "en": "A factual engagement with the criticism would have done her good."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie endete die Auseinandersetzung (NOM) zwischen den beiden Abteilungen?",
+      "en": "How did the dispute between the two departments end?"
+    }
+  },
+  {
+    "german": "sich durchsetzen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to assert oneself, to prevail",
+    "level": "B1",
+    "related": [
+      "die Durchsetzungskraft (assertiveness)",
+      "nachgeben (to give in)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Diskussion konnte sie sich gegen zwei erfahrene Kollegen durchsetzen.",
+        "en": "In the discussion, she managed to assert herself against two experienced colleagues."
+      },
+      {
+        "de": "Am Ende hat sich sein Vorschlag im Meeting durchgesetzt.",
+        "en": "In the end, his proposal prevailed in the meeting."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie schaffst du es, dich in schwierigen Verhandlungen durchzusetzen?",
+      "en": "How do you manage to assert yourself in difficult negotiations?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "durchgesetzt"
+    }
+  },
+  {
+    "german": "nachgeben",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to give in, to yield",
+    "level": "B1",
+    "related": [
+      "der Kompromiss (compromise)",
+      "sich durchsetzen (to assert oneself)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach langer Diskussion gab der Abteilungsleiter schließlich nach.",
+        "en": "After a long discussion, the department head finally gave in."
+      },
+      {
+        "de": "Sie wollte in dieser Frage auf keinen Fall nachgeben.",
+        "en": "She didn't want to give in on this question under any circumstances."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibst du im Streit mit Kollegen schnell nach?",
+      "en": "Do you give in quickly during arguments with colleagues?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "nachgegeben"
+    }
+  },
+  {
+    "german": "der Streitpunkt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Streitpunkte",
+    "english": "point of contention",
+    "level": "B1",
+    "related": [
+      "der Streit (argument)",
+      "der Konflikt (conflict)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der größte Streitpunkt (NOM) zwischen den Abteilungen war das Budget für Werbung.",
+        "en": "The biggest point of contention between the departments was the advertising budget."
+      },
+      {
+        "de": "Über diesen Streitpunkt (AKK) wurde schon in der letzten Sitzung diskutiert.",
+        "en": "This point of contention was already discussed at the last meeting."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was war der Hauptstreitpunkt (NOM) bei eurem letzten Konflikt im Team?",
+      "en": "What was the main point of contention in your team's last conflict?"
+    }
+  },
+  {
+    "german": "schlichten",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to mediate, to settle (a dispute)",
+    "level": "B1",
+    "related": [
+      "die Schlichtung (mediation)",
+      "vermitteln (to mediate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Personalabteilung musste den Streit zwischen den beiden Kollegen schlichten.",
+        "en": "HR had to mediate the dispute between the two colleagues."
+      },
+      {
+        "de": "Ein neutraler Berater sollte den Konflikt im Team schlichten.",
+        "en": "A neutral advisor was supposed to mediate the conflict on the team."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer schlichtet bei euch Konflikte zwischen Mitarbeitern?",
+      "en": "Who mediates conflicts between employees at your company?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "geschlichtet"
+    }
+  },
+  {
+    "german": "die Schlichtung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Schlichtungen",
+    "english": "mediation, arbitration",
+    "level": "B1",
+    "related": [
+      "schlichten (to mediate)",
+      "der Kompromiss (compromise)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Erst nach einer professionellen Schlichtung (DAT) einigten sich beide Seiten.",
+        "en": "Only after professional mediation did both sides reach an agreement."
+      },
+      {
+        "de": "Die Schlichtung (NOM) zwischen Gewerkschaft und Arbeitgeber zog sich über Wochen hin.",
+        "en": "The arbitration between the union and the employer dragged on for weeks."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wäre eine Schlichtung (NOM) in eurem Fall überhaupt möglich gewesen?",
+      "en": "Would mediation have even been possible in your case?"
+    }
+  },
+  {
+    "german": "die Eskalation",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Eskalationen",
+    "english": "escalation",
+    "level": "B1",
+    "related": [
+      "eskalieren (to escalate)",
+      "der Konflikt (conflict)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Um eine weitere Eskalation (AKK) zu vermeiden, schaltete sich die Geschäftsführung ein.",
+        "en": "To avoid further escalation, management stepped in."
+      },
+      {
+        "de": "Die Eskalation (NOM) des Streits überraschte alle im Büro.",
+        "en": "The escalation of the conflict surprised everyone in the office."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie hätte man die Eskalation (AKK) des Konflikts verhindern können?",
+      "en": "How could the escalation of the conflict have been prevented?"
+    }
+  },
+  {
+    "german": "eskalieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to escalate",
+    "level": "B1",
+    "related": [
+      "die Eskalation (escalation)",
+      "sich zuspitzen (to intensify)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der kleine Streit um den Dienstplan eskalierte schnell zu einem offenen Konflikt.",
+        "en": "The small dispute about the schedule quickly escalated into an open conflict."
+      },
+      {
+        "de": "Wenn niemand eingreift, könnte die Situation im Team weiter eskalieren.",
+        "en": "If nobody intervenes, the situation on the team could escalate further."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum ist der Streit zwischen den beiden Kollegen so schnell eskaliert?",
+      "en": "Why did the argument between the two colleagues escalate so quickly?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "eskaliert"
+    }
+  },
+  {
+    "german": "das Lob",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "",
+    "english": "praise",
+    "level": "B1",
+    "related": [
+      "loben (to praise)",
+      "die Anerkennung (recognition)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die gelungene Präsentation bekam sie viel Lob (AKK) von der Geschäftsführung.",
+        "en": "She received a lot of praise from management for the successful presentation."
+      },
+      {
+        "de": "Ein ehrliches Lob (NOM) motiviert oft mehr als eine Gehaltserhöhung.",
+        "en": "Honest praise often motivates more than a raise."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bekommst du bei der Arbeit genug Lob (AKK) für deine Leistungen?",
+      "en": "Do you get enough praise for your performance at work?"
+    }
+  },
+  {
+    "german": "die Abmahnung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Abmahnungen",
+    "english": "formal warning (employment)",
+    "level": "B1",
+    "related": [
+      "die Kündigung (termination)",
+      "warnen (to warn)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem dritten verspäteten Erscheinen bekam er eine schriftliche Abmahnung (AKK).",
+        "en": "After being late a third time, he received a written formal warning."
+      },
+      {
+        "de": "Eine Abmahnung (NOM) im Arbeitsverhältnis sollte man niemals auf die leichte Schulter nehmen.",
+        "en": "You should never take a formal warning in an employment relationship lightly."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was kann zu einer Abmahnung (DAT) am Arbeitsplatz führen?",
+      "en": "What can lead to a formal warning in the workplace?"
+    }
+  },
+  {
+    "german": "degradieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to demote",
+    "level": "B1",
+    "related": [
+      "befördern (to promote)",
+      "die Position (position)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen wiederholter Fehler wurde der Teamleiter zum einfachen Mitarbeiter degradiert.",
+        "en": "Due to repeated mistakes, the team leader was demoted to a regular employee."
+      },
+      {
+        "de": "Sie fühlte sich degradiert, nachdem man ihr die Projektleitung entzogen hatte.",
+        "en": "She felt demoted after the project leadership was taken away from her."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wurde in eurer Firma schon einmal jemand öffentlich degradiert?",
+      "en": "Has someone in your company ever been demoted publicly?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "degradiert"
+    }
+  },
+  {
+    "german": "befristet",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "fixed-term, temporary",
+    "level": "B1",
+    "related": [
+      "unbefristet (permanent)",
+      "der Vertrag (contract)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ihr erster Arbeitsvertrag war nur auf ein Jahr befristet.",
+        "en": "Her first employment contract was only fixed-term for one year."
+      },
+      {
+        "de": "Viele junge Angestellte werden heute zunächst befristet eingestellt.",
+        "en": "Many young employees today are initially hired on a fixed-term basis."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist deine aktuelle Stelle befristet oder unbefristet?",
+      "en": "Is your current position fixed-term or permanent?"
+    }
+  },
+  {
+    "german": "unbefristet",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "permanent, unlimited (contract)",
+    "level": "B1",
+    "related": [
+      "befristet (fixed-term)",
+      "der Vertrag (contract)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der erfolgreichen Probezeit erhielt sie einen unbefristeten Vertrag.",
+        "en": "After the successful probationary period, she received a permanent contract."
+      },
+      {
+        "de": "Ein unbefristeter Arbeitsplatz gibt vielen ein größeres Gefühl von Sicherheit.",
+        "en": "A permanent job gives many people a greater sense of security."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du lieber befristet mit höherem Gehalt oder unbefristet arbeiten?",
+      "en": "Would you rather work fixed-term with a higher salary or permanently?"
+    }
+  },
+  {
+    "german": "die Debatte",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Debatten",
+    "english": "debate",
+    "level": "B1",
+    "related": [
+      "diskutieren (to discuss)",
+      "die Meinung (opinion)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Debatte (NOM) über die neuen Arbeitszeitregeln wurde auch in der Presse geführt.",
+        "en": "The debate about the new working-hours rules was also conducted in the press."
+      },
+      {
+        "de": "In der Talkshow entwickelte sich schnell eine hitzige Debatte (NOM).",
+        "en": "A heated debate quickly developed on the talk show."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Verfolgst du die aktuelle Debatte (AKK) über soziale Medien?",
+      "en": "Are you following the current debate about social media?"
+    }
+  },
+  {
+    "german": "der Einfluss",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Einflüsse",
+    "english": "influence",
+    "level": "B1",
+    "related": [
+      "beeinflussen (to influence)",
+      "die Macht (power)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Influencer haben heute enormen Einfluss (AKK) auf die Meinung junger Menschen.",
+        "en": "Influencers today have enormous influence on the opinions of young people."
+      },
+      {
+        "de": "Der Einfluss (NOM) der sozialen Medien auf Wahlen wird immer wieder diskutiert.",
+        "en": "The influence of social media on elections is repeatedly debated."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie groß ist der Einfluss (NOM) von Nachrichten auf deine eigene Meinung?",
+      "en": "How great is the influence of the news on your own opinion?"
+    }
+  },
+  {
+    "german": "die Überzeugungskraft",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "persuasiveness, power of persuasion",
+    "level": "B1",
+    "related": [
+      "überzeugen (to convince)",
+      "das Argument (argument)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mit seiner Überzeugungskraft (DAT) gewann er selbst Skeptiker für seinen Plan.",
+        "en": "With his persuasiveness, he won over even skeptics for his plan."
+      },
+      {
+        "de": "Der Artikel überzeugte vor allem durch die Überzeugungskraft (AKK) seiner Argumente.",
+        "en": "The article was convincing mainly because of the persuasiveness of its arguments."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Woran erkennt man die Überzeugungskraft (AKK) eines guten Redners?",
+      "en": "How can you recognize the persuasiveness of a good speaker?"
+    }
+  },
+  {
+    "german": "der Fakt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Fakten",
+    "english": "fact",
+    "level": "B1",
+    "related": [
+      "die Tatsache (fact)",
+      "überprüfen (to verify)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bevor du das teilst, solltest du den Fakt (AKK) lieber noch einmal überprüfen.",
+        "en": "Before you share that, you should double-check the fact."
+      },
+      {
+        "de": "In dem Artikel wurden Meinung und Fakt (NOM) leider nicht klar getrennt.",
+        "en": "Unfortunately, opinion and fact were not clearly separated in the article."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie unterscheidest du beim Lesen von Nachrichten zwischen Fakt (DAT) und Meinung?",
+      "en": "How do you distinguish between fact and opinion when reading the news?"
+    }
+  },
+  {
+    "german": "die Glaubwürdigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "credibility",
+    "level": "B1",
+    "related": [
+      "glaubwürdig (credible)",
+      "die Quelle (source)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem Skandal litt die Glaubwürdigkeit (NOM) der Zeitung stark.",
+        "en": "After the scandal, the newspaper's credibility suffered greatly."
+      },
+      {
+        "de": "Ohne Quellenangabe verliert ein Bericht schnell an Glaubwürdigkeit (DAT).",
+        "en": "Without citing sources, a report quickly loses credibility."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Woran erkennst du die Glaubwürdigkeit (AKK) eines Nachrichtenportals?",
+      "en": "How do you recognize the credibility of a news portal?"
+    }
+  },
+  {
+    "german": "manipulieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to manipulate",
+    "level": "B1",
+    "related": [
+      "die Manipulation (manipulation)",
+      "beeinflussen (to influence)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Bericht sollte beweisen, dass die Statistik bewusst manipuliert wurde.",
+        "en": "The report was meant to prove that the statistics had been deliberately manipulated."
+      },
+      {
+        "de": "Mit gezielten Bildern versuchte der Sender, die Zuschauer zu manipulieren.",
+        "en": "With targeted images, the broadcaster tried to manipulate the viewers."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Woran erkennt man, dass Nachrichten manipuliert worden sind?",
+      "en": "How can you tell that news has been manipulated?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "manipuliert"
+    }
+  },
+  {
+    "german": "die Manipulation",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Manipulationen",
+    "english": "manipulation",
+    "level": "B1",
+    "related": [
+      "manipulieren (to manipulate)",
+      "die Täuschung (deception)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Manipulation (NOM) von Umfragen kann ganze Wahlkämpfe beeinflussen.",
+        "en": "The manipulation of polls can influence entire election campaigns."
+      },
+      {
+        "de": "Experten warnten vor der Manipulation (DAT) der Nutzer durch gezielte Werbung.",
+        "en": "Experts warned about the manipulation of users through targeted advertising."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie kann man sich vor Manipulation (DAT) in sozialen Netzwerken schützen?",
+      "en": "How can you protect yourself from manipulation on social networks?"
+    }
+  },
+  {
+    "german": "die Objektivität",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "objectivity",
+    "level": "B1",
+    "related": [
+      "objektiv (objective)",
+      "neutral (neutral)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Von einem öffentlich-rechtlichen Sender erwarten viele Zuschauer besondere Objektivität (AKK).",
+        "en": "Many viewers expect special objectivity from a public broadcaster."
+      },
+      {
+        "de": "In seiner Kolumne gab der Journalist jede Objektivität (AKK) auf.",
+        "en": "In his column, the journalist abandoned all objectivity."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist völlige Objektivität (NOM) in der Berichterstattung überhaupt möglich?",
+      "en": "Is complete objectivity in reporting even possible?"
+    }
+  },
+  {
+    "german": "der Standpunkt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Standpunkte",
+    "english": "point of view, standpoint",
+    "level": "B1",
+    "related": [
+      "die Meinung (opinion)",
+      "die Perspektive (perspective)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie erklärte ihren Standpunkt (AKK) ruhig, obwohl viele Zuhörer widersprachen.",
+        "en": "She calmly explained her point of view, even though many listeners disagreed."
+      },
+      {
+        "de": "Aus seinem Standpunkt (DAT) betrachtet, war die Entscheidung völlig logisch.",
+        "en": "Seen from his point of view, the decision was completely logical."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du auch den Standpunkt (AKK) deiner Gegner verstehen?",
+      "en": "Can you also understand the point of view of your opponents?"
+    }
+  },
+  {
+    "german": "der Widerspruch",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Widersprüche",
+    "english": "contradiction, objection",
+    "level": "B1",
+    "related": [
+      "widersprechen (to contradict)",
+      "der Einwand (objection)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ihr Kommentar löste in den sozialen Medien heftigen Widerspruch (AKK) aus.",
+        "en": "Her comment sparked fierce objection on social media."
+      },
+      {
+        "de": "Zwischen den beiden Aussagen des Politikers besteht ein klarer Widerspruch (NOM).",
+        "en": "There is a clear contradiction between the politician's two statements."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie reagierst du, wenn deine Meinung auf Widerspruch (AKK) stößt?",
+      "en": "How do you react when your opinion meets with objection?"
+    }
+  },
+  {
+    "german": "verbreiten",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to spread, to disseminate",
+    "level": "B1",
+    "related": [
+      "die Verbreitung (spreading)",
+      "teilen (to share)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die falsche Meldung verbreitete sich innerhalb weniger Stunden im ganzen Land.",
+        "en": "The false report spread throughout the country within a few hours."
+      },
+      {
+        "de": "Bevor du die Nachricht verbreitest, solltest du die Quelle prüfen.",
+        "en": "Before you spread the news, you should check the source."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum verbreiten sich Gerüchte in sozialen Netzwerken so schnell?",
+      "en": "Why do rumors spread so quickly on social networks?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verbreitet"
+    }
+  },
+  {
+    "german": "die Verbreitung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Verbreitungen",
+    "english": "spreading, dissemination",
+    "level": "B1",
+    "related": [
+      "verbreiten (to spread)",
+      "die Reichweite (reach)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die rasante Verbreitung (NOM) der Nachricht überraschte sogar die Redaktion.",
+        "en": "The rapid spread of the news surprised even the editorial team."
+      },
+      {
+        "de": "Plattformen tragen eine gewisse Verantwortung für die Verbreitung (AKK) von Falschmeldungen.",
+        "en": "Platforms bear a certain responsibility for the spread of false reports."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lässt sich die Verbreitung (NOM) von Fake News eindämmen?",
+      "en": "How can the spread of fake news be contained?"
+    }
+  },
+  {
+    "german": "die Falschmeldung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Falschmeldungen",
+    "english": "false report, fake news",
+    "level": "B1",
+    "related": [
+      "die Nachricht (news)",
+      "manipulieren (to manipulate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Zeitung musste eine peinliche Falschmeldung (AKK) am nächsten Tag berichtigen.",
+        "en": "The newspaper had to correct an embarrassing false report the next day."
+      },
+      {
+        "de": "Viele Nutzer erkennen eine Falschmeldung (AKK) leider erst, nachdem sie sie geteilt haben.",
+        "en": "Unfortunately, many users only recognize a false report after they've shared it."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Woran erkennst du im Netz eine mögliche Falschmeldung (AKK)?",
+      "en": "How do you recognize a possible false report online?"
+    }
+  },
+  {
+    "german": "überprüfen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to verify, to check",
+    "level": "B1",
+    "related": [
+      "der Faktencheck (fact check)",
+      "prüfen (to check)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Gute Journalisten überprüfen jede Quelle, bevor sie eine Geschichte veröffentlichen.",
+        "en": "Good journalists verify every source before publishing a story."
+      },
+      {
+        "de": "Sie überprüfte den Beitrag (AKK) noch einmal, bevor sie ihn online stellte.",
+        "en": "She checked the post once more before posting it online."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Überprüfst du Nachrichten, bevor du sie weiterleitest?",
+      "en": "Do you verify news before forwarding it?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "überprüft"
+    }
+  },
+  {
+    "german": "der Faktencheck",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Faktenchecks",
+    "english": "fact check",
+    "level": "B1",
+    "related": [
+      "überprüfen (to verify)",
+      "die Quelle (source)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ein Faktencheck (NOM) ergab, dass die Behauptung des Politikers falsch war.",
+        "en": "A fact check revealed that the politician's claim was false."
+      },
+      {
+        "de": "Viele Redaktionen veröffentlichen mittlerweile täglich einen Faktencheck (AKK).",
+        "en": "Many editorial teams now publish a fact check daily."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Traust du einem Faktencheck (DAT) im Internet grundsätzlich?",
+      "en": "Do you generally trust a fact check on the internet?"
+    }
+  },
+  {
+    "german": "die Plattform",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Plattformen",
+    "english": "platform (media/social)",
+    "level": "B1",
+    "related": [
+      "das soziale Netzwerk (social network)",
+      "der Beitrag (post)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Plattform (NOM) löscht inzwischen auch eindeutige Hasskommentare automatisch.",
+        "en": "The platform now also automatically deletes clear hate comments."
+      },
+      {
+        "de": "Auf welcher Plattform (DAT) informierst du dich hauptsächlich über aktuelle Themen?",
+        "en": "Which platform do you mainly use to learn about current topics?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Sollten Plattformen (NOM) stärker für Falschmeldungen haftbar gemacht werden?",
+      "en": "Should platforms be held more accountable for false reports?"
+    }
+  },
+  {
+    "german": "der Beitrag",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Beiträge",
+    "english": "post, contribution (media)",
+    "level": "B1",
+    "related": [
+      "kommentieren (to comment)",
+      "teilen (to share)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ihr Beitrag (NOM) über die Debatte wurde innerhalb eines Tages tausendfach geteilt.",
+        "en": "Her post about the debate was shared thousands of times within a day."
+      },
+      {
+        "de": "Unter dem Beitrag (DAT) sammelten sich schnell hunderte wütende Kommentare.",
+        "en": "Hundreds of angry comments quickly accumulated under the post."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du den Beitrag (AKK) zu dem Thema schon gelesen?",
+      "en": "Have you already read the post on that topic?"
+    }
+  },
+  {
+    "german": "kommentieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to comment",
+    "level": "B1",
+    "related": [
+      "der Kommentar (comment)",
+      "die Kritik (criticism)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er kommentierte den Beitrag so scharf, dass die Diskussion sofort eskalierte.",
+        "en": "He commented on the post so harshly that the discussion escalated immediately."
+      },
+      {
+        "de": "Zu dem Skandal wollte die Firma zunächst nichts kommentieren.",
+        "en": "The company initially didn't want to comment on the scandal."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kommentierst du politische Beiträge in sozialen Netzwerken oft?",
+      "en": "Do you often comment on political posts on social networks?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "kommentiert"
+    }
+  },
+  {
+    "german": "die Reichweite",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Reichweiten",
+    "english": "reach (of media)",
+    "level": "B1",
+    "related": [
+      "die Verbreitung (spreading)",
+      "der Algorithmus (algorithm)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Dank des Algorithmus bekam das Video eine enorme Reichweite (AKK).",
+        "en": "Thanks to the algorithm, the video got enormous reach."
+      },
+      {
+        "de": "Die Reichweite (NOM) ihres Accounts ist in wenigen Monaten stark gewachsen.",
+        "en": "The reach of her account has grown considerably in just a few months."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wichtig ist dir die Reichweite (NOM) deiner Beiträge im Netz?",
+      "en": "How important is the reach of your posts online to you?"
+    }
+  },
+  {
+    "german": "die Empörung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Empörungen",
+    "english": "outrage, indignation",
+    "level": "B1",
+    "related": [
+      "sich empören (to be outraged)",
+      "der Skandal (scandal)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Aussage des Politikers löste im Netz große Empörung (AKK) aus.",
+        "en": "The politician's statement triggered great outrage online."
+      },
+      {
+        "de": "Nach der Empörung (DAT) in den Medien entschuldigte sich das Unternehmen öffentlich.",
+        "en": "After the outrage in the media, the company apologized publicly."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Teilst du die Empörung (AKK) vieler Nutzer über diesen Fall?",
+      "en": "Do you share the outrage of many users about this case?"
+    }
+  },
+  {
+    "german": "sich empören",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to be outraged",
+    "level": "B1",
+    "related": [
+      "die Empörung (outrage)",
+      "die Kritik (criticism)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Viele empörten sich über die abfällige Bemerkung des Moderators.",
+        "en": "Many were outraged by the moderator's disparaging remark."
+      },
+      {
+        "de": "Sie empörte sich lautstark über die einseitige Berichterstattung.",
+        "en": "She loudly expressed outrage about the one-sided reporting."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Worüber empörst du dich in den Nachrichten am meisten?",
+      "en": "What in the news outrages you the most?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "empört"
+    }
+  },
+  {
+    "german": "diskutieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to discuss",
+    "level": "B1",
+    "related": [
+      "die Diskussion (discussion)",
+      "die Debatte (debate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Forum diskutierten die Nutzer stundenlang über das neue Gesetz.",
+        "en": "Users discussed the new law for hours on the forum."
+      },
+      {
+        "de": "Wir sollten das Thema lieber sachlich diskutieren, statt uns anzuschreien.",
+        "en": "We should discuss the topic objectively instead of shouting at each other."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Diskutierst du politische Themen lieber online oder mit Freunden?",
+      "en": "Do you prefer discussing political topics online or with friends?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "diskutiert"
+    }
+  },
+  {
+    "german": "argumentieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to argue, to make a case",
+    "level": "B1",
+    "related": [
+      "das Argument (argument)",
+      "überzeugen (to convince)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie argumentierte so überzeugend, dass selbst Kritiker ihr zustimmten.",
+        "en": "She argued so convincingly that even critics agreed with her."
+      },
+      {
+        "de": "Im Interview argumentierte der Minister ausschließlich mit wirtschaftlichen Zahlen.",
+        "en": "In the interview, the minister argued exclusively with economic figures."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie argumentierst du, wenn andere deiner Meinung widersprechen?",
+      "en": "How do you argue when others disagree with your opinion?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "argumentiert"
+    }
+  },
+  {
+    "german": "das Argument",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Argumente",
+    "english": "argument (reasoning)",
+    "level": "B1",
+    "related": [
+      "argumentieren (to argue)",
+      "der Beweis (proof)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sein stärkstes Argument (NOM) war die niedrige Fehlerquote der neuen Methode.",
+        "en": "His strongest argument was the low error rate of the new method."
+      },
+      {
+        "de": "Mit diesem Argument (DAT) konnte sie die Skeptiker im Team überzeugen.",
+        "en": "With this argument, she was able to convince the skeptics on the team."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welches Argument (AKK) findest du in dieser Debatte am überzeugendsten?",
+      "en": "Which argument do you find most convincing in this debate?"
+    }
+  },
+  {
+    "german": "die Kritik",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Kritiken",
+    "english": "criticism",
+    "level": "B1",
+    "related": [
+      "kritisieren (to criticize)",
+      "der Vorwurf (accusation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Kritik (NOM) an der neuen Regelung wurde in den Medien immer lauter.",
+        "en": "Criticism of the new regulation grew louder in the media."
+      },
+      {
+        "de": "Er nahm die Kritik (AKK) an seinem Artikel überraschend gelassen auf.",
+        "en": "He took the criticism of his article surprisingly calmly."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie gehst du mit öffentlicher Kritik (DAT) an deiner Arbeit um?",
+      "en": "How do you deal with public criticism of your work?"
+    }
+  },
+  {
+    "german": "kritisieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to criticize",
+    "level": "B1",
+    "related": [
+      "die Kritik (criticism)",
+      "bemängeln (to find fault with)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mehrere Zeitungen kritisierten die Entscheidung der Regierung scharf.",
+        "en": "Several newspapers sharply criticized the government's decision."
+      },
+      {
+        "de": "In ihrem Kommentar kritisierte sie vor allem die fehlende Transparenz.",
+        "en": "In her commentary, she mainly criticized the lack of transparency."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wird in deinem Land offen über die Regierung kritisiert?",
+      "en": "Is the government openly criticized in your country?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "kritisiert"
+    }
+  },
+  {
+    "german": "die Voreingenommenheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "bias",
+    "level": "B1",
+    "related": [
+      "voreingenommen (biased)",
+      "einseitig (one-sided)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Dem Sender wurde immer wieder Voreingenommenheit (NOM) gegenüber einer Partei vorgeworfen.",
+        "en": "The broadcaster was repeatedly accused of bias toward one party."
+      },
+      {
+        "de": "Ein Algorithmus kann die Voreingenommenheit (AKK) seiner Programmierer übernehmen.",
+        "en": "An algorithm can adopt the bias of its programmers."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie erkennt man Voreingenommenheit (AKK) in der Berichterstattung?",
+      "en": "How can you recognize bias in reporting?"
+    }
+  },
+  {
+    "german": "der Algorithmus",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Algorithmen",
+    "english": "algorithm",
+    "level": "B1",
+    "related": [
+      "die Plattform (platform)",
+      "die Reichweite (reach)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Algorithmus (NOM) entscheidet, welche Beiträge in deinem Feed ganz oben erscheinen.",
+        "en": "The algorithm decides which posts appear at the top of your feed."
+      },
+      {
+        "de": "Kritiker bemängeln, dass der Algorithmus (NOM) vor allem emotionale Inhalte bevorzugt.",
+        "en": "Critics complain that the algorithm favors emotional content above all."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Weißt du, wie der Algorithmus (NOM) deiner Lieblingsplattform ungefähr funktioniert?",
+      "en": "Do you know roughly how your favorite platform's algorithm works?"
+    }
+  },
+  {
+    "german": "die Medienkompetenz",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "media literacy",
+    "level": "B1",
+    "related": [
+      "die Quelle (source)",
+      "der Faktencheck (fact check)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An vielen Schulen wird Medienkompetenz (NOM) inzwischen als eigenes Fach unterrichtet.",
+        "en": "At many schools, media literacy is now taught as its own subject."
+      },
+      {
+        "de": "Mit mehr Medienkompetenz (DAT) hätten viele die Falschmeldung sofort erkannt.",
+        "en": "With more media literacy, many would have recognized the false report immediately."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie schätzt du deine eigene Medienkompetenz (AKK) ein?",
+      "en": "How would you assess your own media literacy?"
+    }
+  },
+  {
+    "german": "die Berichtigung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Berichtigungen",
+    "english": "correction (in media)",
+    "level": "B1",
+    "related": [
+      "berichtigen (to correct)",
+      "der Fehler (mistake)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Redaktion veröffentlichte am nächsten Tag eine ausführliche Berichtigung (AKK).",
+        "en": "The editorial team published a detailed correction the next day."
+      },
+      {
+        "de": "Eine kleine Berichtigung (NOM) reichte nicht aus, um den Schaden rückgängig zu machen.",
+        "en": "A small correction wasn't enough to undo the damage."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du die Berichtigung (AKK) zu dem Artikel schon gelesen?",
+      "en": "Have you already read the correction to the article?"
+    }
+  },
+  {
+    "german": "berichtigen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to correct (a statement/report)",
+    "level": "B1",
+    "related": [
+      "die Berichtigung (correction)",
+      "korrigieren (to correct)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Sender musste seine falsche Zahlenangabe noch am selben Abend berichtigen.",
+        "en": "The broadcaster had to correct its incorrect figure that same evening."
+      },
+      {
+        "de": "Sie berichtigte ihre Aussage, nachdem Zuschauer sie auf den Fehler hingewiesen hatten.",
+        "en": "She corrected her statement after viewers pointed out the mistake."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie reagierst du, wenn du eine falsche Information berichtigen musst?",
+      "en": "How do you react when you have to correct false information?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "berichtigt"
+    }
+  },
+  {
+    "german": "die Stellungnahme",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Stellungnahmen",
+    "english": "official statement",
+    "level": "B1",
+    "related": [
+      "Stellung nehmen (to take a stance)",
+      "die Aussage (statement)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Zu den Vorwürfen wollte das Unternehmen zunächst keine Stellungnahme (AKK) abgeben.",
+        "en": "The company initially didn't want to issue a statement regarding the accusations."
+      },
+      {
+        "de": "In ihrer Stellungnahme (DAT) wies die Ministerin alle Vorwürfe zurück.",
+        "en": "In her statement, the minister rejected all the accusations."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hat die Firma inzwischen eine Stellungnahme (AKK) veröffentlicht?",
+      "en": "Has the company published a statement yet?"
+    }
+  },
+  {
+    "german": "der Pressesprecher",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Pressesprecher",
+    "english": "press spokesperson",
+    "level": "B1",
+    "related": [
+      "die Presse (press)",
+      "die Pressemitteilung (press release)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Pressesprecher wollte die Fragen der Journalisten nicht direkt beantworten.",
+        "en": "The press spokesperson didn't want to answer the journalists' questions directly."
+      },
+      {
+        "de": "Man bat den Pressesprecher (AKK) um eine kurze Stellungnahme zu dem Vorfall.",
+        "en": "They asked the press spokesperson for a brief statement about the incident."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was genau sagte der Pressesprecher (NOM) zu dem Skandal?",
+      "en": "What exactly did the press spokesperson say about the scandal?"
+    }
+  },
+  {
+    "german": "die Pressemitteilung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Pressemitteilungen",
+    "english": "press release",
+    "level": "B1",
+    "related": [
+      "die Presse (press)",
+      "veröffentlichen (to publish)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Pressemitteilung (DAT) kündigte die Firma einen großen Stellenabbau an.",
+        "en": "In the press release, the company announced major job cuts."
+      },
+      {
+        "de": "Die Zeitung übernahm die Pressemitteilung (AKK) fast ohne eigene Recherche.",
+        "en": "The newspaper adopted the press release almost without its own research."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Liest du Pressemitteilungen (AKK) von Unternehmen kritisch oder glaubst du sie einfach?",
+      "en": "Do you read company press releases critically, or do you just believe them?"
+    }
+  },
+  {
+    "german": "der Skandal",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Skandale",
+    "english": "scandal",
+    "level": "B1",
+    "related": [
+      "aufdecken (to expose)",
+      "die Enthüllung (revelation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Skandal (NOM) um die manipulierten Zahlen beschäftigte wochenlang die Medien.",
+        "en": "The scandal involving the manipulated figures occupied the media for weeks."
+      },
+      {
+        "de": "Nach dem Skandal (DAT) musste der Geschäftsführer zurücktreten.",
+        "en": "After the scandal, the CEO had to resign."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Erinnerst du dich an einen Skandal (AKK), der die öffentliche Meinung stark verändert hat?",
+      "en": "Do you remember a scandal that significantly changed public opinion?"
+    }
+  },
+  {
+    "german": "aufdecken",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to expose, to uncover",
+    "level": "B1",
+    "related": [
+      "die Enthüllung (revelation)",
+      "recherchieren (to investigate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Eine junge Journalistin deckte den Betrug durch monatelange Recherche auf.",
+        "en": "A young journalist exposed the fraud through months of research."
+      },
+      {
+        "de": "Der Bericht deckte schwere Missstände in der Lieferkette auf.",
+        "en": "The report exposed serious problems in the supply chain."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welcher Skandal wurde in letzter Zeit von Journalisten aufgedeckt?",
+      "en": "What scandal has been exposed by journalists recently?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "aufgedeckt"
+    }
+  },
+  {
+    "german": "die Enthüllung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Enthüllungen",
+    "english": "revelation, exposé",
+    "level": "B1",
+    "related": [
+      "aufdecken (to expose)",
+      "der Skandal (scandal)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Enthüllung (NOM) über die geheimen Zahlungen schlug hohe Wellen.",
+        "en": "The revelation about the secret payments caused a big stir."
+      },
+      {
+        "de": "Nach der Enthüllung (DAT) traten mehrere Manager zurück.",
+        "en": "After the revelation, several managers resigned."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Enthüllung (AKK) hat dich in letzter Zeit am meisten überrascht?",
+      "en": "Which revelation has surprised you the most recently?"
+    }
+  },
+  {
+    "german": "die Hetze",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "incitement, hate campaign",
+    "level": "B1",
+    "related": [
+      "hetzen (to incite)",
+      "der Hasskommentar (hate comment)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Plattform wurde für die Verbreitung von Hetze (DAT) scharf kritisiert.",
+        "en": "The platform was sharply criticized for spreading incitement."
+      },
+      {
+        "de": "Unter dem Beitrag sammelte sich schnell gezielte Hetze (NOM) gegen eine Minderheit.",
+        "en": "Targeted incitement against a minority quickly accumulated under the post."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie sollten Plattformen gegen Hetze (AKK) im Netz vorgehen?",
+      "en": "How should platforms take action against incitement online?"
+    }
+  },
+  {
+    "german": "hetzen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to incite, to stir up hatred",
+    "level": "B1",
+    "related": [
+      "die Hetze (incitement)",
+      "der Hasskommentar (hate comment)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In seinen Videos hetzte er regelmäßig gegen Journalisten.",
+        "en": "In his videos, he regularly incited hatred against journalists."
+      },
+      {
+        "de": "Manche Accounts hetzen bewusst gegen bestimmte Gruppen, um Aufmerksamkeit zu bekommen.",
+        "en": "Some accounts deliberately incite hatred against certain groups to gain attention."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was sollte man tun, wenn jemand online gegen andere hetzt?",
+      "en": "What should you do if someone incites hatred against others online?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gehetzt"
+    }
+  },
+  {
+    "german": "der Hasskommentar",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Hasskommentare",
+    "english": "hate comment",
+    "level": "B1",
+    "related": [
+      "kommentieren (to comment)",
+      "die Hetze (incitement)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Unter ihrem Beitrag häuften sich innerhalb weniger Minuten die Hasskommentare.",
+        "en": "Hate comments piled up under her post within minutes."
+      },
+      {
+        "de": "Sie zeigte den anonymen Hasskommentar (AKK) bei der Polizei an.",
+        "en": "She reported the anonymous hate comment to the police."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie gehst du mit Hasskommentaren (DAT) unter deinen eigenen Beiträgen um?",
+      "en": "How do you deal with hate comments under your own posts?"
+    }
+  },
+  {
+    "german": "die Zensur",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "censorship",
+    "level": "B1",
+    "related": [
+      "zensieren (to censor)",
+      "die Pressefreiheit (freedom of the press)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In manchen Ländern ist die Zensur (NOM) kritischer Berichte alltäglich.",
+        "en": "In some countries, censorship of critical reports is commonplace."
+      },
+      {
+        "de": "Journalisten protestierten gegen die zunehmende Zensur (AKK) im Internet.",
+        "en": "Journalists protested against the increasing censorship of the internet."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo verläuft für dich die Grenze zwischen Moderation und Zensur (DAT)?",
+      "en": "Where do you draw the line between moderation and censorship?"
+    }
+  },
+  {
+    "german": "die Pressefreiheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "freedom of the press",
+    "level": "B1",
+    "related": [
+      "die Presse (press)",
+      "die Meinungsfreiheit (freedom of opinion)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In diesem Land wird die Pressefreiheit (NOM) seit Jahren zunehmend eingeschränkt.",
+        "en": "In this country, freedom of the press has increasingly been restricted for years."
+      },
+      {
+        "de": "Der Journalistenverband setzt sich international für die Pressefreiheit (AKK) ein.",
+        "en": "The journalists' association advocates internationally for freedom of the press."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie steht es deiner Meinung nach um die Pressefreiheit (AKK) in Europa?",
+      "en": "In your opinion, how is freedom of the press faring in Europe?"
+    }
+  },
+  {
+    "german": "die Unabhängigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "independence",
+    "level": "B1",
+    "related": [
+      "unabhängig (independent)",
+      "die Objektivität (objectivity)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die finanzielle Unabhängigkeit (NOM) der Redaktion wurde durch die neuen Anteilseigner infrage gestellt.",
+        "en": "The editorial team's financial independence was called into question by the new shareholders."
+      },
+      {
+        "de": "Für ihre journalistische Unabhängigkeit (AKK) ist die Zeitung bekannt und respektiert.",
+        "en": "The newspaper is known and respected for its journalistic independence."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wichtig ist dir die Unabhängigkeit (NOM) eines Mediums, das du regelmäßig liest?",
+      "en": "How important is the independence of a media outlet you regularly read?"
+    }
+  },
+  {
+    "german": "einseitig",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "one-sided, biased",
+    "level": "B1",
+    "related": [
+      "die Einseitigkeit (one-sidedness)",
+      "ausgewogen (balanced)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Viele Zuschauer empfanden die Berichterstattung über den Konflikt als einseitig.",
+        "en": "Many viewers found the reporting on the conflict to be one-sided."
+      },
+      {
+        "de": "Ein einseitiger Artikel verliert bei kritischen Lesern schnell an Glaubwürdigkeit.",
+        "en": "A one-sided article quickly loses credibility with critical readers."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Findest du die Nachrichten in deinem Land manchmal einseitig?",
+      "en": "Do you sometimes find the news in your country one-sided?"
+    }
+  },
+  {
+    "german": "die Einseitigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "one-sidedness, bias",
+    "level": "B1",
+    "related": [
+      "einseitig (one-sided)",
+      "ausgewogen (balanced)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Chefredakteur wurde wegen der Einseitigkeit (GEN) seiner Kommentare stark kritisiert.",
+        "en": "The editor-in-chief was heavily criticized for the one-sidedness of his commentaries."
+      },
+      {
+        "de": "Kritiker bemängelten die Einseitigkeit (AKK) der Studie, die nur eine Perspektive berücksichtigte.",
+        "en": "Critics criticized the one-sidedness of the study, which only considered one perspective."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Woran erkennst du die Einseitigkeit (AKK) eines Berichts?",
+      "en": "How do you recognize the one-sidedness of a report?"
+    }
+  },
+  {
+    "german": "ausgewogen",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "balanced",
+    "level": "B1",
+    "related": [
+      "die Ausgewogenheit (balance)",
+      "neutral (neutral)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der öffentlich-rechtliche Sender ist gesetzlich zu einer ausgewogenen Berichterstattung verpflichtet.",
+        "en": "The public broadcaster is legally obliged to provide balanced reporting."
+      },
+      {
+        "de": "Ihr Kommentar wirkte überraschend ausgewogen, obwohl das Thema sehr umstritten war.",
+        "en": "Her commentary seemed surprisingly balanced, even though the topic was very controversial."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie findest du heraus, ob eine Quelle wirklich ausgewogen berichtet?",
+      "en": "How do you find out whether a source reports in a truly balanced way?"
+    }
+  },
+  {
+    "german": "die Ausgewogenheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "balance, impartiality",
+    "level": "B1",
+    "related": [
+      "ausgewogen (balanced)",
+      "die Objektivität (objectivity)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Ausgewogenheit (NOM) der Sendung wurde von mehreren Parteien infrage gestellt.",
+        "en": "Several parties questioned the balance of the program."
+      },
+      {
+        "de": "Der Chefredakteur achtete streng auf die Ausgewogenheit (AKK) der Berichterstattung.",
+        "en": "The editor-in-chief paid strict attention to the balance of the reporting."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lässt sich die Ausgewogenheit (NOM) einer Debatte im Fernsehen überhaupt messen?",
+      "en": "How can the balance of a televised debate even be measured?"
+    }
+  },
+  {
+    "german": "die Zielgruppe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Zielgruppen",
+    "english": "target audience",
+    "level": "B1",
+    "related": [
+      "die Reichweite (reach)",
+      "der Beitrag (post)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Kampagne richtete sich gezielt an eine jüngere Zielgruppe (AKK).",
+        "en": "The campaign specifically targeted a younger audience."
+      },
+      {
+        "de": "Die Redaktion passt ihre Sprache ganz bewusst an die Zielgruppe (AKK) an.",
+        "en": "The editorial team deliberately adapts its language to the target audience."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Zielgruppe (AKK) erreicht ihr mit eurem Newsletter hauptsächlich?",
+      "en": "Which target audience does your newsletter mainly reach?"
+    }
+  },
+  {
+    "german": "seriös",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "reputable, serious, trustworthy",
+    "level": "B1",
+    "related": [
+      "unseriös (disreputable)",
+      "die Glaubwürdigkeit (credibility)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nicht jede Internetseite, die seriös wirkt, ist auch tatsächlich zuverlässig.",
+        "en": "Not every website that seems reputable is actually reliable."
+      },
+      {
+        "de": "Sie informiert sich am liebsten über wenige, aber dafür seriöse Quellen.",
+        "en": "She prefers to get her information from a few, but reputable, sources."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Woran erkennst du, ob ein Nachrichtenportal seriös ist?",
+      "en": "How can you tell whether a news portal is reputable?"
+    }
+  },
+  {
+    "german": "unseriös",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "disreputable, dubious",
+    "level": "B1",
+    "related": [
+      "seriös (reputable)",
+      "die Falschmeldung (false report)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Artikel stammte von einer unseriösen Seite, die schon öfter falsche Zahlen verbreitet hatte.",
+        "en": "The article came from a dubious site that had spread false figures several times before."
+      },
+      {
+        "de": "Manche Werbeanzeigen wirken auf den ersten Blick ziemlich unseriös.",
+        "en": "Some ads seem quite dubious at first glance."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was macht für dich eine Quelle im Internet unseriös?",
+      "en": "What makes a source on the internet dubious to you?"
+    }
+  },
+  {
+    "german": "die Verschwörungstheorie",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Verschwörungstheorien",
+    "english": "conspiracy theory",
+    "level": "B1",
+    "related": [
+      "die Falschmeldung (false report)",
+      "der Fakt (fact)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Verschwörungstheorie (NOM) verbreitete sich in den sozialen Medien schneller als jede Richtigstellung.",
+        "en": "The conspiracy theory spread on social media faster than any correction."
+      },
+      {
+        "de": "Er glaubte an eine Verschwörungstheorie (AKK), die von keiner seriösen Quelle bestätigt wurde.",
+        "en": "He believed in a conspiracy theory that no reputable source confirmed."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie reagierst du, wenn ein Freund an eine Verschwörungstheorie (AKK) glaubt?",
+      "en": "How do you react when a friend believes in a conspiracy theory?"
+    }
+  },
+  {
+    "german": "der Troll",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Trolle",
+    "english": "internet troll",
+    "level": "B1",
+    "related": [
+      "der Hasskommentar (hate comment)",
+      "provozieren (to provoke)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Unter fast jedem politischen Beitrag taucht irgendwann ein Troll auf.",
+        "en": "A troll shows up at some point under almost every political post."
+      },
+      {
+        "de": "Sie entschied sich, den Troll (AKK) einfach zu ignorieren, statt zu antworten.",
+        "en": "She decided to simply ignore the troll instead of responding."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie gehst du mit einem Troll (DAT) in den Kommentaren um?",
+      "en": "How do you deal with a troll in the comments?"
+    }
+  },
+  {
+    "german": "die Sperrung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Sperrungen",
+    "english": "blocking, account suspension",
+    "level": "B1",
+    "related": [
+      "sperren (to block)",
+      "löschen (to delete)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach wiederholten Hasskommentaren drohte ihm die Sperrung (NOM) seines Accounts.",
+        "en": "After repeated hate comments, he was threatened with the suspension of his account."
+      },
+      {
+        "de": "Die Plattform begründete die Sperrung (AKK) mit einem Verstoß gegen die Richtlinien.",
+        "en": "The platform justified the suspension by citing a violation of its guidelines."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hältst du die Sperrung (AKK) von Accounts bei Falschmeldungen für sinnvoll?",
+      "en": "Do you think suspending accounts over false reports makes sense?"
+    }
+  },
+  {
+    "german": "die Wiederverwertung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Wiederverwertungen",
+    "english": "reuse / recycling (of materials)",
+    "level": "B1",
+    "related": [
+      "Recycling (recycling)",
+      "wiederverwerten (to reuse)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Wiederverwertung (NOM) von Glas spart viel Energie.",
+        "en": "The reuse of glass saves a lot of energy."
+      },
+      {
+        "de": "Unsere Firma setzt stark auf die Wiederverwertung (AKK) alter Materialien.",
+        "en": "Our company relies heavily on the reuse of old materials."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum ist die Wiederverwertung (NOM) von Rohstoffen so wichtig?",
+      "en": "Why is the reuse of raw materials so important?"
+    }
+  },
+  {
+    "german": "der Restmüll",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "residual waste (non-recyclable)",
+    "level": "B1",
+    "related": [
+      "Mülltrennung (waste separation)",
+      "Biomüll (organic waste)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Zerbrochenes Porzellan gehört in den Restmüll (AKK), nicht ins Glas.",
+        "en": "Broken porcelain goes in the residual waste, not the glass bin."
+      },
+      {
+        "de": "Die Tonne für den Restmüll (AKK) wird nur alle zwei Wochen geleert.",
+        "en": "The bin for residual waste is only emptied every two weeks."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was gehört bei euch alles in den Restmüll (AKK)?",
+      "en": "What all goes into the residual waste at your place?"
+    }
+  },
+  {
+    "german": "der Biomüll",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "organic/bio waste",
+    "level": "B1",
+    "related": [
+      "Kompost (compost)",
+      "Restmüll (residual waste)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Kaffeesatz und Obstschalen wirft sie immer in den Biomüll (AKK).",
+        "en": "She always throws coffee grounds and fruit peels into the organic waste."
+      },
+      {
+        "de": "Der Biomüll (NOM) wird später zu Kompost verarbeitet.",
+        "en": "The organic waste is later processed into compost."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Trennt ihr den Biomüll (AKK) zu Hause konsequent?",
+      "en": "Do you consistently separate organic waste at home?"
+    }
+  },
+  {
+    "german": "das Pfand",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "",
+    "english": "deposit (on bottles/cans)",
+    "level": "B1",
+    "related": [
+      "Mehrwegflasche (reusable bottle)",
+      "Pfandflasche (deposit bottle)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wenn du die Flaschen zurückbringst, bekommst du das Pfand (AKK) zurück.",
+        "en": "If you return the bottles, you get the deposit back."
+      },
+      {
+        "de": "Auf vielen Getränkedosen ist mittlerweile Pfand.",
+        "en": "Many beverage cans now carry a deposit."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viel Pfand (AKK) bezahlst du normalerweise für eine Flasche?",
+      "en": "How much deposit do you normally pay for a bottle?"
+    }
+  },
+  {
+    "german": "der CO2-Ausstoß",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "CO2 emissions",
+    "level": "B1",
+    "related": [
+      "Emission (emission)",
+      "Klimaschutz (climate protection)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Flugverkehr erhöht den CO2-Ausstoß (AKK) enorm.",
+        "en": "Air travel enormously increases CO2 emissions."
+      },
+      {
+        "de": "Viele Städte wollen ihren CO2-Ausstoß (AKK) bis 2030 halbieren.",
+        "en": "Many cities want to halve their CO2 emissions by 2030."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie kann man den CO2-Ausstoß (AKK) im Alltag senken?",
+      "en": "How can you reduce CO2 emissions in everyday life?"
+    }
+  },
+  {
+    "german": "die Windkraft",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "wind power",
+    "level": "B1",
+    "related": [
+      "erneuerbare Energie (renewable energy)",
+      "Windrad (wind turbine)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An der Küste wird viel Strom aus Windkraft (DAT) gewonnen.",
+        "en": "On the coast, a lot of electricity is generated from wind power."
+      },
+      {
+        "de": "Die Gemeinde investiert in neue Windkraft (AKK), um unabhängiger zu werden.",
+        "en": "The municipality is investing in new wind power to become more independent."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Findest du, dass Deutschland mehr auf Windkraft (AKK) setzen sollte?",
+      "en": "Do you think Germany should rely more on wind power?"
+    }
+  },
+  {
+    "german": "der ökologische Fußabdruck",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die ökologischen Fußabdrücke",
+    "english": "ecological footprint",
+    "level": "B1",
+    "related": [
+      "nachhaltig (sustainable)",
+      "Ressource (resource)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mit diesem Test kannst du deinen ökologischen Fußabdruck (AKK) berechnen.",
+        "en": "With this test you can calculate your ecological footprint."
+      },
+      {
+        "de": "Weniger Fleisch zu essen verkleinert den ökologischen Fußabdruck (AKK) deutlich.",
+        "en": "Eating less meat significantly reduces your ecological footprint."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon mal deinen ökologischen Fußabdruck (AKK) gemessen?",
+      "en": "Have you ever measured your ecological footprint?"
+    }
+  },
+  {
+    "german": "die Ressource",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ressourcen",
+    "english": "resource",
+    "level": "B1",
+    "related": [
+      "Ressourcenschonung (resource conservation)",
+      "Rohstoff (raw material)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Trinkwasser ist eine Ressource (NOM), die vielerorts knapp wird.",
+        "en": "Drinking water is a resource that is becoming scarce in many places."
+      },
+      {
+        "de": "Wir sollten die Ressourcen (AKK) unseres Planeten sorgfältiger nutzen.",
+        "en": "We should use our planet's resources more carefully."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Ressource (AKK) hältst du für am wertvollsten?",
+      "en": "Which resource do you consider the most valuable?"
+    }
+  },
+  {
+    "german": "die Ressourcenschonung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "resource conservation",
+    "level": "B1",
+    "related": [
+      "Ressource (resource)",
+      "Nachhaltigkeit (sustainability)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ressourcenschonung (NOM) beginnt schon beim Einkaufen.",
+        "en": "Resource conservation starts already with shopping."
+      },
+      {
+        "de": "Das Unternehmen hat ein Programm zur Ressourcenschonung (DAT) eingeführt.",
+        "en": "The company introduced a program for resource conservation."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was tust du persönlich zur Ressourcenschonung (DAT)?",
+      "en": "What do you personally do for resource conservation?"
+    }
+  },
+  {
+    "german": "die Verpackung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Verpackungen",
+    "english": "packaging",
+    "level": "B1",
+    "related": [
+      "Plastik (plastic)",
+      "Müll (waste)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Supermarkt ärgert sie sich oft über unnötige Verpackung (AKK).",
+        "en": "At the supermarket she often gets annoyed about unnecessary packaging."
+      },
+      {
+        "de": "Immer mehr Läden verkaufen Produkte ohne Verpackung (AKK).",
+        "en": "More and more shops sell products without packaging."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Achtest du beim Einkaufen auf die Verpackung (AKK) der Produkte?",
+      "en": "Do you pay attention to the packaging of products when shopping?"
+    }
+  },
+  {
+    "german": "verzichten",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to do without, to forgo (something)",
+    "level": "B1",
+    "related": [
+      "sparen (to save)",
+      "Konsum (consumption)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie versucht, im Alltag auf Plastiktüten (AKK) zu verzichten.",
+        "en": "She tries to do without plastic bags in everyday life."
+      },
+      {
+        "de": "Auf das Auto zu verzichten fällt ihm in der Stadt leicht.",
+        "en": "Doing without a car is easy for him in the city."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Auf was würde es dir schwerfallen zu verzichten?",
+      "en": "What would it be hard for you to do without?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verzichtet"
+    }
+  },
+  {
+    "german": "der Meeresspiegel",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "sea level",
+    "level": "B1",
+    "related": [
+      "Gletscher (glacier)",
+      "Klimawandel (climate change)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Meeresspiegel (NOM) steigt wegen der schmelzenden Gletscher.",
+        "en": "Sea level is rising because of the melting glaciers."
+      },
+      {
+        "de": "Manche Inseln könnten durch den steigenden Meeresspiegel (AKK) verschwinden.",
+        "en": "Some islands could disappear due to the rising sea level."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was passiert, wenn der Meeresspiegel (NOM) weiter steigt?",
+      "en": "What happens if sea level keeps rising?"
+    }
+  },
+  {
+    "german": "schmelzen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to melt",
+    "level": "B1",
+    "related": [
+      "Gletscher (glacier)",
+      "Eis (ice)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Arktis schmilzt das Eis schneller als erwartet.",
+        "en": "In the Arctic, the ice is melting faster than expected."
+      },
+      {
+        "de": "Der Gletscher ist in den letzten Jahren stark geschmolzen.",
+        "en": "The glacier has melted significantly in recent years."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum schmelzen die Gletscher (NOM) weltweit so schnell?",
+      "en": "Why are glaciers melting so fast worldwide?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "geschmolzen"
+    }
+  },
+  {
+    "german": "der Gletscher",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Gletscher",
+    "english": "glacier",
+    "level": "B1",
+    "related": [
+      "schmelzen (to melt)",
+      "Meeresspiegel (sea level)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Gletscher (NOM) in den Alpen ist in zehn Jahren deutlich kleiner geworden.",
+        "en": "The glacier in the Alps has become noticeably smaller in ten years."
+      },
+      {
+        "de": "Forscher beobachten den Gletscher (AKK) jedes Jahr mit Satellitenbildern.",
+        "en": "Researchers monitor the glacier every year using satellite images."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warst du schon einmal an einem Gletscher (DAT)?",
+      "en": "Have you ever been at a glacier?"
+    }
+  },
+  {
+    "german": "die Umweltkatastrophe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Umweltkatastrophen",
+    "english": "environmental disaster",
+    "level": "B1",
+    "related": [
+      "Naturkatastrophe (natural disaster)",
+      "Umweltschutz (environmental protection)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Ölunfall im Meer gilt als schwere Umweltkatastrophe (NOM).",
+        "en": "The oil accident at sea is considered a severe environmental disaster."
+      },
+      {
+        "de": "Nach der Umweltkatastrophe (DAT) dauerte es Jahre, bis sich die Natur erholte.",
+        "en": "After the environmental disaster, it took years for nature to recover."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du ein Beispiel für eine Umweltkatastrophe (AKK) in der Geschichte?",
+      "en": "Do you know an example of an environmental disaster in history?"
+    }
+  },
+  {
+    "german": "die Klimakrise",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "climate crisis",
+    "level": "B1",
+    "related": [
+      "Klimawandel (climate change)",
+      "Klimaschutz (climate protection)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Klimakrise (NOM) betrifft vor allem ärmere Länder am stärksten.",
+        "en": "The climate crisis affects poorer countries the most."
+      },
+      {
+        "de": "Viele Jugendliche demonstrieren wegen der Klimakrise (GEN).",
+        "en": "Many young people are demonstrating because of the climate crisis."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was sollte deiner Meinung nach gegen die Klimakrise (AKK) getan werden?",
+      "en": "In your opinion, what should be done about the climate crisis?"
+    }
+  },
+  {
+    "german": "der Klimaschutz",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "climate protection",
+    "level": "B1",
+    "related": [
+      "Klimakrise (climate crisis)",
+      "Nachhaltigkeit (sustainability)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Regierung hat ein neues Gesetz zum Klimaschutz (DAT) verabschiedet.",
+        "en": "The government passed a new law on climate protection."
+      },
+      {
+        "de": "Klimaschutz (NOM) sollte schon in der Schule ein Thema sein.",
+        "en": "Climate protection should already be a topic in school."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was tust du persönlich für den Klimaschutz (AKK)?",
+      "en": "What do you personally do for climate protection?"
+    }
+  },
+  {
+    "german": "der Kompost",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "compost",
+    "level": "B1",
+    "related": [
+      "Biomüll (organic waste)",
+      "kompostieren (to compost)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Garten haben wir einen eigenen Kompost (AKK) für Gemüsereste.",
+        "en": "In the garden we have our own compost for vegetable scraps."
+      },
+      {
+        "de": "Aus dem Kompost (DAT) wird nach ein paar Monaten nährstoffreiche Erde.",
+        "en": "After a few months the compost turns into nutrient-rich soil."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du zu Hause Platz für einen Kompost (AKK)?",
+      "en": "Do you have space for a compost at home?"
+    }
+  },
+  {
+    "german": "kompostieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to compost",
+    "level": "B1",
+    "related": [
+      "Kompost (compost)",
+      "Biomüll (organic waste)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie kompostiert fast alle Küchenabfälle im Garten.",
+        "en": "She composts almost all kitchen waste in the garden."
+      },
+      {
+        "de": "Man sollte gekochte Speisereste besser nicht kompostieren.",
+        "en": "You shouldn't really compost cooked food leftovers."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kompostierst du deine Gemüsereste selbst?",
+      "en": "Do you compost your vegetable scraps yourself?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "kompostiert"
+    }
+  },
+  {
+    "german": "der Gelbe Sack",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Gelben Säcke",
+    "english": "yellow recycling bag (for plastic/packaging waste)",
+    "level": "B1",
+    "related": [
+      "Mülltrennung (waste separation)",
+      "Verpackung (packaging)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Plastikverpackungen gehören in den Gelben Sack (AKK), nicht in den Restmüll.",
+        "en": "Plastic packaging goes in the yellow recycling bag, not the residual waste."
+      },
+      {
+        "de": "Der Gelbe Sack (NOM) wird bei uns alle zwei Wochen am Mittwoch abgeholt.",
+        "en": "The yellow recycling bag is collected at our place every two weeks on Wednesday."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Weißt du genau, was alles in den Gelben Sack (AKK) darf?",
+      "en": "Do you know exactly what is allowed in the yellow recycling bag?"
+    }
+  },
+  {
+    "german": "die Energiewende",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "energy transition (shift to renewable energy)",
+    "level": "B1",
+    "related": [
+      "erneuerbare Energie (renewable energy)",
+      "Windkraft (wind power)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Energiewende (NOM) soll Deutschland unabhängiger von Kohle und Öl machen.",
+        "en": "The energy transition is meant to make Germany more independent of coal and oil."
+      },
+      {
+        "de": "Ohne mehr Speicherkapazität kommt die Energiewende (NOM) nur langsam voran.",
+        "en": "Without more storage capacity, the energy transition is only progressing slowly."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie läuft die Energiewende (NOM) in deinem Land?",
+      "en": "How is the energy transition going in your country?"
+    }
+  },
+  {
+    "german": "die Elektromobilität",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "electric mobility",
+    "level": "B1",
+    "related": [
+      "Elektroauto (electric car)",
+      "nachhaltig (sustainable)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Stadt fördert die Elektromobilität (AKK) mit günstigen Ladestationen.",
+        "en": "The city promotes electric mobility with affordable charging stations."
+      },
+      {
+        "de": "Elektromobilität (NOM) spielt im öffentlichen Nahverkehr eine immer größere Rolle.",
+        "en": "Electric mobility plays an increasingly important role in public transport."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Glaubst du, dass sich Elektromobilität (NOM) bald durchsetzt?",
+      "en": "Do you think electric mobility will soon become the norm?"
+    }
+  },
+  {
+    "german": "der Umweltaktivist",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Umweltaktivisten",
+    "english": "environmental activist",
+    "level": "B1",
+    "related": [
+      "Klimaschutz (climate protection)",
+      "Protest (protest)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Umweltaktivist (NOM) organisiert regelmäßig Aufräumaktionen am Fluss.",
+        "en": "The environmental activist regularly organizes clean-up actions at the river."
+      },
+      {
+        "de": "Viele junge Umweltaktivisten (NOM) setzen sich für strengere Klimagesetze ein.",
+        "en": "Many young environmental activists campaign for stricter climate laws."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du einen bekannten Umweltaktivisten (AKK)?",
+      "en": "Do you know a well-known environmental activist?"
+    }
+  },
+  {
+    "german": "die Naturkatastrophe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Naturkatastrophen",
+    "english": "natural disaster",
+    "level": "B1",
+    "related": [
+      "Überschwemmung (flood)",
+      "Dürre (drought)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Naturkatastrophe (DAT) halfen viele Freiwillige beim Wiederaufbau.",
+        "en": "After the natural disaster, many volunteers helped with the rebuilding."
+      },
+      {
+        "de": "Extreme Naturkatastrophen (NOM) nehmen wegen des Klimawandels zu.",
+        "en": "Extreme natural disasters are increasing because of climate change."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie bereiten sich Länder auf eine Naturkatastrophe (AKK) vor?",
+      "en": "How do countries prepare for a natural disaster?"
+    }
+  },
+  {
+    "german": "der Waldbrand",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Waldbrände",
+    "english": "forest fire",
+    "level": "B1",
+    "related": [
+      "Dürre (drought)",
+      "Naturkatastrophe (natural disaster)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen der langen Trockenheit brach ein großer Waldbrand (NOM) aus.",
+        "en": "Because of the long dry spell, a big forest fire broke out."
+      },
+      {
+        "de": "Die Feuerwehr kämpfte tagelang gegen den Waldbrand (AKK).",
+        "en": "The fire department fought the forest fire for days."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon mal einen Waldbrand (AKK) in den Nachrichten gesehen?",
+      "en": "Have you ever seen a forest fire in the news?"
+    }
+  },
+  {
+    "german": "die Abholzung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "deforestation",
+    "level": "B1",
+    "related": [
+      "Regenwald (rainforest)",
+      "Artenvielfalt (biodiversity)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Abholzung (NOM) des Regenwaldes bedroht viele Tierarten.",
+        "en": "The deforestation of the rainforest threatens many animal species."
+      },
+      {
+        "de": "Umweltorganisationen protestieren seit Jahren gegen die Abholzung (AKK).",
+        "en": "Environmental organizations have been protesting against deforestation for years."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Folgen hat die Abholzung (NOM) für das Klima?",
+      "en": "What consequences does deforestation have for the climate?"
+    }
+  },
+  {
+    "german": "der Regenwald",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Regenwälder",
+    "english": "rainforest",
+    "level": "B1",
+    "related": [
+      "Abholzung (deforestation)",
+      "Artenvielfalt (biodiversity)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Regenwald (NOM) produziert einen großen Teil des Sauerstoffs der Erde.",
+        "en": "The rainforest produces a large part of the earth's oxygen."
+      },
+      {
+        "de": "Sie reiste letztes Jahr in den Regenwald (AKK), um dort zu forschen.",
+        "en": "She traveled to the rainforest last year to do research there."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum ist der Schutz des Regenwaldes (GEN) so wichtig?",
+      "en": "Why is protecting the rainforest so important?"
+    }
+  },
+  {
+    "german": "umweltbewusst",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "environmentally conscious",
+    "level": "B1",
+    "related": [
+      "Umweltbewusstsein (environmental awareness)",
+      "nachhaltig (sustainable)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Immer mehr Konsumenten entscheiden sich umweltbewusst (NOM) für Secondhand-Kleidung.",
+        "en": "More and more consumers are deciding to buy secondhand clothing in an environmentally conscious way."
+      },
+      {
+        "de": "Sein umweltbewusstes (NOM) Verhalten beeindruckt seine Kollegen.",
+        "en": "His environmentally conscious behavior impresses his colleagues."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Lebst du in deinem Alltag umweltbewusst?",
+      "en": "Do you live in an environmentally conscious way in your everyday life?"
+    }
+  },
+  {
+    "german": "die Toleranz",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "tolerance",
+    "level": "B1",
+    "related": [
+      "Vielfalt (diversity)",
+      "Gerechtigkeit (justice)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Schule möchte Toleranz (AKK) gegenüber anderen Kulturen fördern.",
+        "en": "The school wants to promote tolerance towards other cultures."
+      },
+      {
+        "de": "Ohne gegenseitige Toleranz (AKK) funktioniert keine Gesellschaft.",
+        "en": "No society functions without mutual tolerance."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie kann man Toleranz (AKK) schon bei Kindern fördern?",
+      "en": "How can you foster tolerance already in children?"
+    }
+  },
+  {
+    "german": "die Vielfalt",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "diversity",
+    "level": "B1",
+    "related": [
+      "Toleranz (tolerance)",
+      "Minderheit (minority)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die kulturelle Vielfalt (NOM) der Stadt zeigt sich an den vielen Restaurants.",
+        "en": "The city's cultural diversity shows in the many restaurants."
+      },
+      {
+        "de": "Das Unternehmen setzt sich aktiv für mehr Vielfalt (AKK) im Team ein.",
+        "en": "The company actively promotes more diversity in the team."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wichtig ist dir Vielfalt (NOM) am Arbeitsplatz?",
+      "en": "How important is diversity in the workplace to you?"
+    }
+  },
+  {
+    "german": "die Flüchtlingshilfe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "refugee aid",
+    "level": "B1",
+    "related": [
+      "Ehrenamt (volunteer work)",
+      "Solidarität (solidarity)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Ankunft vieler Familien organisierte die Gemeinde schnell Flüchtlingshilfe (AKK).",
+        "en": "After many families arrived, the community quickly organized refugee aid."
+      },
+      {
+        "de": "Sie arbeitet seit zwei Jahren ehrenamtlich bei der Flüchtlingshilfe (DAT).",
+        "en": "She has been volunteering with refugee aid for two years."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du eine Organisation, die Flüchtlingshilfe (AKK) leistet?",
+      "en": "Do you know an organization that provides refugee aid?"
+    }
+  },
+  {
+    "german": "die Zivilcourage",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "civil courage (standing up for what's right)",
+    "level": "B1",
+    "related": [
+      "Gerechtigkeit (justice)",
+      "Verantwortung (responsibility)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Mann zeigte Zivilcourage (AKK), als er dem Opfer half.",
+        "en": "The man showed civil courage when he helped the victim."
+      },
+      {
+        "de": "In der Schule sollte man Zivilcourage (AKK) von klein auf lernen.",
+        "en": "Civil courage should be learned in school from an early age."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warst du schon mal in einer Situation, die Zivilcourage (AKK) erforderte?",
+      "en": "Have you ever been in a situation that required civil courage?"
+    }
+  },
+  {
+    "german": "die Nachbarschaftshilfe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "neighborhood help / neighborly assistance",
+    "level": "B1",
+    "related": [
+      "Ehrenamt (volunteer work)",
+      "Gemeinschaft (community)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Während der Pandemie entstand in vielen Straßen spontane Nachbarschaftshilfe (NOM).",
+        "en": "During the pandemic, spontaneous neighborhood help emerged on many streets."
+      },
+      {
+        "de": "Er bietet über eine App kostenlose Nachbarschaftshilfe (AKK) für ältere Leute an.",
+        "en": "He offers free neighborly assistance for elderly people through an app."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es in deiner Straße so etwas wie Nachbarschaftshilfe (AKK)?",
+      "en": "Is there something like neighborhood help on your street?"
+    }
+  },
+  {
+    "german": "der Rechtsstaat",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Rechtsstaaten",
+    "english": "rule of law (state governed by law)",
+    "level": "B1",
+    "related": [
+      "Verfassung (constitution)",
+      "Gerechtigkeit (justice)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In einem Rechtsstaat (DAT) sind alle Bürger vor dem Gesetz gleich.",
+        "en": "In a state governed by law, all citizens are equal before the law."
+      },
+      {
+        "de": "Viele Demonstranten fordern die Stärkung des Rechtsstaats (GEN).",
+        "en": "Many demonstrators demand the strengthening of the rule of law."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum ist ein funktionierender Rechtsstaat (NOM) so wichtig für eine Demokratie?",
+      "en": "Why is a functioning rule of law so important for a democracy?"
+    }
+  },
+  {
+    "german": "die Koalition",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Koalitionen",
+    "english": "coalition (political)",
+    "level": "B1",
+    "related": [
+      "Regierung (government)",
+      "Partei (political party)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Wahl mussten drei Parteien eine Koalition (AKK) bilden.",
+        "en": "After the election, three parties had to form a coalition."
+      },
+      {
+        "de": "Die Koalition (NOM) konnte sich lange nicht auf ein gemeinsames Programm einigen.",
+        "en": "The coalition couldn't agree on a joint program for a long time."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Parteien bilden derzeit die Koalition (AKK) in deinem Land?",
+      "en": "Which parties currently form the coalition in your country?"
+    }
+  },
+  {
+    "german": "die Verfassung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Verfassungen",
+    "english": "constitution",
+    "level": "B1",
+    "related": [
+      "Gesetz (law)",
+      "Rechtsstaat (rule of law)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Meinungsfreiheit ist in der Verfassung (DAT) festgelegt.",
+        "en": "Freedom of speech is established in the constitution."
+      },
+      {
+        "de": "Die Studenten diskutieren im Seminar über eine mögliche Änderung der Verfassung (GEN).",
+        "en": "The students are discussing a possible change to the constitution in the seminar."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du die wichtigsten Rechte in der Verfassung (DAT) deines Landes?",
+      "en": "Do you know the most important rights in your country's constitution?"
+    }
+  },
+  {
+    "german": "das Wahlrecht",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "",
+    "english": "right to vote, suffrage",
+    "level": "B1",
+    "related": [
+      "wählen (to vote)",
+      "Demokratie (democracy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In Deutschland hat man das Wahlrecht (AKK) ab 18 Jahren.",
+        "en": "In Germany you have the right to vote from the age of 18."
+      },
+      {
+        "de": "Frauen haben das Wahlrecht (AKK) in Deutschland erst seit 1918.",
+        "en": "Women have had the right to vote in Germany only since 1918."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ab welchem Alter sollte man deiner Meinung nach das Wahlrecht (AKK) bekommen?",
+      "en": "At what age do you think people should get the right to vote?"
+    }
+  },
+  {
+    "german": "der Protest",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Proteste",
+    "english": "protest",
+    "level": "B1",
+    "related": [
+      "demonstrieren (to demonstrate)",
+      "Demonstration (demonstration)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Gegen das neue Gesetz formierte sich sofort Protest (NOM) in den sozialen Medien.",
+        "en": "Protest against the new law immediately formed on social media."
+      },
+      {
+        "de": "Der Protest (NOM) blieb friedlich, obwohl tausende Menschen auf der Straße waren.",
+        "en": "The protest remained peaceful even though thousands of people were on the street."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal an einem Protest (DAT) teilgenommen?",
+      "en": "Have you ever taken part in a protest?"
+    }
+  },
+  {
+    "german": "demonstrieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to demonstrate (protest)",
+    "level": "B1",
+    "related": [
+      "Protest (protest)",
+      "Demonstration (demonstration)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Tausende Studierende demonstrierten für günstigere Mieten.",
+        "en": "Thousands of students demonstrated for cheaper rent."
+      },
+      {
+        "de": "Sie demonstriert regelmäßig gegen den Klimawandel.",
+        "en": "She regularly demonstrates against climate change."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du für eine Sache demonstrieren, an die du glaubst?",
+      "en": "Would you demonstrate for a cause you believe in?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "demonstriert"
+    }
+  },
+  {
+    "german": "die Demonstration",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Demonstrationen",
+    "english": "demonstration",
+    "level": "B1",
+    "related": [
+      "demonstrieren (to demonstrate)",
+      "Protest (protest)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An der Demonstration (DAT) nahmen über zehntausend Menschen teil.",
+        "en": "Over ten thousand people took part in the demonstration."
+      },
+      {
+        "de": "Die Demonstration (NOM) zog friedlich durch die Innenstadt.",
+        "en": "The demonstration moved peacefully through the city center."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warst du schon mal bei einer Demonstration (DAT) dabei?",
+      "en": "Have you ever been at a demonstration?"
+    }
+  },
+  {
+    "german": "die Gerechtigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "justice",
+    "level": "B1",
+    "related": [
+      "Ungleichheit (inequality)",
+      "Rechtsstaat (rule of law)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Viele Menschen kämpfen für mehr Gerechtigkeit (AKK) in der Gesellschaft.",
+        "en": "Many people fight for more justice in society."
+      },
+      {
+        "de": "Soziale Gerechtigkeit (NOM) war das zentrale Thema der Wahlkampagne.",
+        "en": "Social justice was the central theme of the election campaign."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was bedeutet Gerechtigkeit (NOM) für dich persönlich?",
+      "en": "What does justice mean to you personally?"
+    }
+  },
+  {
+    "german": "die Ungleichheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ungleichheiten",
+    "english": "inequality",
+    "level": "B1",
+    "related": [
+      "Gerechtigkeit (justice)",
+      "Chancengleichheit (equal opportunity)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die soziale Ungleichheit (NOM) ist in den letzten Jahren gewachsen.",
+        "en": "Social inequality has grown in recent years."
+      },
+      {
+        "de": "Der Bericht untersucht die Ungleichheit (AKK) beim Zugang zu Bildung.",
+        "en": "The report examines the inequality in access to education."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Woran erkennt man gesellschaftliche Ungleichheit (AKK)?",
+      "en": "How can you recognize social inequality?"
+    }
+  },
+  {
+    "german": "die Chancengleichheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "equal opportunity",
+    "level": "B1",
+    "related": [
+      "Ungleichheit (inequality)",
+      "Bildung (education)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Schulsystem soll mehr Chancengleichheit (AKK) für alle Kinder schaffen.",
+        "en": "The school system is supposed to create more equal opportunity for all children."
+      },
+      {
+        "de": "Ohne Chancengleichheit (AKK) bleiben viele Talente ungenutzt.",
+        "en": "Without equal opportunity, a lot of talent remains unused."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es in deinem Land echte Chancengleichheit (AKK) in der Bildung?",
+      "en": "Is there real equal opportunity in education in your country?"
+    }
+  },
+  {
+    "german": "die Solidarität",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "solidarity",
+    "level": "B1",
+    "related": [
+      "Zusammenhalt (cohesion)",
+      "Spende (donation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Überschwemmung zeigten die Nachbarn große Solidarität (AKK).",
+        "en": "After the flood, the neighbors showed great solidarity."
+      },
+      {
+        "de": "Die Gewerkschaft rief zur Solidarität (DAT) mit den streikenden Arbeitern auf.",
+        "en": "The union called for solidarity with the striking workers."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann hast du zuletzt echte Solidarität (AKK) erlebt?",
+      "en": "When did you last experience real solidarity?"
+    }
+  },
+  {
+    "german": "ehrenamtlich",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "voluntary, on a voluntary basis",
+    "level": "B1",
+    "related": [
+      "Ehrenamt (volunteer work)",
+      "sich engagieren (to get involved)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er arbeitet ehrenamtlich bei der Tafel mit.",
+        "en": "He works on a voluntary basis at the food bank."
+      },
+      {
+        "de": "Die ehrenamtliche (NOM) Betreuung der Kinder wird von vielen Eltern unterstützt.",
+        "en": "The voluntary childcare is supported by many parents."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal ehrenamtlich gearbeitet?",
+      "en": "Have you ever worked on a voluntary basis?"
+    }
+  },
+  {
+    "german": "die Spende",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Spenden",
+    "english": "donation",
+    "level": "B1",
+    "related": [
+      "spenden (to donate)",
+      "Solidarität (solidarity)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mit jeder Spende (DAT) unterstützen Sie Kinder in Not.",
+        "en": "With every donation, you support children in need."
+      },
+      {
+        "de": "Die Spenden (NOM) für die Erdbebenopfer übertrafen alle Erwartungen.",
+        "en": "Donations for the earthquake victims exceeded all expectations."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon mal für einen guten Zweck eine Spende (AKK) gemacht?",
+      "en": "Have you ever made a donation for a good cause?"
+    }
+  },
+  {
+    "german": "spenden",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to donate",
+    "level": "B1",
+    "related": [
+      "Spende (donation)",
+      "Ehrenamt (volunteer work)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er spendet jeden Monat einen kleinen Betrag an eine Umweltorganisation.",
+        "en": "He donates a small amount every month to an environmental organization."
+      },
+      {
+        "de": "Nach dem Hochwasser haben viele Leute Kleidung gespendet.",
+        "en": "After the flood, many people donated clothes."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du eher Geld oder Zeit spenden?",
+      "en": "Would you rather donate money or time?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gespendet"
+    }
+  },
+  {
+    "german": "die Initiative",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Initiativen",
+    "english": "initiative",
+    "level": "B1",
+    "related": [
+      "sich engagieren (to get involved)",
+      "Bürgerinitiative (citizens' initiative)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Initiative (NOM) setzt sich für saubere Flüsse in der Region ein.",
+        "en": "The initiative advocates for clean rivers in the region."
+      },
+      {
+        "de": "Aus eigener Initiative (DAT) organisierte sie eine Spendenaktion für die Schule.",
+        "en": "On her own initiative, she organized a fundraising campaign for the school."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du eine lokale Initiative (AKK), die dir gefällt?",
+      "en": "Do you know a local initiative that you like?"
+    }
+  },
+  {
+    "german": "der Zusammenhalt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "cohesion, solidarity (within a group)",
+    "level": "B1",
+    "related": [
+      "Solidarität (solidarity)",
+      "Gemeinschaft (community)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Zusammenhalt (NOM) in der Nachbarschaft hat während der Krise zugenommen.",
+        "en": "Cohesion in the neighborhood increased during the crisis."
+      },
+      {
+        "de": "Der Trainer betont immer wieder den Zusammenhalt (AKK) im Team.",
+        "en": "The coach always emphasizes cohesion within the team."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was stärkt deiner Meinung nach den Zusammenhalt (AKK) in einer Gruppe?",
+      "en": "What do you think strengthens cohesion in a group?"
+    }
+  },
+  {
+    "german": "die Teilhabe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "participation, inclusion",
+    "level": "B1",
+    "related": [
+      "Mitbestimmung (co-determination)",
+      "Chancengleichheit (equal opportunity)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Projekt fördert die gesellschaftliche Teilhabe (AKK) von Menschen mit Behinderung.",
+        "en": "The project promotes the social participation of people with disabilities."
+      },
+      {
+        "de": "Ohne finanzielle Mittel ist politische Teilhabe (NOM) für viele schwierig.",
+        "en": "Without financial means, political participation is difficult for many."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie kann man die Teilhabe (AKK) älterer Menschen am öffentlichen Leben verbessern?",
+      "en": "How can the participation of older people in public life be improved?"
+    }
+  },
+  {
+    "german": "die Mitbestimmung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "co-determination, having a say",
+    "level": "B1",
+    "related": [
+      "Teilhabe (participation)",
+      "Demokratie (democracy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Angestellten fordern mehr Mitbestimmung (AKK) bei wichtigen Entscheidungen.",
+        "en": "The employees demand more co-determination in important decisions."
+      },
+      {
+        "de": "An vielen Schulen gibt es inzwischen Mitbestimmung (AKK) durch einen Schülerrat.",
+        "en": "Many schools now have co-determination through a student council."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viel Mitbestimmung (AKK) sollten Mitarbeiter in einem Unternehmen haben?",
+      "en": "How much say should employees have in a company?"
+    }
+  },
+  {
+    "german": "die Bürgerinitiative",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Bürgerinitiativen",
+    "english": "citizens' initiative",
+    "level": "B1",
+    "related": [
+      "Initiative (initiative)",
+      "Protest (protest)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Eine Bürgerinitiative (NOM) verhinderte den Bau der geplanten Straße.",
+        "en": "A citizens' initiative prevented the construction of the planned road."
+      },
+      {
+        "de": "Die Bürgerinitiative (NOM) sammelte über fünftausend Unterschriften.",
+        "en": "The citizens' initiative collected over five thousand signatures."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du dich an einer Bürgerinitiative (DAT) beteiligen?",
+      "en": "Would you take part in a citizens' initiative?"
+    }
+  },
+  {
+    "german": "die Prüfungsangst",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "exam anxiety",
+    "level": "B1",
+    "related": [
+      "Klausur (exam)",
+      "Prüfungsvorbereitung (exam preparation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Vor der mündlichen Prüfung litt er unter starker Prüfungsangst (DAT).",
+        "en": "Before the oral exam, he suffered from severe exam anxiety."
+      },
+      {
+        "de": "Die Uni bietet einen Kurs gegen Prüfungsangst (AKK) an.",
+        "en": "The university offers a course against exam anxiety."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du manchmal Prüfungsangst (AKK) vor wichtigen Tests?",
+      "en": "Do you sometimes have exam anxiety before important tests?"
+    }
+  },
+  {
+    "german": "die Bewerbungsfrist",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Bewerbungsfristen",
+    "english": "application deadline",
+    "level": "B1",
+    "related": [
+      "Zulassung (admission)",
+      "Stipendium (scholarship)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Bewerbungsfrist (NOM) für das Austauschprogramm läuft Ende Januar ab.",
+        "en": "The application deadline for the exchange program ends at the end of January."
+      },
+      {
+        "de": "Sie hat die Bewerbungsfrist (AKK) für das Stipendium leider knapp verpasst.",
+        "en": "She unfortunately just missed the application deadline for the scholarship."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du die Bewerbungsfrist (AKK) für das Auslandssemester?",
+      "en": "Do you know the application deadline for the semester abroad?"
+    }
+  },
+  {
+    "german": "das Auslandssemester",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Auslandssemester",
+    "english": "semester abroad",
+    "level": "B1",
+    "related": [
+      "Austausch (exchange)",
+      "Austauschprogramm (exchange program)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ihr Auslandssemester (NOM) in Spanien hat ihr Spanisch stark verbessert.",
+        "en": "Her semester abroad in Spain greatly improved her Spanish."
+      },
+      {
+        "de": "Für das Auslandssemester (AKK) musste er sich frühzeitig bewerben.",
+        "en": "He had to apply early for the semester abroad."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du gerne ein Auslandssemester (AKK) machen?",
+      "en": "Would you like to do a semester abroad?"
+    }
+  },
+  {
+    "german": "der Austausch",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Austausche",
+    "english": "exchange (academic/cultural)",
+    "level": "B1",
+    "related": [
+      "Austauschprogramm (exchange program)",
+      "Auslandssemester (semester abroad)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der kulturelle Austausch (NOM) zwischen den Partnerstädten ist sehr lebendig.",
+        "en": "The cultural exchange between the partner cities is very lively."
+      },
+      {
+        "de": "Durch den Austausch (AKK) mit anderen Studierenden lernte er viel über andere Länder.",
+        "en": "Through the exchange with other students, he learned a lot about other countries."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal an einem Austausch (DAT) teilgenommen?",
+      "en": "Have you ever taken part in an exchange?"
+    }
+  },
+  {
+    "german": "das Austauschprogramm",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Austauschprogramme",
+    "english": "exchange program",
+    "level": "B1",
+    "related": [
+      "Austausch (exchange)",
+      "Austauschstudent (exchange student)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Durch das Austauschprogramm (AKK) konnte sie ein Jahr in Frankreich studieren.",
+        "en": "Through the exchange program, she was able to study in France for a year."
+      },
+      {
+        "de": "Viele Universitäten haben ein eigenes Austauschprogramm (AKK) mit Partnerhochschulen.",
+        "en": "Many universities have their own exchange program with partner institutions."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welches Austauschprogramm (AKK) würde dich am meisten interessieren?",
+      "en": "Which exchange program would interest you the most?"
+    }
+  },
+  {
+    "german": "lebenslanges Lernen",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "lifelong learning",
+    "level": "B1",
+    "related": [
+      "Weiterbildung (further education)",
+      "Lernprozess (learning process)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In vielen Berufen ist lebenslanges Lernen inzwischen unverzichtbar.",
+        "en": "In many professions, lifelong learning has become indispensable."
+      },
+      {
+        "de": "Sie sieht lebenslanges Lernen als Chance, nicht als Last.",
+        "en": "She sees lifelong learning as an opportunity, not a burden."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum wird lebenslanges Lernen immer wichtiger?",
+      "en": "Why is lifelong learning becoming increasingly important?"
+    }
+  },
+  {
+    "german": "der Lernprozess",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Lernprozesse",
+    "english": "learning process",
+    "level": "B1",
+    "related": [
+      "Lernstrategie (learning strategy)",
+      "lebenslanges Lernen (lifelong learning)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Fehler gehören zu jedem Lernprozess (DAT) dazu.",
+        "en": "Mistakes are part of every learning process."
+      },
+      {
+        "de": "Der Lernprozess (NOM) verlief bei ihr viel schneller als erwartet.",
+        "en": "Her learning process went much faster than expected."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was hilft dir am meisten in deinem eigenen Lernprozess (DAT)?",
+      "en": "What helps you the most in your own learning process?"
+    }
+  },
+  {
+    "german": "sich fokussieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to focus (on something)",
+    "level": "B1",
+    "related": [
+      "Konzentration (concentration)",
+      "Prüfungsvorbereitung (exam preparation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Bibliothek kann er sich besser auf den Lernstoff fokussieren als zu Hause.",
+        "en": "He can focus on the material better in the library than at home."
+      },
+      {
+        "de": "Vor der Klausur fokussierte sie sich (AKK) nur noch auf die wichtigsten Kapitel.",
+        "en": "Before the exam, she focused only on the most important chapters."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Worauf solltest du dich (AKK) vor einer Prüfung am meisten fokussieren?",
+      "en": "What should you focus on the most before an exam?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "fokussiert"
+    }
+  },
+  {
+    "german": "die Konzentration",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "concentration",
+    "level": "B1",
+    "related": [
+      "sich konzentrieren (to concentrate)",
+      "Lernstrategie (learning strategy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach drei Stunden Lernen ließ seine Konzentration (NOM) spürbar nach.",
+        "en": "After three hours of studying, his concentration noticeably decreased."
+      },
+      {
+        "de": "Eine kurze Pause kann die Konzentration (AKK) wieder verbessern.",
+        "en": "A short break can improve concentration again."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was stört deine Konzentration (AKK) beim Lernen am meisten?",
+      "en": "What disturbs your concentration while studying the most?"
+    }
+  },
+  {
+    "german": "die Abschlussarbeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Abschlussarbeiten",
+    "english": "thesis, final paper",
+    "level": "B1",
+    "related": [
+      "Doktorarbeit (doctoral thesis)",
+      "Hausarbeit (term paper)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie schreibt gerade ihre Abschlussarbeit (AKK) über erneuerbare Energien.",
+        "en": "She is currently writing her thesis on renewable energy."
+      },
+      {
+        "de": "Die Abschlussarbeit (NOM) muss bis Ende des Semesters abgegeben werden.",
+        "en": "The thesis must be submitted by the end of the semester."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Über welches Thema würdest du gerne deine Abschlussarbeit (AKK) schreiben?",
+      "en": "What topic would you like to write your thesis on?"
+    }
+  },
+  {
+    "german": "die Gruppenarbeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Gruppenarbeiten",
+    "english": "group work",
+    "level": "B1",
+    "related": [
+      "Teamfähigkeit (teamwork ability)",
+      "Referat (presentation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In der Gruppenarbeit (DAT) musste jeder einen eigenen Teil übernehmen.",
+        "en": "In the group work, everyone had to take on their own part."
+      },
+      {
+        "de": "Nicht alle Studierenden mögen Gruppenarbeit (AKK) im Seminar.",
+        "en": "Not all students like group work in seminars."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bevorzugst du Gruppenarbeit (AKK) oder lieber allein zu lernen?",
+      "en": "Do you prefer group work or studying alone?"
+    }
+  },
+  {
+    "german": "der Lehrstoff",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "course material, curriculum content",
+    "level": "B1",
+    "related": [
+      "Fachrichtung (field of study)",
+      "Vorlesung (lecture)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Lehrstoff (NOM) für die Klausur ist dieses Semester sehr umfangreich.",
+        "en": "The course material for the exam is very extensive this semester."
+      },
+      {
+        "de": "Sie hat den gesamten Lehrstoff (AKK) in nur zwei Wochen wiederholt.",
+        "en": "She reviewed the entire course material in just two weeks."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie organisierst du dir den Lehrstoff (AKK) vor einer großen Prüfung?",
+      "en": "How do you organize the course material before a big exam?"
+    }
+  },
+  {
+    "german": "die Fachrichtung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Fachrichtungen",
+    "english": "field of study, specialization",
+    "level": "B1",
+    "related": [
+      "Hauptfach (major subject)",
+      "Hochschule (university)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er hat sich erst im zweiten Jahr für eine Fachrichtung (AKK) entschieden.",
+        "en": "He only decided on a field of study in the second year."
+      },
+      {
+        "de": "In welcher Fachrichtung (DAT) möchtest du deinen Master machen?",
+        "en": "In which field of study would you like to do your master's?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Fachrichtung (AKK) interessiert dich am meisten?",
+      "en": "Which field of study interests you the most?"
+    }
+  },
+  {
+    "german": "die Hochschule",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Hochschulen",
+    "english": "university, higher education institution",
+    "level": "B1",
+    "related": [
+      "Fachhochschule (university of applied sciences)",
+      "Studium (studies)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An dieser Hochschule (DAT) gibt es einen sehr guten Studiengang für Umwelttechnik.",
+        "en": "This university has a very good program for environmental technology."
+      },
+      {
+        "de": "Sie wechselte nach dem ersten Jahr an eine andere Hochschule (AKK).",
+        "en": "She transferred to a different university after the first year."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "An welcher Hochschule (DAT) würdest du gerne studieren?",
+      "en": "At which university would you like to study?"
+    }
+  },
+  {
+    "german": "das Hauptfach",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Hauptfächer",
+    "english": "major (subject)",
+    "level": "B1",
+    "related": [
+      "Nebenfach (minor subject)",
+      "Fachrichtung (field of study)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ihr Hauptfach (NOM) ist Soziologie, ihr Nebenfach Psychologie.",
+        "en": "Her major is sociology, her minor is psychology."
+      },
+      {
+        "de": "Er hat sein Hauptfach (AKK) im dritten Semester gewechselt.",
+        "en": "He changed his major in the third semester."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was wäre dein Hauptfach (NOM), wenn du noch einmal studieren würdest?",
+      "en": "What would be your major if you studied again?"
+    }
+  },
+  {
+    "german": "das Nebenfach",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Nebenfächer",
+    "english": "minor (subject)",
+    "level": "B1",
+    "related": [
+      "Hauptfach (major subject)",
+      "Fachrichtung (field of study)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Als Nebenfach (AKK) hat er Philosophie gewählt.",
+        "en": "He chose philosophy as a minor subject."
+      },
+      {
+        "de": "Das Nebenfach (NOM) wird bei der Abschlussnote mit weniger Gewicht berücksichtigt.",
+        "en": "The minor subject is weighted less in the final grade."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welches Nebenfach (AKK) würdest du zu deinem Hauptfach wählen?",
+      "en": "Which minor subject would you choose alongside your major?"
+    }
+  },
+  {
+    "german": "der Tutor",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Tutoren",
+    "english": "tutor",
+    "level": "B1",
+    "related": [
+      "Tutorium (tutorial session)",
+      "Dozent (lecturer)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Tutor (NOM) erklärte die schwierigen Aufgaben noch einmal in Ruhe.",
+        "en": "The tutor explained the difficult exercises again calmly."
+      },
+      {
+        "de": "Sie hat den Tutor (AKK) nach zusätzlichen Übungsaufgaben gefragt.",
+        "en": "She asked the tutor for additional practice exercises."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon mal einen Tutor (AKK) um Hilfe gebeten?",
+      "en": "Have you ever asked a tutor for help?"
+    }
+  },
+  {
+    "german": "das Tutorium",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Tutorien",
+    "english": "tutorial session (small group class)",
+    "level": "B1",
+    "related": [
+      "Tutor (tutor)",
+      "Seminar (seminar)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Tutorium (DAT) konnten die Studierenden offene Fragen zur Vorlesung klären.",
+        "en": "In the tutorial session, students could clarify open questions about the lecture."
+      },
+      {
+        "de": "Das Tutorium (NOM) findet jeden Donnerstagnachmittag statt.",
+        "en": "The tutorial session takes place every Thursday afternoon."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Findest du Tutorien (AKK) hilfreicher als Vorlesungen?",
+      "en": "Do you find tutorial sessions more helpful than lectures?"
+    }
+  },
+  {
+    "german": "die Fachhochschule",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Fachhochschulen",
+    "english": "university of applied sciences",
+    "level": "B1",
+    "related": [
+      "Hochschule (university)",
+      "Praktikant (intern)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An der Fachhochschule (DAT) wird viel Wert auf praktische Erfahrung gelegt.",
+        "en": "At the university of applied sciences, a lot of emphasis is placed on practical experience."
+      },
+      {
+        "de": "Sie hat sich bewusst für eine Fachhochschule (AKK) statt für eine Universität entschieden.",
+        "en": "She deliberately chose a university of applied sciences instead of a university."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was unterscheidet eine Fachhochschule (AKK) von einer Universität?",
+      "en": "What is the difference between a university of applied sciences and a university?"
+    }
+  },
+  {
+    "german": "der Praktikant",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Praktikanten",
+    "english": "intern",
+    "level": "B1",
+    "related": [
+      "Praktikum (internship)",
+      "Fachhochschule (university of applied sciences)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Praktikant (NOM) durfte bei der Projektpräsentation mitwirken.",
+        "en": "The intern was allowed to take part in the project presentation."
+      },
+      {
+        "de": "Als Praktikantin hat sie viel über das Berufsleben gelernt.",
+        "en": "As an intern, she learned a lot about working life."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was sollte ein guter Praktikant (NOM) mitbringen?",
+      "en": "What should a good intern bring to the table?"
+    }
+  },
+  {
+    "german": "die Immatrikulation",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "enrollment (at university)",
+    "level": "B1",
+    "related": [
+      "sich einschreiben (to enroll)",
+      "Studiengebühr (tuition fee)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die Immatrikulation (AKK) musste sie mehrere Dokumente einreichen.",
+        "en": "For enrollment, she had to submit several documents."
+      },
+      {
+        "de": "Die Immatrikulation (NOM) erfolgt online über das Studierendensekretariat.",
+        "en": "Enrollment takes place online through the student registration office."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Unterlagen braucht man normalerweise für die Immatrikulation (AKK)?",
+      "en": "What documents does one normally need for enrollment?"
+    }
+  },
+  {
+    "german": "die Rückmeldung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Rückmeldungen",
+    "english": "re-registration (for the next semester)",
+    "level": "B1",
+    "related": [
+      "Immatrikulation (enrollment)",
+      "Hochschule (university)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Rückmeldung (AKK) für das nächste Semester muss sie bis Ende August erledigen.",
+        "en": "She has to complete the re-registration for next semester by the end of August."
+      },
+      {
+        "de": "Ohne fristgerechte Rückmeldung (AKK) wird man exmatrikuliert.",
+        "en": "Without timely re-registration, you get de-registered."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bis wann musst du die Rückmeldung (AKK) für das nächste Semester einreichen?",
+      "en": "By when do you have to submit your re-registration for next semester?"
+    }
+  },
+  {
+    "german": "die Studiengebühr",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Studiengebühren",
+    "english": "tuition fee",
+    "level": "B1",
+    "related": [
+      "Studienkredit (student loan)",
+      "Stipendium (scholarship)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In manchen Bundesländern gibt es keine Studiengebühr (AKK) für das Erststudium.",
+        "en": "In some federal states there is no tuition fee for the first degree."
+      },
+      {
+        "de": "Die Studiengebühren (NOM) an privaten Hochschulen können sehr hoch sein.",
+        "en": "Tuition fees at private universities can be very high."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Findest du es gerecht, Studiengebühren (AKK) zu erheben?",
+      "en": "Do you think it's fair to charge tuition fees?"
+    }
+  },
+  {
+    "german": "der Numerus Clausus",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "GPA-based admission restriction (NC)",
+    "level": "B1",
+    "related": [
+      "Zulassung (admission)",
+      "Notendurchschnitt (average grade)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen des Numerus Clausus (GEN) konnte er den gewünschten Studiengang nicht beginnen.",
+        "en": "Because of the GPA-based admission limit, he couldn't start the program he wanted."
+      },
+      {
+        "de": "Für Medizin gilt an fast allen Universitäten ein strenger Numerus Clausus (NOM).",
+        "en": "For medicine, a strict GPA-based admission limit applies at almost all universities."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was hältst du vom Numerus Clausus (DAT) als Auswahlverfahren?",
+      "en": "What do you think of the GPA-based admission limit as a selection method?"
+    }
+  },
+  {
+    "german": "das Wohnheim",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Wohnheime",
+    "english": "dormitory, student residence",
+    "level": "B1",
+    "related": [
+      "Hochschule (university)",
+      "Austauschstudent (exchange student)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im ersten Semester wohnte sie noch im Wohnheim (DAT).",
+        "en": "In the first semester, she still lived in the dormitory."
+      },
+      {
+        "de": "Das Wohnheim (NOM) liegt nur zehn Minuten zu Fuß vom Campus entfernt.",
+        "en": "The dormitory is only a ten-minute walk from campus."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du lieber im Wohnheim (DAT) oder in einer eigenen Wohnung leben?",
+      "en": "Would you rather live in a dormitory or in your own apartment?"
+    }
+  },
+  {
+    "german": "die Abschlussprüfung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Abschlussprüfungen",
+    "english": "final exam",
+    "level": "B1",
+    "related": [
+      "Wiederholungsprüfung (resit exam)",
+      "Klausur (exam)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Abschlussprüfung (NOM) findet am Ende des letzten Semesters statt.",
+        "en": "The final exam takes place at the end of the last semester."
+      },
+      {
+        "de": "Vor der Abschlussprüfung (DAT) war er sehr nervös.",
+        "en": "He was very nervous before the final exam."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie bereitest du dich normalerweise auf eine Abschlussprüfung (AKK) vor?",
+      "en": "How do you usually prepare for a final exam?"
+    }
+  },
+  {
+    "german": "die mündliche Prüfung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die mündlichen Prüfungen",
+    "english": "oral exam",
+    "level": "B1",
+    "related": [
+      "schriftliche Prüfung (written exam)",
+      "Prüfungsangst (exam anxiety)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei der mündlichen Prüfung (DAT) musste sie frei über das Thema sprechen.",
+        "en": "In the oral exam, she had to speak freely about the topic."
+      },
+      {
+        "de": "Die mündliche Prüfung (NOM) dauerte nur zwanzig Minuten.",
+        "en": "The oral exam only lasted twenty minutes."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Findest du eine mündliche Prüfung (AKK) schwieriger als eine schriftliche?",
+      "en": "Do you find an oral exam more difficult than a written one?"
+    }
+  },
+  {
+    "german": "die schriftliche Prüfung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die schriftlichen Prüfungen",
+    "english": "written exam",
+    "level": "B1",
+    "related": [
+      "mündliche Prüfung (oral exam)",
+      "Klausur (exam)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die schriftliche Prüfung (AKK) hatten sie zwei Stunden Zeit.",
+        "en": "For the written exam, they had two hours of time."
+      },
+      {
+        "de": "In der schriftlichen Prüfung (DAT) durfte kein Wörterbuch benutzt werden.",
+        "en": "In the written exam, no dictionary was allowed."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bevorzugst du eine schriftliche Prüfung (AKK) oder eine mündliche?",
+      "en": "Do you prefer a written exam or an oral one?"
+    }
+  },
+  {
+    "german": "die Wiederholungsprüfung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Wiederholungsprüfungen",
+    "english": "resit exam, retake exam",
+    "level": "B1",
+    "related": [
+      "Abschlussprüfung (final exam)",
+      "durchfallen (to fail)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Weil er durchgefallen war, musste er eine Wiederholungsprüfung (AKK) ablegen.",
+        "en": "Because he had failed, he had to take a resit exam."
+      },
+      {
+        "de": "Die Wiederholungsprüfung (NOM) findet im nächsten Semester statt.",
+        "en": "The resit exam takes place next semester."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hattest du schon einmal eine Wiederholungsprüfung (AKK)?",
+      "en": "Have you ever had a resit exam?"
+    }
+  },
+  {
+    "german": "der Studienkredit",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Studienkredite",
+    "english": "student loan",
+    "level": "B1",
+    "related": [
+      "Studiengebühr (tuition fee)",
+      "Stipendium (scholarship)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er hat einen Studienkredit (AKK) aufgenommen, um sein Studium zu finanzieren.",
+        "en": "He took out a student loan to finance his studies."
+      },
+      {
+        "de": "Den Studienkredit (AKK) muss sie erst nach dem Studium zurückzahlen.",
+        "en": "She only has to pay back the student loan after her studies."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du einen Studienkredit (AKK) aufnehmen, um zu studieren?",
+      "en": "Would you take out a student loan in order to study?"
+    }
+  },
+  {
+    "german": "die Lernstrategie",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Lernstrategien",
+    "english": "learning strategy",
+    "level": "B1",
+    "related": [
+      "Lerntechnik (learning technique)",
+      "Lernprozess (learning process)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Jeder sollte seine eigene Lernstrategie (AKK) finden.",
+        "en": "Everyone should find their own learning strategy."
+      },
+      {
+        "de": "Mit einer guten Lernstrategie (DAT) spart man viel Zeit vor Prüfungen.",
+        "en": "With a good learning strategy, you save a lot of time before exams."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Lernstrategie (AKK) funktioniert bei dir am besten?",
+      "en": "Which learning strategy works best for you?"
+    }
+  },
+  {
+    "german": "auswendig lernen",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "to learn by heart, to memorize",
+    "level": "B1",
+    "related": [
+      "Wortschatz (vocabulary)",
+      "Lerntechnik (learning technique)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie musste das ganze Gedicht auswendig lernen.",
+        "en": "She had to learn the whole poem by heart."
+      },
+      {
+        "de": "Vokabeln lernt er am liebsten mit Karteikarten auswendig.",
+        "en": "He prefers to memorize vocabulary using flashcards."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Fällt es dir leicht, Texte auswendig zu lernen?",
+      "en": "Is it easy for you to learn texts by heart?"
+    }
+  },
+  {
+    "german": "die Schlüsselqualifikation",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Schlüsselqualifikationen",
+    "english": "key competency",
+    "level": "B1",
+    "related": [
+      "Kompetenz (competence)",
+      "Teamfähigkeit (teamwork ability)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Kommunikationsfähigkeit gilt heute als wichtige Schlüsselqualifikation (NOM).",
+        "en": "Communication skills are considered an important key competency today."
+      },
+      {
+        "de": "Das Seminar vermittelt Schlüsselqualifikationen (AKK) wie Zeitmanagement und Präsentationstechnik.",
+        "en": "The seminar teaches key competencies such as time management and presentation skills."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Schlüsselqualifikation (AKK) fehlt dir noch?",
+      "en": "Which key competency are you still missing?"
+    }
+  },
+  {
+    "german": "die Teamfähigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "teamwork ability",
+    "level": "B1",
+    "related": [
+      "Gruppenarbeit (group work)",
+      "Schlüsselqualifikation (key competency)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Vorstellungsgespräch fragte man gezielt nach ihrer Teamfähigkeit (DAT).",
+        "en": "In the job interview, they specifically asked about her teamwork ability."
+      },
+      {
+        "de": "Durch die Gruppenprojekte verbessert sich die Teamfähigkeit (NOM) der Studierenden.",
+        "en": "Through group projects, students' teamwork ability improves."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie würdest du deine eigene Teamfähigkeit (AKK) einschätzen?",
+      "en": "How would you assess your own teamwork ability?"
+    }
+  },
+  {
+    "german": "die Selbstständigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "independence, self-reliance",
+    "level": "B1",
+    "related": [
+      "Selbstdisziplin (self-discipline)",
+      "Kompetenz (competence)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Studium fordert von den Studierenden viel Selbstständigkeit (AKK).",
+        "en": "University studies demand a lot of independence from students."
+      },
+      {
+        "de": "Mit der Zeit gewann er immer mehr Selbstständigkeit (AKK) beim Lernen.",
+        "en": "Over time, he gained more and more independence in his studying."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wichtig ist Selbstständigkeit (NOM) beim Fernstudium?",
+      "en": "How important is independence in distance learning?"
+    }
+  },
+  {
+    "german": "sich weiterbilden",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to further educate oneself, to continue training",
+    "level": "B1",
+    "related": [
+      "lebenslanges Lernen (lifelong learning)",
+      "Fernkurs (distance learning course)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Viele Angestellte bilden sich neben dem Beruf weiter.",
+        "en": "Many employees continue their education alongside their job."
+      },
+      {
+        "de": "Sie möchte sich (AKK) im Bereich digitale Medien weiterbilden.",
+        "en": "She wants to continue her training in the field of digital media."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "In welchem Bereich würdest du dich (AKK) gerne weiterbilden?",
+      "en": "In which area would you like to continue your education?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "weitergebildet"
+    }
+  },
+  {
+    "german": "der Fernkurs",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Fernkurse",
+    "english": "distance learning course",
+    "level": "B1",
+    "related": [
+      "Fernstudium (distance learning/study)",
+      "sich weiterbilden (to continue training)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Neben ihrem Vollzeitjob macht sie einen Fernkurs (AKK) in Projektmanagement.",
+        "en": "Alongside her full-time job, she is doing a distance learning course in project management."
+      },
+      {
+        "de": "Der Fernkurs (NOM) besteht aus Online-Modulen und einer Abschlussprüfung.",
+        "en": "The distance learning course consists of online modules and a final exam."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal einen Fernkurs (AKK) gemacht?",
+      "en": "Have you ever done a distance learning course?"
+    }
+  },
+  {
+    "german": "das Fernstudium",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Fernstudien",
+    "english": "distance learning, correspondence study",
+    "level": "B1",
+    "related": [
+      "Fernkurs (distance learning course)",
+      "Selbstständigkeit (independence)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ein Fernstudium (NOM) erfordert viel Disziplin, da man allein zu Hause lernt.",
+        "en": "Distance learning requires a lot of discipline, since you study alone at home."
+      },
+      {
+        "de": "Sie hat ihr Fernstudium (AKK) berufsbegleitend absolviert.",
+        "en": "She completed her distance learning while working."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Könntest du dir ein Fernstudium (AKK) für dich vorstellen?",
+      "en": "Could you imagine doing distance learning yourself?"
+    }
+  },
+  {
+    "german": "die Doktorarbeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Doktorarbeiten",
+    "english": "doctoral thesis",
+    "level": "B1",
+    "related": [
+      "promovieren (to do a PhD)",
+      "Abschlussarbeit (thesis)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An seiner Doktorarbeit (DAT) schreibt er schon seit vier Jahren.",
+        "en": "He has been writing his doctoral thesis for four years already."
+      },
+      {
+        "de": "Die Doktorarbeit (NOM) wurde von zwei Professoren bewertet.",
+        "en": "The doctoral thesis was evaluated by two professors."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kannst du dir vorstellen, einmal eine Doktorarbeit (AKK) zu schreiben?",
+      "en": "Can you imagine writing a doctoral thesis one day?"
+    }
+  },
+  {
+    "german": "promovieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to do a doctorate, to get a PhD",
+    "level": "B1",
+    "related": [
+      "Doktorarbeit (doctoral thesis)",
+      "Hochschule (university)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie möchte nach dem Master in Biologie promovieren.",
+        "en": "After her master's degree, she wants to do a PhD in biology."
+      },
+      {
+        "de": "Er hat an einer renommierten Universität in den USA promoviert.",
+        "en": "He got his PhD at a renowned university in the USA."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du gerne irgendwann promovieren?",
+      "en": "Would you like to get a PhD at some point?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "promoviert"
+    }
+  },
+  {
+    "german": "die Prüfungsvorbereitung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Prüfungsvorbereitungen",
+    "english": "exam preparation",
+    "level": "B1",
+    "related": [
+      "Prüfungsangst (exam anxiety)",
+      "Lernstrategie (learning strategy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die Prüfungsvorbereitung (AKK) hat er sich einen festen Zeitplan gemacht.",
+        "en": "For his exam preparation, he made a fixed schedule."
+      },
+      {
+        "de": "Gute Prüfungsvorbereitung (NOM) beginnt schon Wochen vor dem Termin.",
+        "en": "Good exam preparation starts weeks before the date."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie sieht deine typische Prüfungsvorbereitung (NOM) aus?",
+      "en": "What does your typical exam preparation look like?"
+    }
+  },
+  {
+    "german": "der Notendurchschnitt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Notendurchschnitte",
+    "english": "grade point average, average grade",
+    "level": "B1",
+    "related": [
+      "Numerus Clausus (GPA-based admission limit)",
+      "Note (grade)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für diesen Studiengang braucht man einen Notendurchschnitt (AKK) von mindestens 2,0.",
+        "en": "For this program you need an average grade of at least 2.0."
+      },
+      {
+        "de": "Ihr Notendurchschnitt (NOM) hat sich im letzten Semester deutlich verbessert.",
+        "en": "Her average grade improved significantly last semester."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wichtig ist der Notendurchschnitt (NOM) für deine Zukunftspläne?",
+      "en": "How important is your average grade for your future plans?"
+    }
+  },
+  {
+    "german": "der Studienabbruch",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Studienabbrüche",
+    "english": "dropping out of studies",
+    "level": "B1",
+    "related": [
+      "durchfallen (to fail)",
+      "Fachrichtung (field of study)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Finanzielle Probleme sind ein häufiger Grund für einen Studienabbruch (AKK).",
+        "en": "Financial problems are a common reason for dropping out of studies."
+      },
+      {
+        "de": "Nach dem Studienabbruch (DAT) begann er eine Ausbildung zum Elektriker.",
+        "en": "After dropping out of his studies, he started an apprenticeship as an electrician."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was sind deiner Meinung nach die häufigsten Gründe für einen Studienabbruch (AKK)?",
+      "en": "In your opinion, what are the most common reasons for dropping out of studies?"
+    }
+  },
+  {
+    "german": "der Austauschstudent",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Austauschstudenten",
+    "english": "exchange student",
+    "level": "B1",
+    "related": [
+      "Austauschprogramm (exchange program)",
+      "Wohnheim (dormitory)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Als Austauschstudent (NOM) musste sie sich erst an das neue Unisystem gewöhnen.",
+        "en": "As an exchange student, she first had to get used to the new university system."
+      },
+      {
+        "de": "Die Universität betreut jedes Jahr rund hundert Austauschstudenten (AKK).",
+        "en": "The university supports around a hundred exchange students every year."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was würde dir als Austauschstudent (NOM) im Ausland am meisten fehlen?",
+      "en": "What would you miss the most as an exchange student abroad?"
+    }
+  },
+  {
+    "german": "der Kulturschock",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Kulturschocks",
+    "english": "culture shock",
+    "level": "B1",
+    "related": [
+      "Austauschstudent (exchange student)",
+      "Auslandssemester (semester abroad)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In den ersten Wochen im Ausland hatte er einen richtigen Kulturschock (AKK).",
+        "en": "In the first weeks abroad, he had a real culture shock."
+      },
+      {
+        "de": "Der Kulturschock (NOM) legte sich nach einigen Monaten langsam.",
+        "en": "The culture shock slowly faded away after a few months."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hattest du schon einmal einen Kulturschock (AKK) im Ausland?",
+      "en": "Have you ever had a culture shock abroad?"
+    }
+  },
+  {
+    "german": "die Selbstdisziplin",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "self-discipline",
+    "level": "B1",
+    "related": [
+      "Selbstständigkeit (independence)",
+      "Fernstudium (distance learning)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für ein Fernstudium braucht man sehr viel Selbstdisziplin (AKK).",
+        "en": "Distance learning requires a great deal of self-discipline."
+      },
+      {
+        "de": "Ohne Selbstdisziplin (AKK) fällt es schwer, jeden Tag zu lernen.",
+        "en": "Without self-discipline, it's hard to study every day."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie schaffst du es, Selbstdisziplin (AKK) beim Lernen zu bewahren?",
+      "en": "How do you manage to maintain self-discipline while studying?"
+    }
+  },
+  {
+    "german": "der Stress",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "stress",
+    "level": "B1",
+    "related": [
+      "die Überforderung (overload)",
+      "sich entspannen (to relax)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seit der neuen Stelle hat sie viel mehr Stress (AKK) im Alltag.",
+        "en": "Since the new job, she has had much more stress in everyday life."
+      },
+      {
+        "de": "Der Stress wirkt sich langsam auf seinen Schlaf aus.",
+        "en": "The stress is gradually affecting his sleep."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie gehst du mit Stress (DAT) am Arbeitsplatz um?",
+      "en": "How do you deal with stress at work?"
+    }
+  },
+  {
+    "german": "die Überforderung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "being overwhelmed",
+    "level": "B1",
+    "related": [
+      "der Stress (stress)",
+      "überfordert (overwhelmed)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Überforderung im Job hat sie schließlich zum Arzt getrieben.",
+        "en": "The feeling of being overwhelmed at work eventually drove her to see a doctor."
+      },
+      {
+        "de": "Viele Eltern sprechen selten offen über ihre Überforderung (AKK).",
+        "en": "Many parents rarely talk openly about their feeling of being overwhelmed."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Woran erkennst du Überforderung (AKK) bei dir selbst?",
+      "en": "How do you recognize being overwhelmed in yourself?"
+    }
+  },
+  {
+    "german": "überfordert",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "overwhelmed",
+    "level": "B1",
+    "related": [
+      "die Überforderung (overload)",
+      "gestresst (stressed)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der dritten Nachtschicht fühlte er sich völlig überfordert.",
+        "en": "After the third night shift, he felt completely overwhelmed."
+      },
+      {
+        "de": "Sie wirkte überfordert, als plötzlich drei Aufgaben gleichzeitig kamen.",
+        "en": "She seemed overwhelmed when three tasks suddenly came in at once."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann fühlst du dich im Alltag überfordert?",
+      "en": "When do you feel overwhelmed in everyday life?"
+    }
+  },
+  {
+    "german": "die Achtsamkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "mindfulness",
+    "level": "B1",
+    "related": [
+      "die Entspannung (relaxation)",
+      "meditieren (to meditate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Kurs lernen die Teilnehmer, durch Achtsamkeit (AKK) gelassener zu werden.",
+        "en": "In the course, participants learn to become calmer through mindfulness."
+      },
+      {
+        "de": "Achtsamkeit hilft ihm, seine Gedanken beim Essen bewusster wahrzunehmen.",
+        "en": "Mindfulness helps him notice his thoughts more consciously while eating."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Übst du regelmäßig Achtsamkeit (AKK)?",
+      "en": "Do you practice mindfulness regularly?"
+    }
+  },
+  {
+    "german": "die Selbstfürsorge",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "self-care",
+    "level": "B1",
+    "related": [
+      "die Achtsamkeit (mindfulness)",
+      "sich erholen (to recover)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Zur Selbstfürsorge gehört für sie ein fester Feierabend ohne Handy.",
+        "en": "For her, self-care includes a fixed end-of-work time without her phone."
+      },
+      {
+        "de": "Der Therapeut empfahl ihm mehr Selbstfürsorge (AKK) im Alltag.",
+        "en": "The therapist recommended more self-care in his everyday life."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was bedeutet Selbstfürsorge (NOM) für dich persönlich?",
+      "en": "What does self-care mean to you personally?"
+    }
+  },
+  {
+    "german": "die Schlaflosigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "insomnia",
+    "level": "B1",
+    "related": [
+      "der Schlafmangel (lack of sleep)",
+      "einschlafen (to fall asleep)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen der Prüfungsangst litt sie wochenlang unter Schlaflosigkeit (DAT).",
+        "en": "Because of exam anxiety, she suffered from insomnia for weeks."
+      },
+      {
+        "de": "Der Arzt fragte gezielt nach den Ursachen seiner Schlaflosigkeit (GEN).",
+        "en": "The doctor asked specifically about the causes of his insomnia."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was hilft dir gegen Schlaflosigkeit (AKK)?",
+      "en": "What helps you against insomnia?"
+    }
+  },
+  {
+    "german": "der Schlafmangel",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "lack of sleep",
+    "level": "B1",
+    "related": [
+      "die Schlaflosigkeit (insomnia)",
+      "müde (tired)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Schlafmangel macht sie tagsüber unkonzentriert und reizbar.",
+        "en": "Lack of sleep makes her unfocused and irritable during the day."
+      },
+      {
+        "de": "Er führt seine ständige Müdigkeit auf jahrelangen Schlafmangel (AKK) zurück.",
+        "en": "He attributes his constant tiredness to years of sleep deprivation."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hattest du in letzter Zeit mit Schlafmangel (DAT) zu kämpfen?",
+      "en": "Have you been struggling with lack of sleep lately?"
+    }
+  },
+  {
+    "german": "die Depression",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Depressionen",
+    "english": "depression",
+    "level": "B1",
+    "related": [
+      "die Psychotherapie (psychotherapy)",
+      "seelisch (emotional/mental)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Trennung rutschte er langsam in eine Depression (AKK).",
+        "en": "After the breakup, he slowly slid into a depression."
+      },
+      {
+        "de": "Depressionen bleiben oft lange unbemerkt, weil Betroffene sie verstecken.",
+        "en": "Depression often goes unnoticed for a long time because those affected hide it."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie erkennt man die ersten Anzeichen einer Depression (GEN)?",
+      "en": "How do you recognize the first signs of a depression?"
+    }
+  },
+  {
+    "german": "die Angststörung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Angststörungen",
+    "english": "anxiety disorder",
+    "level": "B1",
+    "related": [
+      "die Depression (depression)",
+      "die Psychotherapie (psychotherapy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seine Angststörung zeigt sich besonders in vollen Bussen und Aufzügen.",
+        "en": "His anxiety disorder shows up especially in crowded buses and elevators."
+      },
+      {
+        "de": "Die Psychologin diagnostizierte bei ihr eine leichte Angststörung (AKK).",
+        "en": "The psychologist diagnosed her with a mild anxiety disorder."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wird eine Angststörung (NOM) normalerweise behandelt?",
+      "en": "How is an anxiety disorder normally treated?"
+    }
+  },
+  {
+    "german": "die Psychotherapie",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Psychotherapien",
+    "english": "psychotherapy",
+    "level": "B1",
+    "related": [
+      "die Depression (depression)",
+      "der Therapeut (therapist)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seit einem Jahr macht sie eine Psychotherapie (AKK), um ihre Ängste zu verstehen.",
+        "en": "For a year she has been in psychotherapy to understand her fears."
+      },
+      {
+        "de": "Die Krankenkasse übernimmt die Kosten für die Psychotherapie (AKK) teilweise.",
+        "en": "The health insurance fund partially covers the costs of the psychotherapy."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon mal über eine Psychotherapie (AKK) nachgedacht?",
+      "en": "Have you ever thought about psychotherapy?"
+    }
+  },
+  {
+    "german": "der Hausarzt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Hausärzte",
+    "english": "family doctor",
+    "level": "B1",
+    "related": [
+      "der Facharzt (specialist)",
+      "die Sprechstunde (consultation hours)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei leichten Beschwerden geht sie zuerst zu ihrem Hausarzt (DAT).",
+        "en": "For minor complaints, she first goes to her family doctor."
+      },
+      {
+        "de": "Der Hausarzt überwies ihn wegen der Rückenschmerzen an einen Spezialisten.",
+        "en": "The family doctor referred him to a specialist because of his back pain."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie oft gehst du zu deinem Hausarzt (DAT)?",
+      "en": "How often do you go to your family doctor?"
+    }
+  },
+  {
+    "german": "der Facharzt",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Fachärzte",
+    "english": "medical specialist",
+    "level": "B1",
+    "related": [
+      "der Hausarzt (family doctor)",
+      "die Überweisung (referral)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die Augenuntersuchung braucht sie eine Überweisung zum Facharzt (DAT).",
+        "en": "For the eye exam, she needs a referral to the specialist."
+      },
+      {
+        "de": "Der Facharzt (NOM) hatte erst in drei Monaten einen freien Termin.",
+        "en": "The specialist only had a free appointment in three months."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lange wartet man bei euch auf einen Termin beim Facharzt (DAT)?",
+      "en": "How long do people wait for an appointment with a specialist where you live?"
+    }
+  },
+  {
+    "german": "die Wartezeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Wartezeiten",
+    "english": "waiting time",
+    "level": "B1",
+    "related": [
+      "der Termin (appointment)",
+      "die Geduld (patience)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Wartezeit in der Notaufnahme betrug gestern über vier Stunden.",
+        "en": "The waiting time in the emergency room was over four hours yesterday."
+      },
+      {
+        "de": "Wegen der langen Wartezeit (GEN) wechselte sie zu einer anderen Praxis.",
+        "en": "Because of the long wait, she switched to a different doctor's office."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lang war die Wartezeit (NOM) bei deinem letzten Arztbesuch?",
+      "en": "How long was the waiting time at your last doctor's visit?"
+    }
+  },
+  {
+    "german": "die Zuzahlung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Zuzahlungen",
+    "english": "co-payment",
+    "level": "B1",
+    "related": [
+      "die Selbstbeteiligung (deductible)",
+      "die Krankenkasse (health insurance fund)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für das Medikament musste er eine Zuzahlung (AKK) von fünf Euro leisten.",
+        "en": "He had to make a five-euro co-payment for the medication."
+      },
+      {
+        "de": "Manche Behandlungen sind ohne Zuzahlung (AKK) möglich, andere nicht.",
+        "en": "Some treatments are possible without a co-payment, others are not."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie hoch ist die Zuzahlung (NOM) für ein Rezept bei euch?",
+      "en": "How high is the co-payment for a prescription where you live?"
+    }
+  },
+  {
+    "german": "der Eigenanteil",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Eigenanteile",
+    "english": "personal share/co-pay",
+    "level": "B1",
+    "related": [
+      "die Zuzahlung (co-payment)",
+      "die Versicherung (insurance)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Den Eigenanteil (AKK) für die neue Brille muss sie selbst bezahlen.",
+        "en": "She has to pay the personal contribution for the new glasses herself."
+      },
+      {
+        "de": "Bei der Zahnbehandlung lag der Eigenanteil (NOM) deutlich höher als erwartet.",
+        "en": "For the dental treatment, the out-of-pocket share was much higher than expected."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Musstest du schon einmal einen hohen Eigenanteil (AKK) zahlen?",
+      "en": "Have you ever had to pay a high personal contribution?"
+    }
+  },
+  {
+    "german": "die Zusatzversicherung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Zusatzversicherungen",
+    "english": "supplementary insurance",
+    "level": "B1",
+    "related": [
+      "die Krankenversicherung (health insurance)",
+      "die Leistung (benefit)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die Zahnreinigung schloss er extra eine Zusatzversicherung (AKK) ab.",
+        "en": "He took out an additional insurance policy especially for the teeth cleaning."
+      },
+      {
+        "de": "Die Zusatzversicherung (NOM) übernimmt auch Kosten im Ausland.",
+        "en": "The supplementary insurance also covers costs abroad."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du eine Zusatzversicherung (AKK) für Brille und Zähne?",
+      "en": "Do you have supplementary insurance for glasses and teeth?"
+    }
+  },
+  {
+    "german": "die Pflegeversicherung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "long-term care insurance",
+    "level": "B1",
+    "related": [
+      "die Krankenversicherung (health insurance)",
+      "die Betreuung (care)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Pflegeversicherung zahlt einen Teil der Kosten für das Pflegeheim.",
+        "en": "Long-term care insurance covers part of the costs for the nursing home."
+      },
+      {
+        "de": "Ohne Pflegeversicherung (AKK) wäre die Betreuung ihrer Mutter kaum bezahlbar.",
+        "en": "Without long-term care insurance, caring for her mother would hardly be affordable."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was genau übernimmt die Pflegeversicherung (NOM)?",
+      "en": "What exactly does long-term care insurance cover?"
+    }
+  },
+  {
+    "german": "die Patientenverfügung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Patientenverfügungen",
+    "english": "living will",
+    "level": "B1",
+    "related": [
+      "die Vollmacht (power of attorney)",
+      "die Behandlung (treatment)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In seiner Patientenverfügung (DAT) hat er genau festgelegt, welche Behandlungen er ablehnt.",
+        "en": "In his living will, he has precisely stated which treatments he refuses."
+      },
+      {
+        "de": "Der Arzt fragte, ob eine Patientenverfügung (NOM) vorliege.",
+        "en": "The doctor asked whether a living will was on file."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum ist eine Patientenverfügung (NOM) für viele Menschen wichtig?",
+      "en": "Why is a living will important for many people?"
+    }
+  },
+  {
+    "german": "rezeptfrei",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "over-the-counter (no prescription needed)",
+    "level": "B1",
+    "related": [
+      "verschreibungspflichtig (prescription-only)",
+      "die Apotheke (pharmacy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Dieses Schmerzmittel bekommt man rezeptfrei in jeder Apotheke.",
+        "en": "You can get this painkiller without a prescription at any pharmacy."
+      },
+      {
+        "de": "Nicht alle Vitaminpräparate sind wirklich rezeptfrei erhältlich.",
+        "en": "Not all vitamin supplements are actually available without a prescription."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Mittel kauft man bei euch normalerweise rezeptfrei?",
+      "en": "Which medicines do people normally buy without a prescription where you live?"
+    }
+  },
+  {
+    "german": "verschreibungspflichtig",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "prescription-only",
+    "level": "B1",
+    "related": [
+      "rezeptfrei (over-the-counter)",
+      "das Medikament (medication)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das starke Schmerzmittel ist verschreibungspflichtig und nur mit Rezept erhältlich.",
+        "en": "The strong painkiller requires a prescription and is only available with one."
+      },
+      {
+        "de": "Viele Antibiotika sind in Deutschland verschreibungspflichtig.",
+        "en": "Many antibiotics are prescription-only in Germany."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum sind manche Medikamente verschreibungspflichtig?",
+      "en": "Why are some medications prescription-only?"
+    }
+  },
+  {
+    "german": "die Vorsorgeuntersuchung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Vorsorgeuntersuchungen",
+    "english": "preventive checkup",
+    "level": "B1",
+    "related": [
+      "die Krankenkasse (health insurance fund)",
+      "vorbeugen (to prevent)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Einmal im Jahr geht sie zur Vorsorgeuntersuchung (DAT) beim Frauenarzt.",
+        "en": "Once a year she goes for a preventive checkup at the gynecologist."
+      },
+      {
+        "de": "Die Krankenkasse bezahlt die Vorsorgeuntersuchung (AKK) vollständig.",
+        "en": "The health insurance fund pays for the preventive checkup in full."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Nimmst du regelmäßig an einer Vorsorgeuntersuchung (DAT) teil?",
+      "en": "Do you regularly attend a preventive checkup?"
+    }
+  },
+  {
+    "german": "der Impftermin",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Impftermine",
+    "english": "vaccination appointment",
+    "level": "B1",
+    "related": [
+      "impfen (to vaccinate)",
+      "der Impfpass (vaccination record)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für den Impftermin (AKK) musste er drei Wochen im Voraus online buchen.",
+        "en": "He had to book the vaccination appointment online three weeks in advance."
+      },
+      {
+        "de": "Ihr Impftermin (NOM) wurde kurzfristig verschoben.",
+        "en": "Her vaccination appointment was postponed at short notice."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie hast du deinen letzten Impftermin (AKK) organisiert?",
+      "en": "How did you organize your last vaccination appointment?"
+    }
+  },
+  {
+    "german": "die Dosierung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Dosierungen",
+    "english": "dosage",
+    "level": "B1",
+    "related": [
+      "das Medikament (medication)",
+      "die Nebenwirkung (side effect)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Arzt erklärte genau die richtige Dosierung (AKK) der Tabletten.",
+        "en": "The doctor explained precisely the correct dosage of the tablets."
+      },
+      {
+        "de": "Bei falscher Dosierung (DAT) kann das Mittel schlecht vertragen werden.",
+        "en": "With the wrong dosage, the medicine can be poorly tolerated."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon mal die Dosierung (AKK) eines Medikaments falsch verstanden?",
+      "en": "Have you ever misunderstood the dosage of a medication?"
+    }
+  },
+  {
+    "german": "das Attest",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Atteste",
+    "english": "medical certificate",
+    "level": "B1",
+    "related": [
+      "die Krankschreibung (sick note)",
+      "der Hausarzt (family doctor)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die Schwimmbefreiung braucht ihr Sohn ein ärztliches Attest (AKK).",
+        "en": "Her son needs a medical certificate to be excused from swimming."
+      },
+      {
+        "de": "Ohne Attest (AKK) akzeptiert die Schule die Fehltage nicht.",
+        "en": "Without a certificate, the school won't accept the absences."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann musstest du zuletzt ein Attest (AKK) vorlegen?",
+      "en": "When did you last have to submit a medical certificate?"
+    }
+  },
+  {
+    "german": "die Akupunktur",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "acupuncture",
+    "level": "B1",
+    "related": [
+      "die Therapie (therapy)",
+      "lindern (to relieve)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Gegen ihre Rückenschmerzen probiert sie seit Kurzem Akupunktur (AKK).",
+        "en": "She has recently been trying acupuncture for her back pain."
+      },
+      {
+        "de": "Die Krankenkasse zahlt Akupunktur (AKK) nur bei bestimmten Diagnosen.",
+        "en": "The health insurance fund only pays for acupuncture for certain diagnoses."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal Akupunktur (AKK) ausprobiert?",
+      "en": "Have you ever tried acupuncture?"
+    }
+  },
+  {
+    "german": "die Linderung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "relief",
+    "level": "B1",
+    "related": [
+      "lindern (to relieve)",
+      "die Beschwerden (complaints/symptoms)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Tropfen sollen eine schnelle Linderung der Halsschmerzen bringen.",
+        "en": "The drops are supposed to bring quick relief from the sore throat."
+      },
+      {
+        "de": "Zur Linderung (DAT) seiner Rückenschmerzen macht er täglich Dehnübungen.",
+        "en": "To relieve his back pain, he does stretching exercises every day."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was bringt dir die schnellste Linderung (AKK) bei Kopfschmerzen?",
+      "en": "What brings you the fastest relief for headaches?"
+    }
+  },
+  {
+    "german": "lindern",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to relieve/alleviate",
+    "level": "B1",
+    "related": [
+      "die Linderung (relief)",
+      "die Beschwerden (symptoms)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ein warmes Bad kann Muskelverspannungen oft gut lindern.",
+        "en": "A warm bath can often relieve muscle tension well."
+      },
+      {
+        "de": "Die Tabletten linderten die Schmerzen (AKK) nur für wenige Stunden.",
+        "en": "The tablets relieved the pain only for a few hours."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie linderst du typische Erkältungsbeschwerden (AKK)?",
+      "en": "How do you relieve typical cold symptoms?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gelindert"
+    }
+  },
+  {
+    "german": "die Beschwerden",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Beschwerden",
+    "english": "complaints/symptoms",
+    "level": "B1",
+    "related": [
+      "die Linderung (relief)",
+      "das Symptom (symptom)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei anhaltenden Beschwerden sollte man unbedingt einen Arzt aufsuchen.",
+        "en": "In the case of persistent symptoms, you should definitely see a doctor."
+      },
+      {
+        "de": "Sie beschrieb dem Arzt ihre Beschwerden (AKK) ganz genau.",
+        "en": "She described her symptoms to the doctor in great detail."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Beschwerden (AKK) hattest du bei deiner letzten Erkältung?",
+      "en": "What symptoms did you have during your last cold?"
+    }
+  },
+  {
+    "german": "chronisch",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "chronic",
+    "level": "B1",
+    "related": [
+      "akut (acute)",
+      "die Krankheit (illness)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er leidet seit der Kindheit an einer chronischen Bronchitis.",
+        "en": "He has suffered from chronic bronchitis since childhood."
+      },
+      {
+        "de": "Chronische Schmerzen schränken ihren Alltag stark ein.",
+        "en": "Chronic pain severely limits her everyday life."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du jemanden mit einer chronischen Krankheit (DAT)?",
+      "en": "Do you know someone with a chronic illness?"
+    }
+  },
+  {
+    "german": "akut",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "acute",
+    "level": "B1",
+    "related": [
+      "chronisch (chronic)",
+      "die Behandlung (treatment)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei akuten Schmerzen sollte man sofort die Notaufnahme aufsuchen.",
+        "en": "In the case of acute pain, you should go to the emergency room immediately."
+      },
+      {
+        "de": "Die Entzündung war akut und musste sofort behandelt werden.",
+        "en": "The inflammation was acute and had to be treated immediately."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was machst du bei einem akuten gesundheitlichen Problem?",
+      "en": "What do you do in the case of an acute health problem?"
+    }
+  },
+  {
+    "german": "die Genesung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "recovery",
+    "level": "B1",
+    "related": [
+      "sich erholen (to recover)",
+      "die Reha (rehab)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Operation dauerte die Genesung (NOM) fast zwei Monate.",
+        "en": "After the surgery, the recovery took almost two months."
+      },
+      {
+        "de": "Gute Besserung und eine schnelle Genesung (AKK)!",
+        "en": "Get well soon and a quick recovery!"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was unterstützt deiner Meinung nach die Genesung (AKK) am meisten?",
+      "en": "In your opinion, what supports recovery the most?"
+    }
+  },
+  {
+    "german": "der Burnout",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "burnout",
+    "level": "B1",
+    "related": [
+      "die Erschöpfung (exhaustion)",
+      "ausgebrannt (burned out)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach Jahren ohne Urlaub erlitt er schließlich einen Burnout (AKK).",
+        "en": "After years without a vacation, he eventually suffered a burnout."
+      },
+      {
+        "de": "Ein Burnout (NOM) entwickelt sich oft schleichend über Monate.",
+        "en": "A burnout often develops gradually over months."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie erkennt man die ersten Warnzeichen für einen Burnout (AKK)?",
+      "en": "How do you recognize the first warning signs of a burnout?"
+    }
+  },
+  {
+    "german": "ausgebrannt",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "burned out",
+    "level": "B1",
+    "related": [
+      "der Burnout (burnout)",
+      "die Erschöpfung (exhaustion)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem stressigen Projekt fühlte sich das ganze Team ausgebrannt.",
+        "en": "After the stressful project, the whole team felt burned out."
+      },
+      {
+        "de": "Sie wirkte ausgebrannt und sprach kaum noch über die Arbeit (AKK).",
+        "en": "She seemed burned out and hardly spoke about work anymore."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was tust du, wenn du dich ausgebrannt fühlst?",
+      "en": "What do you do when you feel burned out?"
+    }
+  },
+  {
+    "german": "die Stressbewältigung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "stress management",
+    "level": "B1",
+    "related": [
+      "der Stress (stress)",
+      "die Entspannung (relaxation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Kurs zur Stressbewältigung (DAT) wird von der Krankenkasse bezuschusst.",
+        "en": "The course on stress management is subsidized by the health insurance fund."
+      },
+      {
+        "de": "Zur Stressbewältigung (DAT) joggt er jeden Abend eine halbe Stunde.",
+        "en": "For stress management, he jogs half an hour every evening."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Methoden zur Stressbewältigung (DAT) nutzt du?",
+      "en": "Which stress management methods do you use?"
+    }
+  },
+  {
+    "german": "abschalten",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to switch off / unwind",
+    "level": "B1",
+    "related": [
+      "sich entspannen (to relax)",
+      "durchatmen (to take a breath)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Am Wochenende versucht sie wirklich abzuschalten und nicht an die Arbeit zu denken.",
+        "en": "On weekends, she really tries to switch off and not think about work."
+      },
+      {
+        "de": "Nach dem langen Flug konnte er endlich abschalten.",
+        "en": "After the long flight, he could finally switch off."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie schaffst du es, nach einem stressigen Tag abzuschalten?",
+      "en": "How do you manage to switch off after a stressful day?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgeschaltet"
+    }
+  },
+  {
+    "german": "durchatmen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to take a deep breath",
+    "level": "B1",
+    "related": [
+      "abschalten (to unwind)",
+      "die Ruhe (calm)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Vor dem Vorstellungsgespräch musste sie erst einmal tief durchatmen.",
+        "en": "Before the job interview, she first had to take a deep breath."
+      },
+      {
+        "de": "Er blieb kurz stehen, um durchzuatmen, bevor er weiterlief.",
+        "en": "He paused briefly to catch his breath before continuing to run."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hilft dir Durchatmen in stressigen Momenten?",
+      "en": "Does taking a deep breath help you in stressful moments?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "durchgeatmet"
+    }
+  },
+  {
+    "german": "zur Ruhe kommen",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "to settle down / calm down",
+    "level": "B1",
+    "related": [
+      "die Ruhe (calm)",
+      "sich entspannen (to relax)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Erst im Urlaub am Meer kommt er wirklich zur Ruhe (DAT).",
+        "en": "Only on vacation by the sea does he really settle down."
+      },
+      {
+        "de": "Zwischen Job und Kindern findet sie kaum Zeit, zur Ruhe zu kommen.",
+        "en": "Between work and kids, she barely finds time to settle down."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo kommst du am besten zur Ruhe (DAT)?",
+      "en": "Where do you settle down best?"
+    }
+  },
+  {
+    "german": "die innere Unruhe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "inner restlessness",
+    "level": "B1",
+    "related": [
+      "die Nervosität (nervousness)",
+      "die Angst (fear)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Vor der Prüfung spürte sie eine starke innere Unruhe (AKK).",
+        "en": "Before the exam, she felt a strong inner restlessness."
+      },
+      {
+        "de": "Gegen seine innere Unruhe (AKK) hilft ihm regelmäßiger Sport.",
+        "en": "Regular exercise helps him against his inner restlessness."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was machst du gegen innere Unruhe (AKK) vor wichtigen Terminen?",
+      "en": "What do you do against inner restlessness before important appointments?"
+    }
+  },
+  {
+    "german": "das Wohlbefinden",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "",
+    "english": "wellbeing",
+    "level": "B1",
+    "related": [
+      "die Gesundheit (health)",
+      "sich wohlfühlen (to feel well)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Regelmäßiger Schlaf verbessert spürbar das allgemeine Wohlbefinden (AKK).",
+        "en": "Regular sleep noticeably improves overall wellbeing."
+      },
+      {
+        "de": "Für ihr Wohlbefinden (AKK) nimmt sie sich jeden Morgen Zeit zum Spazierengehen.",
+        "en": "For her wellbeing, she takes time to go for a walk every morning."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was steigert dein Wohlbefinden (AKK) im Alltag am meisten?",
+      "en": "What increases your wellbeing the most in everyday life?"
+    }
+  },
+  {
+    "german": "seelisch",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "emotional/mental (of the soul)",
+    "level": "B1",
+    "related": [
+      "psychisch (mental/psychological)",
+      "das Wohlbefinden (wellbeing)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die lange Trennung hat ihn seelisch sehr belastet.",
+        "en": "The long separation burdened him a lot emotionally."
+      },
+      {
+        "de": "Nach dem Unfall brauchte sie vor allem seelische Unterstützung (AKK).",
+        "en": "After the accident, she needed emotional support above all."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wichtig ist dir seelische Gesundheit (NOM)?",
+      "en": "How important is emotional health to you?"
+    }
+  },
+  {
+    "german": "psychisch",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "mental/psychological",
+    "level": "B1",
+    "related": [
+      "seelisch (emotional)",
+      "die Belastung (strain)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Psychische Erkrankungen werden in der Gesellschaft noch oft tabuisiert.",
+        "en": "Mental illnesses are still often treated as taboo in society."
+      },
+      {
+        "de": "Der Dauerstress hat ihn stark psychisch belastet.",
+        "en": "The constant stress strained him heavily psychologically."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie offen spricht man bei euch über psychische Probleme (AKK)?",
+      "en": "How openly do people talk about mental health problems where you live?"
+    }
+  },
+  {
+    "german": "die Ernährungsumstellung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ernährungsumstellungen",
+    "english": "dietary change",
+    "level": "B1",
+    "related": [
+      "sich gesund ernähren (to eat healthily)",
+      "die Ballaststoffe (fiber)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Diagnose begann er mit einer kompletten Ernährungsumstellung (DAT).",
+        "en": "After the diagnosis, he started a complete change in his diet."
+      },
+      {
+        "de": "Die Ernährungsumstellung (NOM) fiel ihr anfangs ziemlich schwer.",
+        "en": "The dietary change was quite difficult for her at first."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal eine Ernährungsumstellung (AKK) versucht?",
+      "en": "Have you ever tried changing your diet?"
+    }
+  },
+  {
+    "german": "die Ballaststoffe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ballaststoffe",
+    "english": "fiber (dietary)",
+    "level": "B1",
+    "related": [
+      "die Ernährung (diet)",
+      "der Nährstoff (nutrient)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Vollkornbrot enthält deutlich mehr Ballaststoffe als Weißbrot.",
+        "en": "Whole grain bread contains significantly more fiber than white bread."
+      },
+      {
+        "de": "Der Arzt riet ihr, mehr Ballaststoffe (AKK) zu sich zu nehmen.",
+        "en": "The doctor advised her to consume more fiber."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Lebensmittel enthalten besonders viele Ballaststoffe (AKK)?",
+      "en": "Which foods contain especially a lot of fiber?"
+    }
+  },
+  {
+    "german": "der Nährstoff",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Nährstoffe",
+    "english": "nutrient",
+    "level": "B1",
+    "related": [
+      "die Ballaststoffe (fiber)",
+      "die Ernährung (nutrition)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Grünes Gemüse liefert wichtige Nährstoffe (AKK) für das Immunsystem.",
+        "en": "Green vegetables provide important nutrients for the immune system."
+      },
+      {
+        "de": "Durch einseitige Ernährung fehlen ihm manche Nährstoffe (NOM).",
+        "en": "Due to a one-sided diet, he lacks certain nutrients."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Nährstoffe (AKK) nimmst du oft zu wenig zu dir?",
+      "en": "Which nutrients do you often consume too little of?"
+    }
+  },
+  {
+    "german": "die Versichertenkarte",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Versichertenkarten",
+    "english": "health insurance card",
+    "level": "B1",
+    "related": [
+      "die Krankenkasse (health insurance fund)",
+      "der Ausweis (ID card)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ohne Versichertenkarte (AKK) kann die Praxis die Behandlung nicht abrechnen.",
+        "en": "Without the insurance card, the practice cannot bill for the treatment."
+      },
+      {
+        "de": "Sie hatte ihre Versichertenkarte (AKK) zu Hause vergessen.",
+        "en": "She had forgotten her insurance card at home."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Musst du deine Versichertenkarte (AKK) bei jedem Arztbesuch zeigen?",
+      "en": "Do you have to show your insurance card at every doctor's visit?"
+    }
+  },
+  {
+    "german": "der Zusatzbeitrag",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Zusatzbeiträge",
+    "english": "additional contribution (insurance)",
+    "level": "B1",
+    "related": [
+      "die Krankenkasse (health insurance fund)",
+      "die Beitragserhöhung (premium increase)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Krankenkasse hat ihren Zusatzbeitrag (AKK) zum Jahreswechsel erhöht.",
+        "en": "The health insurance fund raised its additional contribution at the turn of the year."
+      },
+      {
+        "de": "Wegen des hohen Zusatzbeitrags (GEN) wechselte er die Krankenkasse.",
+        "en": "Because of the high additional contribution, he switched health insurance funds."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal wegen des Zusatzbeitrags (GEN) die Kasse gewechselt?",
+      "en": "Have you ever switched insurance funds because of the additional contribution?"
+    }
+  },
+  {
+    "german": "die Selbstbeteiligung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "deductible / personal contribution",
+    "level": "B1",
+    "related": [
+      "die Zuzahlung (co-payment)",
+      "der Eigenanteil (personal share)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei dieser Zusatzversicherung gibt es eine jährliche Selbstbeteiligung (AKK) von hundert Euro.",
+        "en": "With this supplementary insurance, there is an annual deductible of one hundred euros."
+      },
+      {
+        "de": "Die Selbstbeteiligung (NOM) senkt zwar den Beitrag, aber erhöht das eigene Risiko.",
+        "en": "The deductible lowers the premium, but increases one's own risk."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie hoch ist die Selbstbeteiligung (NOM) bei deiner Versicherung?",
+      "en": "How high is the deductible on your insurance?"
+    }
+  },
+  {
+    "german": "die Erschöpfung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "exhaustion",
+    "level": "B1",
+    "related": [
+      "der Burnout (burnout)",
+      "ausgebrannt (burned out)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem Marathon spürte er eine tiefe körperliche Erschöpfung (AKK).",
+        "en": "After the marathon, he felt deep physical exhaustion."
+      },
+      {
+        "de": "Ihre ständige Erschöpfung (NOM) war ein Warnsignal für einen drohenden Burnout.",
+        "en": "Her constant exhaustion was a warning sign of an impending burnout."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie reagierst du auf körperliche oder geistige Erschöpfung (AKK)?",
+      "en": "How do you react to physical or mental exhaustion?"
+    }
+  },
+  {
+    "german": "auftanken",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to recharge (one's batteries)",
+    "level": "B1",
+    "related": [
+      "sich erholen (to recover)",
+      "die Energie (energy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Am Wochenende fährt sie oft in die Berge, um neue Kraft aufzutanken.",
+        "en": "On weekends, she often goes to the mountains to recharge her batteries."
+      },
+      {
+        "de": "Nach dem stressigen Semester musste er dringend auftanken.",
+        "en": "After the stressful semester, he urgently needed to recharge."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo tankst du am liebsten neue Energie (AKK) auf?",
+      "en": "Where do you most like to recharge your energy?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "aufgetankt"
+    }
+  },
+  {
+    "german": "die Verzögerung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Verzögerungen",
+    "english": "delay",
+    "level": "B1",
+    "related": [
+      "die Verspätung (delay/lateness)",
+      "der Streik (strike)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen eines technischen Defekts kam es zu einer Verzögerung (DAT) von zwei Stunden.",
+        "en": "Due to a technical fault, there was a delay of two hours."
+      },
+      {
+        "de": "Die Verzögerung (NOM) beim Gepäckband sorgte für Unmut unter den Passagieren.",
+        "en": "The delay at the baggage carousel caused frustration among the passengers."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie reagierst du auf eine unerwartete Verzögerung (AKK) bei der Abreise?",
+      "en": "How do you react to an unexpected delay when departing?"
+    }
+  },
+  {
+    "german": "der Ersatztermin",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Ersatztermine",
+    "english": "replacement appointment/slot",
+    "level": "B1",
+    "related": [
+      "die Umbuchung (rebooking)",
+      "der Termin (appointment)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Stornierung bot die Airline ihr einen Ersatztermin (AKK) am nächsten Tag an.",
+        "en": "After the cancellation, the airline offered her a replacement slot the next day."
+      },
+      {
+        "de": "Einen Ersatztermin (AKK) für den Flug gab es erst eine Woche später.",
+        "en": "A replacement slot for the flight was only available a week later."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon mal einen Ersatztermin (AKK) für einen gestrichenen Flug bekommen?",
+      "en": "Have you ever gotten a replacement slot for a canceled flight?"
+    }
+  },
+  {
+    "german": "die Ausweichroute",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ausweichrouten",
+    "english": "alternative route",
+    "level": "B1",
+    "related": [
+      "die Umleitung (detour)",
+      "die Strecke (route)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen der Baustelle musste der Bus eine Ausweichroute (AKK) nehmen.",
+        "en": "Because of the construction site, the bus had to take an alternative route."
+      },
+      {
+        "de": "Die Ausweichroute (NOM) über die Berge dauerte fast eine Stunde länger.",
+        "en": "The alternative route over the mountains took almost an hour longer."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du eine gute Ausweichroute (AKK) bei Stau auf der Autobahn?",
+      "en": "Do you know a good alternative route in case of a traffic jam on the highway?"
+    }
+  },
+  {
+    "german": "ausfallen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to be cancelled (e.g. a flight/train)",
+    "level": "B1",
+    "related": [
+      "der Ausfall (cancellation)",
+      "annullieren (to cancel)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen des Sturms fielen am Flughafen mehrere Flüge (NOM) aus.",
+        "en": "Because of the storm, several flights at the airport were cancelled."
+      },
+      {
+        "de": "Ihr Zug fiel kurzfristig aus, und sie musste eine Alternative suchen.",
+        "en": "Her train was cancelled at short notice, and she had to find an alternative."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was machst du, wenn dein Zug kurzfristig ausfällt?",
+      "en": "What do you do when your train is cancelled at short notice?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "ausgefallen"
+    }
+  },
+  {
+    "german": "der Ausfall",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Ausfälle",
+    "english": "cancellation/failure",
+    "level": "B1",
+    "related": [
+      "ausfallen (to be cancelled)",
+      "die Störung (malfunction)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Ausfall (NOM) der Rolltreppe führte am Gate zu langen Schlangen.",
+        "en": "The escalator failure led to long lines at the gate."
+      },
+      {
+        "de": "Nach dem Ausfall (DAT) der Klimaanlage im Zug wurde es im Wagen sehr heiß.",
+        "en": "After the air conditioning failed on the train, it got very hot in the carriage."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Ausfälle (AKK) nerven dich auf Reisen am meisten?",
+      "en": "Which breakdowns/failures annoy you the most while traveling?"
+    }
+  },
+  {
+    "german": "die Überbuchung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Überbuchungen",
+    "english": "overbooking",
+    "level": "B1",
+    "related": [
+      "überbucht (overbooked)",
+      "die Entschädigung (compensation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen einer Überbuchung (GEN) bekam er am Check-in-Schalter keinen Platz mehr.",
+        "en": "Due to overbooking, he no longer got a seat at the check-in counter."
+      },
+      {
+        "de": "Bei einer Überbuchung (DAT) hat man oft Anspruch auf eine Entschädigung (AKK).",
+        "en": "In the case of overbooking, you often have a right to compensation."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was würdest du bei einer Überbuchung (DAT) deines Fluges verlangen?",
+      "en": "What would you demand in the case of your flight being overbooked?"
+    }
+  },
+  {
+    "german": "überbucht",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "overbooked",
+    "level": "B1",
+    "related": [
+      "die Überbuchung (overbooking)",
+      "voll (full)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Hotel war überbucht, und sie bekamen ein kostenloses Upgrade.",
+        "en": "The hotel was overbooked, and they got a free upgrade."
+      },
+      {
+        "de": "Der Flug war überbucht, deshalb suchte die Airline Freiwillige für einen späteren Flug.",
+        "en": "The flight was overbooked, so the airline looked for volunteers for a later flight."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warst du schon mal auf einem überbuchten Flug (DAT)?",
+      "en": "Have you ever been on an overbooked flight?"
+    }
+  },
+  {
+    "german": "der Shuttle-Service",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Shuttle-Services",
+    "english": "shuttle service",
+    "level": "B1",
+    "related": [
+      "der Transfer (transfer)",
+      "die Verbindung (connection)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Shuttle-Service (NOM) zwischen Terminal und Parkplatz fiel heute aus.",
+        "en": "The shuttle service between the terminal and the parking lot was cancelled today."
+      },
+      {
+        "de": "Das Hotel bietet einen kostenlosen Shuttle-Service (AKK) zum Bahnhof an.",
+        "en": "The hotel offers a free shuttle service to the train station."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Nutzt du am Flughafen lieber ein Taxi oder den Shuttle-Service (AKK)?",
+      "en": "At the airport, do you prefer to use a taxi or the shuttle service?"
+    }
+  },
+  {
+    "german": "durchsuchen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to search (thoroughly)",
+    "level": "B1",
+    "related": [
+      "die Kontrolle (check)",
+      "die Sicherheitskontrolle (security check)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Zollbeamte durchsuchte ihren Koffer (AKK) nach verbotenen Gegenständen.",
+        "en": "The customs officer searched her suitcase for prohibited items."
+      },
+      {
+        "de": "An der Grenze wurde das ganze Auto (NOM) gründlich durchsucht.",
+        "en": "At the border, the whole car was thoroughly searched."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wurde dein Gepäck schon einmal am Flughafen durchsucht?",
+      "en": "Has your luggage ever been searched at the airport?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "durchsucht"
+    }
+  },
+  {
+    "german": "der Gate-Wechsel",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Gate-Wechsel",
+    "english": "gate change",
+    "level": "B1",
+    "related": [
+      "das Gate (gate)",
+      "die Durchsage (announcement)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen eines Gate-Wechsels (GEN) mussten sie in letzter Minute quer durch das Terminal rennen.",
+        "en": "Because of a gate change, they had to run across the terminal at the last minute."
+      },
+      {
+        "de": "Der Gate-Wechsel (NOM) wurde erst zehn Minuten vor dem Boarding bekannt gegeben.",
+        "en": "The gate change was only announced ten minutes before boarding."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie erfährt man am schnellsten von einem Gate-Wechsel (DAT)?",
+      "en": "What's the fastest way to find out about a gate change?"
+    }
+  },
+  {
+    "german": "die Durchsage",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Durchsagen",
+    "english": "announcement (over loudspeaker)",
+    "level": "B1",
+    "related": [
+      "der Gate-Wechsel (gate change)",
+      "ankündigen (to announce)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Durchsage (NOM) am Bahnsteig war so leise, dass kaum jemand sie verstand.",
+        "en": "The announcement on the platform was so quiet that hardly anyone understood it."
+      },
+      {
+        "de": "Laut der Durchsage (GEN) verspätet sich der Zug um zwanzig Minuten.",
+        "en": "According to the announcement, the train is delayed by twenty minutes."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du die letzte Durchsage (AKK) am Flughafen verstanden?",
+      "en": "Did you understand the last announcement at the airport?"
+    }
+  },
+  {
+    "german": "die Beanstandung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Beanstandungen",
+    "english": "complaint/objection",
+    "level": "B1",
+    "related": [
+      "die Reklamation (complaint)",
+      "beanstanden (to object to)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seine Beanstandung (AKK) wegen des beschädigten Koffers wurde schriftlich bestätigt.",
+        "en": "His complaint about the damaged suitcase was confirmed in writing."
+      },
+      {
+        "de": "Ohne Quittung ist eine Beanstandung (NOM) oft schwer durchzusetzen.",
+        "en": "Without a receipt, a complaint is often hard to enforce."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie formulierst du eine Beanstandung (AKK) am besten höflich, aber bestimmt?",
+      "en": "How do you phrase a complaint politely but firmly?"
+    }
+  },
+  {
+    "german": "die Rückerstattung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Rückerstattungen",
+    "english": "refund",
+    "level": "B1",
+    "related": [
+      "erstatten (to reimburse)",
+      "die Entschädigung (compensation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Stornierung dauerte die Rückerstattung (NOM) fast sechs Wochen.",
+        "en": "After the cancellation, the refund took almost six weeks."
+      },
+      {
+        "de": "Sie beantragte eine vollständige Rückerstattung (AKK) für das ausgefallene Konzert.",
+        "en": "She applied for a full refund for the cancelled concert."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lange musstest du zuletzt auf eine Rückerstattung (AKK) warten?",
+      "en": "How long did you last have to wait for a refund?"
+    }
+  },
+  {
+    "german": "erstatten",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to reimburse",
+    "level": "B1",
+    "related": [
+      "die Rückerstattung (refund)",
+      "zurückzahlen (to repay)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Airline erstattete ihm die Ticketkosten (AKK) erst nach mehrfacher Beschwerde.",
+        "en": "The airline only reimbursed him for the ticket costs after repeated complaints."
+      },
+      {
+        "de": "Krankenkassen erstatten bestimmte Behandlungen nur auf Antrag.",
+        "en": "Health insurance funds only reimburse certain treatments upon request."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Reisekosten erstattet dein Arbeitgeber dir normalerweise?",
+      "en": "Which travel expenses does your employer normally reimburse you for?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erstattet"
+    }
+  },
+  {
+    "german": "die Bürokratie",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "bureaucracy",
+    "level": "B1",
+    "related": [
+      "das Amt (office/authority)",
+      "der Antrag (application)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die Ummeldung musste sie sich durch jede Menge Bürokratie (AKK) kämpfen.",
+        "en": "For the re-registration, she had to fight through a lot of bureaucracy."
+      },
+      {
+        "de": "Die deutsche Bürokratie (NOM) gilt im Ausland als besonders gründlich.",
+        "en": "German bureaucracy is considered particularly thorough abroad."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Erfahrungen hast du mit der Bürokratie (DAT) im Ausland gemacht?",
+      "en": "What experiences have you had with bureaucracy abroad?"
+    }
+  },
+  {
+    "german": "der Antrag",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Anträge",
+    "english": "application/request",
+    "level": "B1",
+    "related": [
+      "beantragen (to apply for)",
+      "die Behörde (authority)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Den Antrag (AKK) auf Entschädigung musste er innerhalb von vier Wochen einreichen.",
+        "en": "He had to submit the application for compensation within four weeks."
+      },
+      {
+        "de": "Ihr Antrag (NOM) auf ein neues Visum wurde leider abgelehnt.",
+        "en": "Her application for a new visa was unfortunately rejected."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal einen Antrag (AKK) bei einer Behörde gestellt?",
+      "en": "Have you ever submitted an application to an authority?"
+    }
+  },
+  {
+    "german": "beantragen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to apply for",
+    "level": "B1",
+    "related": [
+      "der Antrag (application)",
+      "die Behörde (authority)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die verspätete Ankunft kann man eine Entschädigung (AKK) beantragen.",
+        "en": "You can apply for compensation for the delayed arrival."
+      },
+      {
+        "de": "Sie beantragte online einen neuen Reisepass (AKK).",
+        "en": "She applied online for a new passport."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo beantragt man in deinem Land eine Fahrpreisrückerstattung (AKK)?",
+      "en": "Where do you apply for a fare refund in your country?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beantragt"
+    }
+  },
+  {
+    "german": "die Behörde",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Behörden",
+    "english": "authority/government agency",
+    "level": "B1",
+    "related": [
+      "das Amt (office)",
+      "der Antrag (application)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die zuständige Behörde (NOM) antwortete erst nach mehreren Wochen.",
+        "en": "The responsible authority only answered after several weeks."
+      },
+      {
+        "de": "Bei dieser Behörde (DAT) braucht man für fast jeden Antrag einen Termin.",
+        "en": "At this authority, you need an appointment for almost every application."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Behörde (NOM) ist für Reisepässe in deinem Land zuständig?",
+      "en": "Which authority is responsible for passports in your country?"
+    }
+  },
+  {
+    "german": "das Amt",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Ämter",
+    "english": "government office",
+    "level": "B1",
+    "related": [
+      "die Behörde (authority)",
+      "der Antrag (application)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die Anmeldung musste sie persönlich beim Amt (DAT) erscheinen.",
+        "en": "For the registration, she had to appear in person at the office."
+      },
+      {
+        "de": "Das Amt (NOM) verlangte zusätzliche Unterlagen für den Antrag.",
+        "en": "The office requested additional documents for the application."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie läuft ein typischer Besuch beim Amt (DAT) bei euch ab?",
+      "en": "What does a typical visit to a government office look like where you live?"
+    }
+  },
+  {
+    "german": "die Bescheinigung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Bescheinigungen",
+    "english": "certificate/confirmation",
+    "level": "B1",
+    "related": [
+      "das Attest (certificate)",
+      "bestätigen (to confirm)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die Erstattung verlangte die Airline eine Bescheinigung (AKK) über den verpassten Anschluss.",
+        "en": "For the refund, the airline required a certificate about the missed connection."
+      },
+      {
+        "de": "Ohne offizielle Bescheinigung (AKK) akzeptiert die Versicherung die Reklamation nicht.",
+        "en": "Without an official certificate, the insurance won't accept the complaint."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Bescheinigung (AKK) brauchst du für eine Reiseversicherung?",
+      "en": "Which certificate do you need for travel insurance?"
+    }
+  },
+  {
+    "german": "die Formalität",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Formalitäten",
+    "english": "formality",
+    "level": "B1",
+    "related": [
+      "die Bürokratie (bureaucracy)",
+      "die Unterlagen (documents)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach der Landung dauerten die Formalitäten (NOM) am Zoll fast eine Stunde.",
+        "en": "After landing, the formalities at customs took almost an hour."
+      },
+      {
+        "de": "Alle Formalitäten (AKK) für die Einreise hatte sie schon vorher online erledigt.",
+        "en": "She had already completed all the entry formalities online beforehand."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Formalitäten (AKK) nerven dich bei der Einreise am meisten?",
+      "en": "Which entry formalities annoy you the most?"
+    }
+  },
+  {
+    "german": "aushändigen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to hand over",
+    "level": "B1",
+    "related": [
+      "übergeben (to hand over)",
+      "die Bescheinigung (certificate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Zollbeamte händigte ihr die beschlagnahmten Papiere (AKK) erst nach einer Stunde aus.",
+        "en": "The customs officer only handed over the confiscated papers to her after an hour."
+      },
+      {
+        "de": "Am Schalter wurde ihm die Bordkarte (NOM) ohne weitere Kontrolle ausgehändigt.",
+        "en": "At the counter, the boarding pass was handed over to him without further checks."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann wird dir normalerweise die Bordkarte (NOM) ausgehändigt?",
+      "en": "When is your boarding pass normally handed to you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgehändigt"
+    }
+  },
+  {
+    "german": "die Rücksprache",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "consultation",
+    "level": "B1",
+    "related": [
+      "sich beraten (to consult)",
+      "die Behörde (authority)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Mitarbeiter musste erst Rücksprache (AKK) mit seinem Vorgesetzten halten.",
+        "en": "The employee first had to consult with his supervisor."
+      },
+      {
+        "de": "Nach Rücksprache (DAT) mit der Fluggesellschaft wurde ihr Ticket kostenlos umgebucht.",
+        "en": "After consultation with the airline, her ticket was rebooked free of charge."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann hältst du Rücksprache (AKK) mit dem Kundendienst, bevor du etwas bestellst?",
+      "en": "When do you consult with customer service before ordering something?"
+    }
+  },
+  {
+    "german": "die Entschädigung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Entschädigungen",
+    "english": "compensation",
+    "level": "B1",
+    "related": [
+      "die Rückerstattung (refund)",
+      "die Verspätung (delay)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei mehr als drei Stunden Verspätung steht Passagieren eine Entschädigung (NOM) zu.",
+        "en": "In the case of a delay of more than three hours, passengers are entitled to compensation."
+      },
+      {
+        "de": "Sie forderte eine Entschädigung (AKK) für den verpassten Anschlussflug.",
+        "en": "She demanded compensation for the missed connecting flight."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal eine Entschädigung (AKK) wegen Flugverspätung erhalten?",
+      "en": "Have you ever received compensation for a flight delay?"
+    }
+  },
+  {
+    "german": "die Reklamation",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Reklamationen",
+    "english": "complaint",
+    "level": "B1",
+    "related": [
+      "die Beanstandung (complaint)",
+      "sich beschweren (to complain)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seine Reklamation (NOM) wegen des beschädigten Koffers wurde ohne Probleme bearbeitet.",
+        "en": "His complaint about the damaged suitcase was processed without any issues."
+      },
+      {
+        "de": "Für die Reklamation (AKK) brauchte sie den Kaufbeleg und ein Foto des Schadens.",
+        "en": "For the complaint, she needed the proof of purchase and a photo of the damage."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie reichst du normalerweise eine Reklamation (AKK) ein?",
+      "en": "How do you normally file a complaint?"
+    }
+  },
+  {
+    "german": "der Kundendienst",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "customer service",
+    "level": "B1",
+    "related": [
+      "die Hotline (hotline)",
+      "die Reklamation (complaint)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Kundendienst (NOM) der Airline war am Telefon kaum zu erreichen.",
+        "en": "The airline's customer service was hardly reachable by phone."
+      },
+      {
+        "de": "Sie schrieb dem Kundendienst (DAT) eine ausführliche E-Mail über den verlorenen Koffer.",
+        "en": "She wrote the customer service a detailed email about the lost suitcase."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie zufrieden warst du mit dem Kundendienst (DAT) bei deiner letzten Reklamation?",
+      "en": "How satisfied were you with customer service during your last complaint?"
+    }
+  },
+  {
+    "german": "die Hotline",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Hotlines",
+    "english": "hotline",
+    "level": "B1",
+    "related": [
+      "der Kundendienst (customer service)",
+      "anrufen (to call)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Hotline (NOM) der Bahn war wegen des Streiks dauerhaft besetzt.",
+        "en": "The train company's hotline was constantly busy because of the strike."
+      },
+      {
+        "de": "Über die Hotline (AKK) konnte er seinen Flug schließlich doch noch umbuchen.",
+        "en": "Through the hotline, he was eventually able to rebook his flight after all."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lange musstest du zuletzt bei einer Hotline (DAT) warten?",
+      "en": "How long did you last have to wait on a hotline?"
+    }
+  },
+  {
+    "german": "in der Warteschleife hängen",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "to be on hold (on the phone)",
+    "level": "B1",
+    "related": [
+      "die Hotline (hotline)",
+      "warten (to wait)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach einer Stunde in der Warteschleife (DAT) legte sie entnervt auf.",
+        "en": "After an hour on hold, she hung up, exasperated."
+      },
+      {
+        "de": "Er hing fast vierzig Minuten in der Warteschleife (DAT), bevor jemand ranging.",
+        "en": "He was on hold for almost forty minutes before someone picked up."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lange hast du schon mal in der Warteschleife (DAT) gehangen?",
+      "en": "How long have you ever been on hold?"
+    }
+  },
+  {
+    "german": "die Stornierung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Stornierungen",
+    "english": "cancellation (of a booking)",
+    "level": "B1",
+    "related": [
+      "stornieren (to cancel)",
+      "die Rückerstattung (refund)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Stornierung (NOM) der Buchung war kostenlos bis 24 Stunden vor der Abreise.",
+        "en": "Cancellation of the booking was free up to 24 hours before departure."
+      },
+      {
+        "de": "Nach der Stornierung (DAT) erhielt sie keine automatische Rückerstattung (AKK).",
+        "en": "After the cancellation, she didn't receive an automatic refund."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was kostet bei deiner letzten Buchung eine Stornierung (NOM)?",
+      "en": "How much does a cancellation cost for your most recent booking?"
+    }
+  },
+  {
+    "german": "stornieren",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to cancel (a booking)",
+    "level": "B1",
+    "related": [
+      "die Stornierung (cancellation)",
+      "umbuchen (to rebook)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen Krankheit musste er die ganze Reise (AKK) kurzfristig stornieren.",
+        "en": "Due to illness, he had to cancel the whole trip at short notice."
+      },
+      {
+        "de": "Sie stornierte das Hotelzimmer (AKK) zwei Tage vor der Anreise.",
+        "en": "She cancelled the hotel room two days before arrival."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann kann man eine Buchung (AKK) bei euch meistens noch kostenlos stornieren?",
+      "en": "When can you usually still cancel a booking for free where you live?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "storniert"
+    }
+  },
+  {
+    "german": "die Buchungsbestätigung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Buchungsbestätigungen",
+    "english": "booking confirmation",
+    "level": "B1",
+    "related": [
+      "buchen (to book)",
+      "die Stornierung (cancellation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Buchungsbestätigung (NOM) kam nie in ihrem E-Mail-Postfach an.",
+        "en": "The booking confirmation never arrived in her email inbox."
+      },
+      {
+        "de": "Ohne Buchungsbestätigung (AKK) wollte das Hotel sie zunächst nicht einchecken.",
+        "en": "Without a booking confirmation, the hotel initially didn't want to check her in."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du deine letzte Buchungsbestätigung (AKK) ausgedruckt mitgenommen?",
+      "en": "Did you take your last booking confirmation with you printed out?"
+    }
+  },
+  {
+    "german": "die Umbuchung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Umbuchungen",
+    "english": "rebooking",
+    "level": "B1",
+    "related": [
+      "umbuchen (to rebook)",
+      "der Ersatztermin (replacement slot)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für die Umbuchung (AKK) auf einen späteren Flug verlangte die Airline eine Gebühr.",
+        "en": "The airline charged a fee for rebooking onto a later flight."
+      },
+      {
+        "de": "Die kostenlose Umbuchung (NOM) war nur wegen des Streiks möglich.",
+        "en": "The free rebooking was only possible because of the strike."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Musstest du schon einmal wegen einer Umbuchung (GEN) extra zahlen?",
+      "en": "Have you ever had to pay extra due to a rebooking?"
+    }
+  },
+  {
+    "german": "umbuchen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to rebook",
+    "level": "B1",
+    "related": [
+      "die Umbuchung (rebooking)",
+      "stornieren (to cancel)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie buchte ihren Flug (AKK) spontan auf den nächsten Tag um.",
+        "en": "She spontaneously rebooked her flight for the next day."
+      },
+      {
+        "de": "Wegen des Streiks konnte er seinen Zug (AKK) kostenlos umbuchen.",
+        "en": "Because of the strike, he was able to rebook his train for free."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann hast du zuletzt eine Reise (AKK) kurzfristig umbuchen müssen?",
+      "en": "When did you last have to rebook a trip at short notice?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "umgebucht"
+    }
+  },
+  {
+    "german": "der Gepäckverlust",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "loss of luggage",
+    "level": "B1",
+    "related": [
+      "das Fundbüro (lost and found)",
+      "die Entschädigung (compensation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Den Gepäckverlust (AKK) meldete sie direkt am Flughafenschalter.",
+        "en": "She reported the loss of luggage directly at the airport counter."
+      },
+      {
+        "de": "Bei Gepäckverlust (DAT) haftet die Airline nur bis zu einem bestimmten Betrag.",
+        "en": "In the case of lost luggage, the airline is only liable up to a certain amount."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was machst du zuerst bei einem Gepäckverlust (DAT)?",
+      "en": "What do you do first in the case of lost luggage?"
+    }
+  },
+  {
+    "german": "das Fundbüro",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Fundbüros",
+    "english": "lost and found office",
+    "level": "B1",
+    "related": [
+      "der Gepäckverlust (lost luggage)",
+      "finden (to find)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie meldete den vergessenen Koffer (AKK) beim Fundbüro (DAT) des Bahnhofs.",
+        "en": "She reported the forgotten suitcase at the train station's lost and found office."
+      },
+      {
+        "de": "Das Fundbüro (NOM) am Flughafen hatte überraschend viele verlorene Gegenstände.",
+        "en": "The airport's lost and found office surprisingly had a lot of lost items."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal etwas beim Fundbüro (DAT) abgeholt?",
+      "en": "Have you ever picked something up from a lost and found office?"
+    }
+  },
+  {
+    "german": "die Zollkontrolle",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Zollkontrollen",
+    "english": "customs check",
+    "level": "B1",
+    "related": [
+      "der Zoll (customs)",
+      "durchsuchen (to search)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei der Zollkontrolle (DAT) musste er seinen ganzen Koffer öffnen.",
+        "en": "At the customs check, he had to open his entire suitcase."
+      },
+      {
+        "de": "Die Zollkontrolle (NOM) dauerte wegen eines verdächtigen Gegenstandes besonders lange.",
+        "en": "The customs check took especially long because of a suspicious item."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie lief deine letzte Zollkontrolle (NOM) an der Grenze ab?",
+      "en": "How did your last customs check at the border go?"
+    }
+  },
+  {
+    "german": "die Grenzkontrolle",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Grenzkontrollen",
+    "english": "border control",
+    "level": "B1",
+    "related": [
+      "die Zollkontrolle (customs check)",
+      "der Reisepass (passport)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An der Grenzkontrolle (DAT) bildete sich eine kilometerlange Autoschlange.",
+        "en": "A miles-long line of cars formed at the border control."
+      },
+      {
+        "de": "Bei der Grenzkontrolle (DAT) wurde ihr Pass genau überprüft.",
+        "en": "At the border control, her passport was carefully checked."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie streng sind die Grenzkontrollen (NOM) in diesem Land?",
+      "en": "How strict are the border controls in this country?"
+    }
+  },
+  {
+    "german": "der Streik",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Streiks",
+    "english": "strike",
+    "level": "B1",
+    "related": [
+      "streiken (to strike)",
+      "der Ausfall (cancellation)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen des Streiks (GEN) fielen am Flughafen fast alle Flüge aus.",
+        "en": "Because of the strike, almost all flights at the airport were cancelled."
+      },
+      {
+        "de": "Der Streik (NOM) der Fluglotsen traf vor allem Urlaubsreisende.",
+        "en": "The air traffic controllers' strike mainly affected vacationers."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal wegen eines Streiks (GEN) deine Reise verschieben müssen?",
+      "en": "Have you ever had to postpone your trip because of a strike?"
+    }
+  },
+  {
+    "german": "die Fahrplanänderung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Fahrplanänderungen",
+    "english": "timetable change",
+    "level": "B1",
+    "related": [
+      "der Fahrplan (timetable)",
+      "die Verzögerung (delay)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die kurzfristige Fahrplanänderung (NOM) sorgte für Verwirrung am Bahnsteig.",
+        "en": "The short-notice timetable change caused confusion on the platform."
+      },
+      {
+        "de": "Über die Fahrplanänderung (AKK) wurde sie nur per App informiert.",
+        "en": "She was only informed about the timetable change via the app."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie erfährst du normalerweise von einer Fahrplanänderung (DAT)?",
+      "en": "How do you normally find out about a timetable change?"
+    }
+  },
+  {
+    "german": "der Schienenersatzverkehr",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "rail replacement service",
+    "level": "B1",
+    "related": [
+      "der Ersatzbus (replacement bus)",
+      "die Baustelle (construction site)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen Bauarbeiten fuhr an diesem Wochenende nur Schienenersatzverkehr (NOM).",
+        "en": "Due to construction work, only a rail replacement service ran this weekend."
+      },
+      {
+        "de": "Der Schienenersatzverkehr (NOM) brauchte doppelt so lange wie der normale Zug.",
+        "en": "The rail replacement service took twice as long as the normal train."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie zuverlässig findest du den Schienenersatzverkehr (AKK) bei Bauarbeiten?",
+      "en": "How reliable do you find the rail replacement service during construction work?"
+    }
+  },
+  {
+    "german": "die Reisewarnung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Reisewarnungen",
+    "english": "travel warning",
+    "level": "B1",
+    "related": [
+      "die Reiseversicherung (travel insurance)",
+      "das Risiko (risk)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wegen der Unruhen sprach das Außenministerium eine Reisewarnung (AKK) aus.",
+        "en": "Due to the unrest, the foreign ministry issued a travel warning."
+      },
+      {
+        "de": "Sie stornierte den Urlaub, nachdem eine Reisewarnung (NOM) für die Region veröffentlicht wurde.",
+        "en": "She cancelled the vacation after a travel warning was published for the region."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du trotz einer Reisewarnung (GEN) in ein Land fahren?",
+      "en": "Would you travel to a country despite a travel warning?"
+    }
+  },
+  {
+    "german": "die Reiseunterbrechung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Reiseunterbrechungen",
+    "english": "interruption of a trip",
+    "level": "B1",
+    "related": [
+      "der Zwischenstopp (stopover)",
+      "die Verzögerung (delay)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die ungeplante Reiseunterbrechung (NOM) kostete sie einen ganzen Tag ihres Urlaubs.",
+        "en": "The unplanned interruption of the trip cost her a whole day of her vacation."
+      },
+      {
+        "de": "Wegen eines medizinischen Notfalls kam es zu einer Reiseunterbrechung (DAT).",
+        "en": "Due to a medical emergency, there was an interruption to the journey."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hattest du schon einmal eine ungeplante Reiseunterbrechung (AKK)?",
+      "en": "Have you ever had an unplanned interruption to a trip?"
+    }
+  },
+  {
+    "german": "der Anschlussverlust",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "missed connection",
+    "level": "B1",
+    "related": [
+      "der Anschlussflug (connecting flight)",
+      "die Verspätung (delay)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Durch den Anschlussverlust (AKK) verbrachte er die Nacht am Flughafen.",
+        "en": "Due to missing his connection, he spent the night at the airport."
+      },
+      {
+        "de": "Bei Anschlussverlust (DAT) wegen Verspätung übernimmt die Airline oft das Hotel.",
+        "en": "In the case of a missed connection due to delay, the airline often covers the hotel."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was hat dir bei einem Anschlussverlust (DAT) am meisten geholfen?",
+      "en": "What helped you the most when you missed a connection?"
+    }
+  },
+  {
+    "german": "die Gepäckaufgabe",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "baggage check-in",
+    "level": "B1",
+    "related": [
+      "das Gepäck (luggage)",
+      "einchecken (to check in)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Gepäckaufgabe (NOM) schloss schon vierzig Minuten vor dem Abflug.",
+        "en": "Baggage check-in closed already forty minutes before departure."
+      },
+      {
+        "de": "An der Gepäckaufgabe (DAT) bildete sich eine lange Schlange.",
+        "en": "A long line formed at the baggage check-in."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viel Zeit planst du für die Gepäckaufgabe (AKK) am Flughafen ein?",
+      "en": "How much time do you allow for baggage check-in at the airport?"
+    }
+  },
+  {
+    "german": "die Wartemarke",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Wartemarken",
+    "english": "queue ticket/number",
+    "level": "B1",
+    "related": [
+      "die Wartezeit (waiting time)",
+      "die Schlange (queue)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Am Schalter zog sie zuerst eine Wartemarke (AKK) mit der Nummer 42.",
+        "en": "At the counter, she first took a queue ticket with number 42."
+      },
+      {
+        "de": "Ohne Wartemarke (AKK) wurde er beim Amt gar nicht erst drangenommen.",
+        "en": "Without a queue ticket, he wasn't even attended to at the office."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo musstest du zuletzt eine Wartemarke (AKK) ziehen?",
+      "en": "Where did you last have to take a queue ticket?"
+    }
+  },
+  {
+    "german": "die Beschwerdestelle",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Beschwerdestellen",
+    "english": "complaints office",
+    "level": "B1",
+    "related": [
+      "die Reklamation (complaint)",
+      "der Kundendienst (customer service)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Beschwerdestelle (NOM) der Bahn reagierte erst nach drei Wochen auf seine Mail.",
+        "en": "The train company's complaints office only responded to his email after three weeks."
+      },
+      {
+        "de": "Sie wandte sich direkt an die Beschwerdestelle (AKK) der Fluggesellschaft.",
+        "en": "She turned directly to the airline's complaints office."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du schon einmal eine Beschwerdestelle (AKK) kontaktiert?",
+      "en": "Have you ever contacted a complaints office?"
+    }
+  },
+  {
+    "german": "der Zwischenstopp",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Zwischenstopps",
+    "english": "stopover",
+    "level": "B1",
+    "related": [
+      "die Zwischenlandung (layover)",
+      "die Reiseroute (itinerary)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Auf dem Weg nach Süden legten sie einen Zwischenstopp (AKK) in einer kleinen Stadt ein.",
+        "en": "On the way south, they made a stopover in a small town."
+      },
+      {
+        "de": "Der Zwischenstopp (NOM) auf der Kreuzfahrt fiel wegen des schlechten Wetters aus.",
+        "en": "The stopover on the cruise was cancelled due to bad weather."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welchen Zwischenstopp (AKK) würdest du auf einer langen Reise gern einlegen?",
+      "en": "Which stopover would you like to make on a long trip?"
+    }
+  },
+  {
+    "german": "der Ersatzbus",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Ersatzbusse",
+    "english": "replacement bus",
+    "level": "B1",
+    "related": [
+      "der Schienenersatzverkehr (rail replacement service)",
+      "die Umleitung (detour)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Ersatzbus (NOM) hielt an ganz anderen Stationen als der Zug.",
+        "en": "The replacement bus stopped at completely different stations than the train."
+      },
+      {
+        "de": "Wegen des Unfalls fuhren bis zum Abend nur Ersatzbusse (NOM).",
+        "en": "Because of the accident, only replacement buses ran until the evening."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie findest du dich zurecht, wenn plötzlich ein Ersatzbus (NOM) fährt?",
+      "en": "How do you find your way around when a replacement bus suddenly runs?"
+    }
+  },
+  {
+    "german": "die Fluggastrechte",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Fluggastrechte",
+    "english": "air passenger rights",
+    "level": "B1",
+    "related": [
+      "die Entschädigung (compensation)",
+      "die Verspätung (delay)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Laut Fluggastrechten (DAT) steht ihr bei dieser Verspätung eine Entschädigung zu.",
+        "en": "According to passenger rights, she is entitled to compensation for this delay."
+      },
+      {
+        "de": "Viele Reisende kennen ihre Fluggastrechte (AKK) bei Annullierung gar nicht.",
+        "en": "Many travelers don't even know their passenger rights in the case of cancellation."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du deine Fluggastrechte (AKK) bei einer Flugverspätung?",
+      "en": "Do you know your passenger rights in the case of a flight delay?"
+    }
+  },
+  {
+    "german": "die Gepäckkontrolle",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Gepäckkontrollen",
+    "english": "baggage check",
+    "level": "B1",
+    "related": [
+      "die Sicherheitskontrolle (security check)",
+      "die Zollkontrolle (customs check)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bei der Gepäckkontrolle (DAT) musste sie ihre Flüssigkeiten extra zeigen.",
+        "en": "At the baggage check, she had to show her liquids separately."
+      },
+      {
+        "de": "Die Gepäckkontrolle (NOM) am Flughafen dauerte heute ungewöhnlich lange.",
+        "en": "The baggage check at the airport took unusually long today."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was nervt dich an der Gepäckkontrolle (DAT) am meisten?",
+      "en": "What annoys you the most about the baggage check?"
+    }
+  },
+  {
+    "german": "die Rücksicht",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Rücksichten",
+    "english": "consideration, regard (for others)",
+    "level": "B1",
+    "related": [
+      "rücksichtsvoll (considerate)",
+      "die Toleranz (tolerance)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nimm bitte ein bisschen mehr Rücksicht (AKK) auf deine kleine Schwester.",
+        "en": "Please show a bit more consideration for your little sister."
+      },
+      {
+        "de": "In der Familie sollte man aufeinander Rücksicht nehmen.",
+        "en": "In a family you should be considerate of each other."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Nimmst du in Konflikten Rücksicht (AKK) auf die Gefühle anderer?",
+      "en": "Do you consider other people's feelings during conflicts?"
+    }
+  },
+  {
+    "german": "die Geduld",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "patience",
+    "level": "B1",
+    "related": [
+      "geduldig (patient)",
+      "die Gelassenheit (calmness)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mit meinem Bruder braucht man manchmal sehr viel Geduld (AKK).",
+        "en": "With my brother you sometimes need a lot of patience."
+      },
+      {
+        "de": "Ihre Geduld war am Ende, als die Kinder wieder stritten.",
+        "en": "Her patience ran out when the children argued again."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du Geduld (AKK), wenn ein Freund immer wieder dasselbe Problem hat?",
+      "en": "Do you have patience when a friend has the same problem over and over?"
+    }
+  },
+  {
+    "german": "die Sehnsucht",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Sehnsüchte",
+    "english": "longing, yearning",
+    "level": "B1",
+    "related": [
+      "vermissen (to miss)",
+      "die Trauer (grief)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem Umzug hatte sie große Sehnsucht (AKK) nach ihrer Familie.",
+        "en": "After moving, she felt a great longing for her family."
+      },
+      {
+        "de": "Seine Sehnsucht nach einem besseren Leben trieb ihn ins Ausland.",
+        "en": "His longing for a better life drove him abroad."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wonach hast du manchmal Sehnsucht (AKK)?",
+      "en": "What do you sometimes long for?"
+    }
+  },
+  {
+    "german": "das Mitgefühl",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "",
+    "english": "compassion, sympathy",
+    "level": "B1",
+    "related": [
+      "mitfühlen (to empathize)",
+      "verständnisvoll (understanding)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie zeigte echtes Mitgefühl (AKK), als ihre Freundin von der Trennung erzählte.",
+        "en": "She showed real compassion when her friend talked about the breakup."
+      },
+      {
+        "de": "Ohne Mitgefühl kann man einen Streit kaum lösen.",
+        "en": "Without compassion you can hardly resolve an argument."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Zeigst du Mitgefühl (AKK), wenn ein Freund traurig ist?",
+      "en": "Do you show compassion when a friend is sad?"
+    }
+  },
+  {
+    "german": "die Verlegenheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "embarrassment, awkwardness",
+    "level": "B1",
+    "related": [
+      "verlegen (embarrassed)",
+      "peinlich (embarrassing)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Vor Verlegenheit (DAT) wusste er nicht, was er sagen sollte.",
+        "en": "Out of embarrassment he didn't know what to say."
+      },
+      {
+        "de": "Die peinliche Frage brachte sie in große Verlegenheit (AKK).",
+        "en": "The embarrassing question put her in great embarrassment."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was bringt dich normalerweise in Verlegenheit (AKK)?",
+      "en": "What normally embarrasses you?"
+    }
+  },
+  {
+    "german": "die Wut",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "rage, fury",
+    "level": "B1",
+    "related": [
+      "wütend (furious)",
+      "der Ärger (anger)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seine Wut (NOM) verschwand, sobald sie sich entschuldigte.",
+        "en": "His rage disappeared as soon as she apologized."
+      },
+      {
+        "de": "Aus Wut hat sie die Tür zugeschlagen.",
+        "en": "Out of rage she slammed the door."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was löst bei dir schnell Wut (AKK) aus?",
+      "en": "What quickly triggers rage in you?"
+    }
+  },
+  {
+    "german": "die Trauer",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "grief, sorrow",
+    "level": "B1",
+    "related": [
+      "traurig (sad)",
+      "trauern (to mourn)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem Tod des Großvaters lag Trauer (NOM) über der ganzen Familie.",
+        "en": "After the grandfather's death, grief hung over the whole family."
+      },
+      {
+        "de": "Sie sprach offen über ihre Trauer (AKK) und fand dadurch Trost.",
+        "en": "She spoke openly about her grief and found comfort through it."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie gehst du mit Trauer (DAT) um?",
+      "en": "How do you deal with grief?"
+    }
+  },
+  {
+    "german": "sich vertragen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to get along, to make up (after a quarrel)",
+    "level": "B1",
+    "related": [
+      "sich versöhnen (to reconcile)",
+      "der Streit (argument)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Geschwister haben sich gestritten, aber jetzt vertragen sie sich (AKK) wieder.",
+        "en": "The siblings argued, but now they're getting along again."
+      },
+      {
+        "de": "Kannst du dich nicht einfach mit deinem Bruder vertragen (AKK)?",
+        "en": "Can't you just make up with your brother?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Vertragt ihr euch (AKK) nach einem Streit schnell wieder?",
+      "en": "Do you two make up quickly again after an argument?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vertragen"
+    }
+  },
+  {
+    "german": "sich versöhnen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to reconcile, to make peace",
+    "level": "B1",
+    "related": [
+      "sich vertragen (to get along)",
+      "der Kompromiss (compromise)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach Jahren hat sich der Vater mit seinem Sohn versöhnt (DAT).",
+        "en": "After years, the father reconciled with his son."
+      },
+      {
+        "de": "Wir haben uns nach dem Streit schnell wieder versöhnt.",
+        "en": "We reconciled quickly again after the argument."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du dich schon einmal mit einem alten Freund versöhnt (DAT)?",
+      "en": "Have you ever reconciled with an old friend?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "versöhnt"
+    }
+  },
+  {
+    "german": "das Missverständnis",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "die Missverständnisse",
+    "english": "misunderstanding",
+    "level": "B1",
+    "related": [
+      "missverstehen (to misunderstand)",
+      "der Konflikt (conflict)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das Missverständnis (NOM) zwischen den Freunden konnte schnell geklärt werden.",
+        "en": "The misunderstanding between the friends could be cleared up quickly."
+      },
+      {
+        "de": "Ein kleines Missverständnis führte zu einem großen Streit.",
+        "en": "A small misunderstanding led to a big argument."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie klärst du ein Missverständnis (AKK) in deiner Familie?",
+      "en": "How do you clear up a misunderstanding in your family?"
+    }
+  },
+  {
+    "german": "missverstehen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to misunderstand",
+    "level": "B1",
+    "related": [
+      "das Missverständnis (misunderstanding)",
+      "erklären (to explain)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich glaube, du hast meine Bemerkung (AKK) falsch missverstanden.",
+        "en": "I think you misunderstood my remark."
+      },
+      {
+        "de": "Bitte missversteh mich nicht, ich meine es gut.",
+        "en": "Please don't misunderstand me, I mean well."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du deinen Partner (AKK) schon einmal missverstanden?",
+      "en": "Have you ever misunderstood your partner?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "missverstanden"
+    }
+  },
+  {
+    "german": "die Beleidigung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Beleidigungen",
+    "english": "insult",
+    "level": "B1",
+    "related": [
+      "beleidigen (to insult)",
+      "der Vorwurf (reproach)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Diese Beleidigung (AKK) werde ich ihm nicht so schnell verzeihen.",
+        "en": "I won't forgive him for that insult so quickly."
+      },
+      {
+        "de": "Sie fasste den Witz als Beleidigung auf.",
+        "en": "She took the joke as an insult."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie reagierst du auf eine Beleidigung (AKK) von einem Freund?",
+      "en": "How do you react to an insult from a friend?"
+    }
+  },
+  {
+    "german": "beleidigen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to insult, to offend",
+    "level": "B1",
+    "related": [
+      "die Beleidigung (insult)",
+      "verletzen (to hurt)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er wollte seine Schwester (AKK) nicht beleidigen, aber der Kommentar kam falsch an.",
+        "en": "He didn't want to insult his sister, but the comment came across wrong."
+      },
+      {
+        "de": "Fühlst du dich beleidigt, wenn ich ehrlich bin?",
+        "en": "Do you feel offended when I'm honest?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hast du jemanden (AKK) schon mal ungewollt beleidigt?",
+      "en": "Have you ever unintentionally insulted someone?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beleidigt"
+    }
+  },
+  {
+    "german": "der Vorwurf",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Vorwürfe",
+    "english": "reproach, accusation",
+    "level": "B1",
+    "related": [
+      "vorwerfen (to reproach)",
+      "die Schuld (blame)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie machte ihm den Vorwurf (AKK), nie zuzuhören.",
+        "en": "She reproached him for never listening."
+      },
+      {
+        "de": "Diesen Vorwurf lasse ich nicht auf mir sitzen.",
+        "en": "I won't let that accusation stand."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welchen Vorwurf (AKK) hast du deinem Partner schon einmal gemacht?",
+      "en": "What reproach have you once made to your partner?"
+    }
+  },
+  {
+    "german": "vorwerfen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to reproach, to accuse someone of something",
+    "level": "B1",
+    "related": [
+      "der Vorwurf (reproach)",
+      "beschuldigen (to blame)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er wirft mir (DAT) ständig vor, zu wenig Zeit für die Familie zu haben.",
+        "en": "He constantly reproaches me for having too little time for the family."
+      },
+      {
+        "de": "Man kann ihr nichts vorwerfen, sie hat alles versucht.",
+        "en": "You can't reproach her for anything, she tried everything."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was wirfst du deinen Geschwistern (DAT) manchmal vor?",
+      "en": "What do you sometimes reproach your siblings for?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vorgeworfen"
+    }
+  },
+  {
+    "german": "gegenseitig",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "mutual, each other",
+    "level": "B1",
+    "related": [
+      "der Respekt (respect)",
+      "die Verständigung (mutual understanding)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Eine gute Freundschaft beruht auf gegenseitigem Vertrauen (DAT).",
+        "en": "A good friendship is based on mutual trust."
+      },
+      {
+        "de": "Wir haben uns gegenseitig geholfen, als es schwierig wurde.",
+        "en": "We helped each other when things got difficult."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was braucht ihr für ein gegenseitiges Vertrauen (AKK)?",
+      "en": "What do you need for mutual trust?"
+    }
+  },
+  {
+    "german": "die Treue",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "loyalty, faithfulness",
+    "level": "B1",
+    "related": [
+      "loyal (loyal)",
+      "treu (faithful)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Treue (NOM) ist für mich das Wichtigste in einer Beziehung.",
+        "en": "Loyalty is the most important thing to me in a relationship."
+      },
+      {
+        "de": "Er bewies seine Treue, indem er auch in schlechten Zeiten blieb.",
+        "en": "He proved his loyalty by staying even in bad times."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wichtig ist dir Treue (NOM) in einer Freundschaft?",
+      "en": "How important is loyalty to you in a friendship?"
+    }
+  },
+  {
+    "german": "loyal",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "loyal",
+    "level": "B1",
+    "related": [
+      "die Treue (loyalty)",
+      "zuverlässig (reliable)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meine beste Freundin war mir gegenüber immer loyal.",
+        "en": "My best friend has always been loyal to me."
+      },
+      {
+        "de": "Ein loyaler Freund (NOM) steht auch dann zu dir, wenn andere dich kritisieren.",
+        "en": "A loyal friend stands by you even when others criticize you."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist dein bester Freund (NOM) immer loyal zu dir?",
+      "en": "Is your best friend always loyal to you?"
+    }
+  },
+  {
+    "german": "der Verrat",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "betrayal",
+    "level": "B1",
+    "related": [
+      "verraten (to betray)",
+      "das Vertrauen (trust)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Den Verrat (AKK) seines besten Freundes konnte er nicht verzeihen.",
+        "en": "He couldn't forgive his best friend's betrayal."
+      },
+      {
+        "de": "Nach diesem Verrat war ihre Freundschaft zerstört.",
+        "en": "After this betrayal, their friendship was destroyed."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie würdest du auf den Verrat (AKK) eines Freundes reagieren?",
+      "en": "How would you react to a friend's betrayal?"
+    }
+  },
+  {
+    "german": "verraten",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to betray",
+    "level": "B1",
+    "related": [
+      "der Verrat (betrayal)",
+      "enttäuschen (to disappoint)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie fühlte sich verraten, als ihre Schwester (NOM) das Geheimnis weitererzählte.",
+        "en": "She felt betrayed when her sister spread the secret further."
+      },
+      {
+        "de": "Ein echter Freund verrät dich (AKK) nicht.",
+        "en": "A real friend doesn't betray you."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Hat dich schon einmal jemand (NOM) verraten?",
+      "en": "Has anyone ever betrayed you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verraten"
+    }
+  },
+  {
+    "german": "unterstützen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to support",
+    "level": "B1",
+    "related": [
+      "die Unterstützung (support)",
+      "helfen (to help)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meine Eltern haben mich (AKK) bei dieser schwierigen Entscheidung unterstützt.",
+        "en": "My parents supported me in this difficult decision."
+      },
+      {
+        "de": "Freunde sollten sich gegenseitig unterstützen (AKK), auch in Krisen.",
+        "en": "Friends should support each other, even in crises."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer unterstützt dich (AKK) am meisten in schwierigen Zeiten?",
+      "en": "Who supports you the most in difficult times?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "unterstützt"
+    }
+  },
+  {
+    "german": "sich sorgen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to worry (about someone/something)",
+    "level": "B1",
+    "related": [
+      "die Sorge (worry)",
+      "sich kümmern (to take care of)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich sorge mich um meine Mutter (AKK), seit sie allein wohnt.",
+        "en": "I worry about my mother since she lives alone."
+      },
+      {
+        "de": "Du musst dich nicht um mich (AKK) sorgen, mir geht es gut.",
+        "en": "You don't need to worry about me, I'm fine."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Sorgst du dich manchmal um deine Geschwister (AKK)?",
+      "en": "Do you sometimes worry about your siblings?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gesorgt"
+    }
+  },
+  {
+    "german": "die Fürsorge",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "care, concern (for someone's wellbeing)",
+    "level": "B1",
+    "related": [
+      "fürsorglich (caring)",
+      "die Geborgenheit (sense of security)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Fürsorge (NOM) der Großeltern hat den Kindern viel Sicherheit gegeben.",
+        "en": "The grandparents' care gave the children a lot of security."
+      },
+      {
+        "de": "Ihre Fürsorge für die kranke Tante war bewundernswert.",
+        "en": "Her care for her sick aunt was admirable."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer zeigt in deiner Familie am meisten Fürsorge (AKK)?",
+      "en": "Who shows the most care in your family?"
+    }
+  },
+  {
+    "german": "fürsorglich",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "caring, considerate",
+    "level": "B1",
+    "related": [
+      "die Fürsorge (care)",
+      "liebevoll (loving)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Vater war immer sehr fürsorglich gegenüber uns Kindern.",
+        "en": "My father was always very caring toward us children."
+      },
+      {
+        "de": "Eine fürsorgliche Mutter (NOM) kümmert sich auch um die kleinen Dinge.",
+        "en": "A caring mother takes care of the small things too."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wer in deiner Familie ist am fürsorglichsten?",
+      "en": "Who in your family is the most caring?"
+    }
+  },
+  {
+    "german": "die Geborgenheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "sense of security, feeling of being cared for",
+    "level": "B1",
+    "related": [
+      "die Sicherheit (security)",
+      "vertraut (familiar)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In ihrer Familie fand sie immer Geborgenheit (AKK) und Ruhe.",
+        "en": "In her family she always found a sense of security and peace."
+      },
+      {
+        "de": "Kinder brauchen Geborgenheit, um selbstbewusst zu werden.",
+        "en": "Children need a sense of security to become self-confident."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wo findest du am meisten Geborgenheit (AKK)?",
+      "en": "Where do you find the most sense of security?"
+    }
+  },
+  {
+    "german": "vertraut",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "familiar, close (relationship)",
+    "level": "B1",
+    "related": [
+      "das Vertrauen (trust)",
+      "die Geborgenheit (sense of security)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mit meiner Schwester bin ich seit der Kindheit sehr vertraut.",
+        "en": "I've been very close with my sister since childhood."
+      },
+      {
+        "de": "In dieser vertrauten Umgebung fühlt er sich wohl.",
+        "en": "He feels comfortable in this familiar environment."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Mit wem bist du am vertrautesten?",
+      "en": "Who are you closest with?"
+    }
+  },
+  {
+    "german": "die Geschwister",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Geschwister",
+    "english": "siblings",
+    "level": "B1",
+    "related": [
+      "der Bruder (brother)",
+      "die Schwester (sister)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meine Geschwister (NOM) und ich streiten uns selten.",
+        "en": "My siblings and I rarely argue."
+      },
+      {
+        "de": "Sie hat drei Geschwister, zwei Brüder und eine Schwester.",
+        "en": "She has three siblings, two brothers and a sister."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie viele Geschwister (AKK) hast du?",
+      "en": "How many siblings do you have?"
+    }
+  },
+  {
+    "german": "die Verwandtschaft",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Verwandtschaften",
+    "english": "relatives, extended family",
+    "level": "B1",
+    "related": [
+      "die Familie (family)",
+      "der Verwandte (relative)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Zu Weihnachten kommt die ganze Verwandtschaft (NOM) zu uns.",
+        "en": "At Christmas the whole extended family comes to our house."
+      },
+      {
+        "de": "Die Verwandtschaft meiner Mutter lebt größtenteils in einer anderen Stadt.",
+        "en": "My mother's relatives mostly live in another city."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie oft triffst du deine Verwandtschaft (AKK)?",
+      "en": "How often do you meet your extended family?"
+    }
+  },
+  {
+    "german": "erziehen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to raise, to bring up (children)",
+    "level": "B1",
+    "related": [
+      "die Erziehung (upbringing)",
+      "verwöhnen (to spoil)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meine Eltern haben mich (AKK) sehr streng erzogen.",
+        "en": "My parents raised me very strictly."
+      },
+      {
+        "de": "Sie möchte ihre Kinder zu selbstständigen Menschen erziehen.",
+        "en": "She wants to raise her children to be independent people."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie würdest du eigene Kinder (AKK) erziehen?",
+      "en": "How would you raise your own children?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "erzogen"
+    }
+  },
+  {
+    "german": "verwöhnen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to spoil, to pamper",
+    "level": "B1",
+    "related": [
+      "erziehen (to raise)",
+      "großzügig (generous)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Großeltern verwöhnen die Enkelkinder (AKK) gern mit Geschenken.",
+        "en": "The grandparents like to spoil the grandchildren with gifts."
+      },
+      {
+        "de": "Man sollte Kinder nicht zu sehr verwöhnen.",
+        "en": "You shouldn't spoil children too much."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Verwöhnen deine Großeltern dich (AKK) manchmal zu sehr?",
+      "en": "Do your grandparents sometimes spoil you too much?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "verwöhnt"
+    }
+  },
+  {
+    "german": "sich trennen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to split up, to separate",
+    "level": "B1",
+    "related": [
+      "die Trennung (separation)",
+      "die Scheidung (divorce)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie haben sich nach zehn Jahren Ehe getrennt.",
+        "en": "They split up after ten years of marriage."
+      },
+      {
+        "de": "Es war schwer, sich von ihm (DAT) zu trennen.",
+        "en": "It was hard to separate from him."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum trennen sich manche Paare schon nach kurzer Zeit?",
+      "en": "Why do some couples split up after only a short time?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "getrennt"
+    }
+  },
+  {
+    "german": "zusammenhalten",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to stick together",
+    "level": "B1",
+    "related": [
+      "der Zusammenhalt (cohesion)",
+      "die Gemeinschaft (community)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In schweren Zeiten muss eine Familie zusammenhalten.",
+        "en": "In hard times a family must stick together."
+      },
+      {
+        "de": "Wir haben als Geschwister immer zusammengehalten.",
+        "en": "As siblings we always stuck together."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Haltet ihr als Familie auch in Krisen zusammen?",
+      "en": "Do you stick together as a family even in crises?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "zusammengehalten"
+    }
+  },
+  {
+    "german": "vermitteln",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to mediate, to act as a go-between",
+    "level": "B1",
+    "related": [
+      "die Vermittlung (mediation)",
+      "schlichten (to settle)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ihre Tante vermittelte zwischen den zerstrittenen Brüdern (DAT).",
+        "en": "Her aunt mediated between the feuding brothers."
+      },
+      {
+        "de": "Manchmal braucht man jemanden, der im Streit vermittelt.",
+        "en": "Sometimes you need someone to mediate in an argument."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du zwischen zwei streitenden Freunden (DAT) vermitteln?",
+      "en": "Would you mediate between two friends who are arguing?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vermittelt"
+    }
+  },
+  {
+    "german": "beilegen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to settle, to resolve (a dispute)",
+    "level": "B1",
+    "related": [
+      "der Streit (argument)",
+      "sich einigen (to agree)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die beiden Nachbarn haben ihren Streit (AKK) endlich beigelegt.",
+        "en": "The two neighbors have finally settled their dispute."
+      },
+      {
+        "de": "Lass uns den Konflikt (AKK) beilegen, bevor es noch schlimmer wird.",
+        "en": "Let's resolve the conflict before it gets even worse."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie legt ihr in eurer Familie Streitigkeiten (AKK) bei?",
+      "en": "How do you resolve disputes in your family?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "beigelegt"
+    }
+  },
+  {
+    "german": "die Harmonie",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Harmonien",
+    "english": "harmony",
+    "level": "B1",
+    "related": [
+      "die Verständigung (mutual understanding)",
+      "der Frieden (peace)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Nach dem Streit kehrte langsam wieder Harmonie (NOM) in die Familie ein.",
+        "en": "After the argument, harmony slowly returned to the family."
+      },
+      {
+        "de": "Sie legt großen Wert auf Harmonie in ihrer Beziehung.",
+        "en": "She places great importance on harmony in her relationship."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wichtig ist dir Harmonie (NOM) in deiner Familie?",
+      "en": "How important is harmony to you in your family?"
+    }
+  },
+  {
+    "german": "die Verbundenheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "sense of connection, closeness",
+    "level": "B1",
+    "related": [
+      "die Zuneigung (affection)",
+      "der Zusammenhalt (cohesion)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Trotz der Entfernung spürten die Schwestern eine tiefe Verbundenheit (AKK).",
+        "en": "Despite the distance, the sisters felt a deep sense of connection."
+      },
+      {
+        "de": "Diese Verbundenheit zu meinen alten Freunden bleibt für immer.",
+        "en": "This connection to my old friends will last forever."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Mit wem fühlst du die größte Verbundenheit (AKK)?",
+      "en": "With whom do you feel the greatest sense of connection?"
+    }
+  },
+  {
+    "german": "aufrichtig",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "sincere, genuine",
+    "level": "B1",
+    "related": [
+      "ehrlich (honest)",
+      "die Aufrichtigkeit (sincerity)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ihre aufrichtige Entschuldigung hat mich wirklich berührt.",
+        "en": "Her sincere apology really touched me."
+      },
+      {
+        "de": "Er meinte es aufrichtig, als er sagte, dass er mich vermisst.",
+        "en": "He meant it sincerely when he said he missed me."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du immer aufrichtig zu deinen Freunden?",
+      "en": "Are you always sincere with your friends?"
+    }
+  },
+  {
+    "german": "kompromissbereit",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "willing to compromise",
+    "level": "B1",
+    "related": [
+      "der Kompromiss (compromise)",
+      "nachgeben (to give in)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In Diskussionen ist mein Partner (NOM) immer sehr kompromissbereit.",
+        "en": "In discussions my partner is always very willing to compromise."
+      },
+      {
+        "de": "Wenn beide Seiten kompromissbereit sind, lässt sich der Streit leichter lösen.",
+        "en": "If both sides are willing to compromise, the dispute is easier to resolve."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du im Streit mit deiner Familie (DAT) kompromissbereit?",
+      "en": "Are you willing to compromise in an argument with your family?"
+    }
+  },
+  {
+    "german": "die Verständigung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "mutual understanding, communication",
+    "level": "B1",
+    "related": [
+      "die Toleranz (tolerance)",
+      "sich verständigen (to communicate)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Zwischen den Generationen ist eine gute Verständigung (NOM) nicht immer einfach.",
+        "en": "Good mutual understanding between generations isn't always easy."
+      },
+      {
+        "de": "Durch offene Gespräche fanden sie wieder zu einer Verständigung.",
+        "en": "Through open conversations they found mutual understanding again."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie erreicht ihr eine gute Verständigung (AKK) in eurer Familie?",
+      "en": "How do you reach good mutual understanding in your family?"
+    }
+  },
+  {
+    "german": "die Spannung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Spannungen",
+    "english": "tension (between people)",
+    "level": "B1",
+    "related": [
+      "angespannt (tense)",
+      "der Konflikt (conflict)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Seit dem Streit herrscht eine deutliche Spannung (NOM) zwischen den Brüdern.",
+        "en": "Since the argument, there's a clear tension between the brothers."
+      },
+      {
+        "de": "Die Spannungen in der Familie lösten sich erst nach einem langen Gespräch.",
+        "en": "The tensions in the family only eased after a long conversation."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie löst ihr Spannungen (AKK) in eurer Beziehung?",
+      "en": "How do you resolve tensions in your relationship?"
+    }
+  },
+  {
+    "german": "verständnisvoll",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "understanding, empathetic",
+    "level": "B1",
+    "related": [
+      "das Verständnis (understanding)",
+      "das Mitgefühl (compassion)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mein Vater reagierte sehr verständnisvoll, als ich ihm (DAT) von meinem Problem erzählte.",
+        "en": "My father reacted very understandingly when I told him about my problem."
+      },
+      {
+        "de": "Eine verständnisvolle Freundin (NOM) hört einfach nur zu.",
+        "en": "An understanding friend simply listens."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist deine Familie verständnisvoll, wenn du Fehler machst?",
+      "en": "Is your family understanding when you make mistakes?"
+    }
+  },
+  {
+    "german": "anhänglich",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "clingy, affectionately attached",
+    "level": "B1",
+    "related": [
+      "die Zuneigung (affection)",
+      "vertraut (familiar)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Unser jüngster Sohn ist noch sehr anhänglich an seine Mutter (AKK).",
+        "en": "Our youngest son is still very clingy with his mother."
+      },
+      {
+        "de": "Kleine Kinder sind oft anhänglich, wenn sie müde sind.",
+        "en": "Small children are often clingy when they're tired."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warst du als Kind sehr anhänglich an deine Eltern (AKK)?",
+      "en": "Were you very clingy with your parents as a child?"
+    }
+  },
+  {
+    "german": "selbstlos",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "selfless",
+    "level": "B1",
+    "related": [
+      "großzügig (generous)",
+      "die Fürsorge (care)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie kümmerte sich selbstlos um ihre kranke Mutter (AKK).",
+        "en": "She selflessly took care of her sick mother."
+      },
+      {
+        "de": "Ein wahrer Freund hilft selbstlos, auch ohne etwas dafür zu erwarten.",
+        "en": "A true friend helps selflessly, even without expecting anything in return."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du jemanden, der sehr selbstlos ist?",
+      "en": "Do you know someone who is very selfless?"
+    }
+  },
+  {
+    "german": "die Zuneigung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "affection",
+    "level": "B1",
+    "related": [
+      "die Liebe (love)",
+      "anhänglich (clingy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er zeigt seine Zuneigung (AKK) lieber durch kleine Gesten als durch Worte.",
+        "en": "He prefers to show his affection through small gestures rather than words."
+      },
+      {
+        "de": "Zwischen den beiden Freunden wuchs mit der Zeit echte Zuneigung.",
+        "en": "Real affection grew between the two friends over time."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie zeigst du deine Zuneigung (AKK) zu deiner Familie?",
+      "en": "How do you show your affection toward your family?"
+    }
+  },
+  {
+    "german": "die Abneigung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Abneigungen",
+    "english": "aversion, dislike",
+    "level": "B1",
+    "related": [
+      "die Zuneigung (affection)",
+      "ablehnen (to reject)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie hat eine starke Abneigung (AKK) gegen Konflikte entwickelt.",
+        "en": "She has developed a strong aversion to conflicts."
+      },
+      {
+        "de": "Seine Abneigung gegenüber seinem Schwager war schon immer spürbar.",
+        "en": "His dislike of his brother-in-law was always noticeable."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wogegen hast du eine starke Abneigung (AKK)?",
+      "en": "What do you have a strong aversion to?"
+    }
+  },
+  {
+    "german": "die Ansicht",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ansichten",
+    "english": "view, opinion",
+    "level": "B1",
+    "related": [
+      "die Meinung (opinion)",
+      "der Standpunkt (standpoint)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Meiner Ansicht (DAT) nach sollten Freunde immer ehrlich zueinander sein.",
+        "en": "In my view, friends should always be honest with each other."
+      },
+      {
+        "de": "Seine Ansicht über das Thema hat sich mit der Zeit geändert.",
+        "en": "His view on the topic has changed over time."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was ist deine Ansicht (NOM) zu diesem Thema?",
+      "en": "What is your view on this topic?"
+    }
+  },
+  {
+    "german": "die Haltung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Haltungen",
+    "english": "stance, attitude",
+    "level": "B1",
+    "related": [
+      "die Einstellung (attitude)",
+      "der Wert (value)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er bewahrte auch in der hitzigen Diskussion eine ruhige Haltung (AKK).",
+        "en": "He kept a calm attitude even during the heated discussion."
+      },
+      {
+        "de": "Ihre Haltung zu diesem Problem ist mir nicht ganz klar.",
+        "en": "Her stance on this problem isn't quite clear to me."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Haltung (AKK) vertrittst du in dieser Diskussion?",
+      "en": "What stance do you take in this discussion?"
+    }
+  },
+  {
+    "german": "der Wert",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Werte",
+    "english": "value (moral/personal)",
+    "level": "B1",
+    "related": [
+      "wertvoll (valuable)",
+      "die Überzeugung (conviction)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ehrlichkeit ist einer der wichtigsten Werte (PLURAL) in meiner Familie.",
+        "en": "Honesty is one of the most important values in my family."
+      },
+      {
+        "de": "Diese Werte wurden mir schon als Kind vermittelt.",
+        "en": "These values were instilled in me as a child."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Werte (AKK) sind dir im Leben am wichtigsten?",
+      "en": "Which values are most important to you in life?"
+    }
+  },
+  {
+    "german": "vielmehr",
+    "wordType": "adverb",
+    "article": "",
+    "plural": "",
+    "english": "rather, on the contrary",
+    "level": "B1",
+    "related": [
+      "sondern (but rather)",
+      "im Gegenteil (on the contrary)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich bin nicht böse, vielmehr bin ich einfach enttäuscht.",
+        "en": "I'm not angry, rather I'm just disappointed."
+      },
+      {
+        "de": "Es geht ihr nicht ums Gewinnen, vielmehr möchte sie fair bleiben.",
+        "en": "It's not about winning for her; rather she wants to stay fair."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du vielmehr zustimmen oder eher widersprechen?",
+      "en": "Would you rather agree or rather disagree?"
+    }
+  },
+  {
+    "german": "die Redewendung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Redewendungen",
+    "english": "idiom, set phrase",
+    "level": "B1",
+    "related": [
+      "der Ausdruck (expression)",
+      "die Bedeutung (meaning)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Diese Redewendung (AKK) habe ich noch nie gehört, was bedeutet sie?",
+        "en": "I've never heard this idiom, what does it mean?"
+      },
+      {
+        "de": "Im Deutschen gibt es viele lustige Redewendungen über Tiere.",
+        "en": "In German there are many funny idioms about animals."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du eine deutsche Redewendung (AKK), die du oft benutzt?",
+      "en": "Do you know a German idiom that you often use?"
+    }
+  },
+  {
+    "german": "auf jeden Fall",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "in any case, definitely",
+    "level": "B1",
+    "related": [
+      "bestimmt (certainly)",
+      "unter Umständen (under certain circumstances)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wenn du Hilfe brauchst, ruf mich auf jeden Fall an.",
+        "en": "If you need help, call me in any case."
+      },
+      {
+        "de": "Diese Entscheidung sollten wir auf jeden Fall gemeinsam treffen.",
+        "en": "We should definitely make this decision together."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was würdest du auf jeden Fall tun, wenn du mehr Geld hättest?",
+      "en": "What would you definitely do if you had more money?"
+    }
+  },
+  {
+    "german": "im Grunde genommen",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "basically, fundamentally",
+    "level": "B1",
+    "related": [
+      "eigentlich (actually)",
+      "grundsätzlich (fundamentally)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Grunde genommen hat er mit seiner Kritik recht.",
+        "en": "Basically, he's right with his criticism."
+      },
+      {
+        "de": "Im Grunde genommen wollen wir alle dasselbe: ein glückliches Leben.",
+        "en": "Basically, we all want the same thing: a happy life."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was willst du im Grunde genommen im Leben erreichen?",
+      "en": "What do you basically want to achieve in life?"
+    }
+  },
+  {
+    "german": "unter Umständen",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "under certain circumstances, possibly",
+    "level": "B1",
+    "related": [
+      "eventuell (possibly)",
+      "vorausgesetzt (provided that)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Unter Umständen könnte ich den Termin auch verschieben.",
+        "en": "Under certain circumstances I could also postpone the appointment."
+      },
+      {
+        "de": "Unter Umständen wäre es besser, erst einmal abzuwarten.",
+        "en": "Under certain circumstances it might be better to wait first."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du unter Umständen deine Meinung ändern?",
+      "en": "Would you, under certain circumstances, change your opinion?"
+    }
+  },
+  {
+    "german": "vorausgesetzt",
+    "wordType": "conjunction",
+    "article": "",
+    "plural": "",
+    "english": "provided that, assuming",
+    "level": "B1",
+    "related": [
+      "falls (in case)",
+      "die Voraussetzung (precondition)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich komme mit, vorausgesetzt, das Wetter wird besser.",
+        "en": "I'll come along, provided the weather gets better."
+      },
+      {
+        "de": "Vorausgesetzt, du hast Zeit, könnten wir morgen darüber reden.",
+        "en": "Assuming you have time, we could talk about it tomorrow."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Vorausgesetzt, du hättest die Wahl: Was würdest du entscheiden?",
+      "en": "Assuming you had the choice, what would you decide?"
+    }
+  },
+  {
+    "german": "an deiner Stelle",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "in your place, if I were you",
+    "level": "B1",
+    "related": [
+      "wenn ich du wäre (if I were you)",
+      "der Rat (advice)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "An deiner Stelle würde ich mit ihr darüber reden.",
+        "en": "If I were you, I'd talk to her about it."
+      },
+      {
+        "de": "An deiner Stelle hätte ich den Job sofort angenommen.",
+        "en": "In your place I would have accepted the job immediately."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was würdest du an meiner Stelle in dieser Situation tun?",
+      "en": "What would you do in my place in this situation?"
+    }
+  },
+  {
+    "german": "es kommt darauf an",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "it depends",
+    "level": "B1",
+    "related": [
+      "je nachdem (depending on)",
+      "abwägen (to weigh up)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Es kommt darauf an, wie viel Zeit wir haben.",
+        "en": "It depends on how much time we have."
+      },
+      {
+        "de": "Ob das eine gute Idee ist, kommt ganz auf die Situation an.",
+        "en": "Whether that's a good idea depends entirely on the situation."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du sagen, es kommt darauf an, oder gibt es eine klare Antwort?",
+      "en": "Would you say it depends, or is there a clear answer?"
+    }
+  },
+  {
+    "german": "abwägen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to weigh up (options), to consider carefully",
+    "level": "B1",
+    "related": [
+      "überlegen (to think over)",
+      "die Entscheidung (decision)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Bevor du kündigst, solltest du Vor- und Nachteile (AKK) gut abwägen.",
+        "en": "Before you quit, you should carefully weigh up the pros and cons."
+      },
+      {
+        "de": "Er wägt jede Entscheidung sehr sorgfältig ab.",
+        "en": "He weighs up every decision very carefully."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wägst du wichtige Entscheidungen (AKK) lange ab?",
+      "en": "Do you weigh up important decisions for a long time?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "abgewogen"
+    }
+  },
+  {
+    "german": "die Entschlossenheit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "determination, resoluteness",
+    "level": "B1",
+    "related": [
+      "entschlossen (determined)",
+      "die Entscheidung (decision)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mit großer Entschlossenheit (DAT) verfolgte sie ihr Ziel.",
+        "en": "With great determination she pursued her goal."
+      },
+      {
+        "de": "Seine Entschlossenheit beeindruckte alle in der Diskussion.",
+        "en": "His determination impressed everyone in the discussion."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann hast du zuletzt mit Entschlossenheit (DAT) eine Entscheidung getroffen?",
+      "en": "When did you last make a decision with determination?"
+    }
+  },
+  {
+    "german": "zögern",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to hesitate",
+    "level": "B1",
+    "related": [
+      "der Zweifel (doubt)",
+      "sich entscheiden (to decide)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie zögerte lange, bevor sie den Job annahm.",
+        "en": "She hesitated for a long time before accepting the job."
+      },
+      {
+        "de": "Zögere nicht und sag mir deine ehrliche Meinung.",
+        "en": "Don't hesitate and tell me your honest opinion."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Zögerst du oft, bevor du eine wichtige Entscheidung triffst?",
+      "en": "Do you often hesitate before making an important decision?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "gezögert"
+    }
+  },
+  {
+    "german": "sich überlegen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to think over, to consider",
+    "level": "B1",
+    "related": [
+      "abwägen (to weigh up)",
+      "nachdenken (to think about)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich muss mir das (AKK) noch einmal in Ruhe überlegen.",
+        "en": "I need to think it over once more in peace."
+      },
+      {
+        "de": "Hast du dir schon überlegt, ob du zuziehst?",
+        "en": "Have you already considered whether you'll move in?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was überlegst du dir gerade, bevor du eine Entscheidung triffst?",
+      "en": "What are you considering right now before you make a decision?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "überlegt"
+    }
+  },
+  {
+    "german": "die Konsequenz",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Konsequenzen",
+    "english": "consequence",
+    "level": "B1",
+    "related": [
+      "die Folge (result)",
+      "die Verantwortung (responsibility)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Jede Entscheidung hat ihre Konsequenzen (AKK).",
+        "en": "Every decision has its consequences."
+      },
+      {
+        "de": "Er musste die Konsequenzen seines Handelns tragen.",
+        "en": "He had to bear the consequences of his actions."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Konsequenzen (AKK) hätte diese Entscheidung für dich?",
+      "en": "What consequences would this decision have for you?"
+    }
+  },
+  {
+    "german": "folglich",
+    "wordType": "adverb",
+    "article": "",
+    "plural": "",
+    "english": "consequently, therefore",
+    "level": "B1",
+    "related": [
+      "deshalb (therefore)",
+      "die Konsequenz (consequence)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er hatte keine Zeit mehr und folglich musste er den Termin absagen.",
+        "en": "He had no more time and consequently had to cancel the appointment."
+      },
+      {
+        "de": "Sie hatten sich nicht geeinigt, folglich blieb der Streit ungelöst.",
+        "en": "They hadn't agreed, so consequently the argument remained unresolved."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was passiert folglich, wenn man diese Entscheidung trifft?",
+      "en": "What happens consequently if you make this decision?"
+    }
+  },
+  {
+    "german": "grundsätzlich",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "fundamental, basically",
+    "level": "B1",
+    "related": [
+      "im Grunde genommen (basically)",
+      "der Wert (value)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Grundsätzlich finde ich deine Idee gut, aber einige Details stören mich.",
+        "en": "Fundamentally I think your idea is good, but some details bother me."
+      },
+      {
+        "de": "Er ist grundsätzlich mit allem einverstanden, was fair ist.",
+        "en": "He's basically in agreement with anything that's fair."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Stimmst du dieser Aussage grundsätzlich zu?",
+      "en": "Do you fundamentally agree with this statement?"
+    }
+  },
+  {
+    "german": "die Ausnahme",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ausnahmen",
+    "english": "exception",
+    "level": "B1",
+    "related": [
+      "die Regel (rule)",
+      "besonders (especially)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Normalerweise kommt sie pünktlich, heute war eine Ausnahme (NOM).",
+        "en": "Usually she's on time; today was an exception."
+      },
+      {
+        "de": "Die Ausnahme bestätigt die Regel, sagt man ja.",
+        "en": "The exception proves the rule, as they say."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Machst du bei dieser Regel manchmal eine Ausnahme (AKK)?",
+      "en": "Do you sometimes make an exception to this rule?"
+    }
+  },
+  {
+    "german": "die Regel",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Regeln",
+    "english": "rule",
+    "level": "B1",
+    "related": [
+      "die Ausnahme (exception)",
+      "regelmäßig (regular)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In unserer Familie gibt es eine klare Regel (AKK): keine Handys beim Essen.",
+        "en": "In our family there's a clear rule: no phones at the table."
+      },
+      {
+        "de": "In der Regel treffen wir uns sonntags zum Mittagessen.",
+        "en": "As a rule, we meet on Sundays for lunch."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Regel (AKK) gilt in deiner Familie als besonders wichtig?",
+      "en": "Which rule is especially important in your family?"
+    }
+  },
+  {
+    "german": "der Sinn",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Sinne",
+    "english": "sense, point, meaning",
+    "level": "B1",
+    "related": [
+      "sinnvoll (meaningful)",
+      "sinnlos (pointless)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Welchen Sinn (AKK) hat es, über etwas zu streiten, das wir nicht ändern können?",
+        "en": "What's the point of arguing about something we can't change?"
+      },
+      {
+        "de": "Ich sehe keinen Sinn darin, dieselbe Diskussion wieder zu führen.",
+        "en": "I see no point in having the same discussion again."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welchen Sinn (AKK) siehst du in dieser Entscheidung?",
+      "en": "What point do you see in this decision?"
+    }
+  },
+  {
+    "german": "sinnlos",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "pointless, senseless",
+    "level": "B1",
+    "related": [
+      "der Sinn (sense)",
+      "sinnvoll (meaningful)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Es ist sinnlos, weiter über dieses Thema zu streiten.",
+        "en": "It's pointless to keep arguing about this topic."
+      },
+      {
+        "de": "Diese Diskussion kam mir völlig sinnlos vor.",
+        "en": "This discussion seemed completely pointless to me."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann findest du eine Diskussion sinnlos?",
+      "en": "When do you find a discussion pointless?"
+    }
+  },
+  {
+    "german": "wesentlich",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "essential, significant(ly)",
+    "level": "B1",
+    "related": [
+      "wichtig (important)",
+      "die Konsequenz (consequence)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Es gibt einen wesentlichen Unterschied (AKK) zwischen Meinung und Tatsache.",
+        "en": "There's an essential difference between opinion and fact."
+      },
+      {
+        "de": "Deine Entscheidung ist wesentlich einfacher, als du denkst.",
+        "en": "Your decision is significantly simpler than you think."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was ist der wesentliche Grund (NOM) für deine Entscheidung?",
+      "en": "What is the essential reason for your decision?"
+    }
+  },
+  {
+    "german": "die Tatsache",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Tatsachen",
+    "english": "fact",
+    "level": "B1",
+    "related": [
+      "tatsächlich (actual)",
+      "die Wahrheit (truth)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Man sollte zwischen Meinung und Tatsache (DAT) unterscheiden.",
+        "en": "You should distinguish between opinion and fact."
+      },
+      {
+        "de": "Die Tatsache, dass er nicht antwortete, machte sie misstrauisch.",
+        "en": "The fact that he didn't answer made her suspicious."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Tatsache (AKK) überzeugt dich in dieser Diskussion am meisten?",
+      "en": "Which fact convinces you most in this discussion?"
+    }
+  },
+  {
+    "german": "die Perspektive",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Perspektiven",
+    "english": "perspective, point of view",
+    "level": "B1",
+    "related": [
+      "die Ansicht (view)",
+      "der Standpunkt (standpoint)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Aus meiner Perspektive (DAT) wäre es besser, erst einmal zu warten.",
+        "en": "From my perspective, it would be better to wait first."
+      },
+      {
+        "de": "Versuch doch mal, die Sache aus seiner Perspektive zu sehen.",
+        "en": "Try to see the matter from his perspective."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie würde sich deine Perspektive (NOM) ändern, wenn du an seiner Stelle wärst?",
+      "en": "How would your perspective change if you were in his place?"
+    }
+  },
+  {
+    "german": "die Behauptung",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Behauptungen",
+    "english": "claim, assertion",
+    "level": "B1",
+    "related": [
+      "behaupten (to claim)",
+      "das Argument (argument)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Diese Behauptung (AKK) kann ich so nicht stehen lassen.",
+        "en": "I can't let that claim stand just like that."
+      },
+      {
+        "de": "Seine Behauptung, immer recht zu haben, nervt mich manchmal.",
+        "en": "His claim to always be right annoys me sometimes."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Stimmst du dieser Behauptung (DAT) zu oder widersprichst du?",
+      "en": "Do you agree with this claim or do you disagree?"
+    }
+  },
+  {
+    "german": "übereinstimmen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to agree, to coincide",
+    "level": "B1",
+    "related": [
+      "zustimmen (to agree)",
+      "sich einigen (to reach an agreement)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "In diesem Punkt stimmen wir völlig überein.",
+        "en": "On this point we completely agree."
+      },
+      {
+        "de": "Ihre Meinungen stimmten selten überein.",
+        "en": "Their opinions rarely coincided."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "In welchen Themen stimmt ihr in der Familie meistens überein?",
+      "en": "On which topics do you usually agree within the family?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "übereingestimmt"
+    }
+  },
+  {
+    "german": "im Nachhinein",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "in hindsight, in retrospect",
+    "level": "B1",
+    "related": [
+      "rückblickend (looking back)",
+      "die Konsequenz (consequence)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Nachhinein war es die richtige Entscheidung, den Job zu kündigen.",
+        "en": "In hindsight, it was the right decision to quit the job."
+      },
+      {
+        "de": "Im Nachhinein betrachtet, hätten wir anders reagieren sollen.",
+        "en": "Looking back, we should have reacted differently."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du im Nachhinein eine andere Entscheidung treffen?",
+      "en": "Would you make a different decision in hindsight?"
+    }
+  },
+  {
+    "german": "stattdessen",
+    "wordType": "adverb",
+    "article": "",
+    "plural": "",
+    "english": "instead",
+    "level": "B1",
+    "related": [
+      "vielmehr (rather)",
+      "andererseits (on the other hand)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Er wollte nicht streiten, stattdessen schlug er einen Kompromiss vor.",
+        "en": "He didn't want to argue; instead he suggested a compromise."
+      },
+      {
+        "de": "Wir gehen heute nicht ins Kino, stattdessen bleiben wir zu Hause.",
+        "en": "We're not going to the cinema today; instead we're staying home."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was würdest du stattdessen vorschlagen?",
+      "en": "What would you suggest instead?"
+    }
+  },
+  {
+    "german": "sowohl … als auch",
+    "wordType": "conjunction",
+    "article": "",
+    "plural": "",
+    "english": "both ... and",
+    "level": "B1",
+    "related": [
+      "weder … noch (neither ... nor)",
+      "und (and)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sowohl meine Mutter als auch mein Vater unterstützen meine Entscheidung.",
+        "en": "Both my mother and my father support my decision."
+      },
+      {
+        "de": "Sie ist sowohl ehrlich als auch sehr rücksichtsvoll.",
+        "en": "She is both honest and very considerate."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Werte sind dir sowohl im Beruf als auch privat wichtig?",
+      "en": "Which values are important to you both professionally and privately?"
+    }
+  },
+  {
+    "german": "weder … noch",
+    "wordType": "conjunction",
+    "article": "",
+    "plural": "",
+    "english": "neither ... nor",
+    "level": "B1",
+    "related": [
+      "sowohl … als auch (both ... and)",
+      "oder (or)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Weder meine Schwester noch mein Bruder wollten den Streit schlichten.",
+        "en": "Neither my sister nor my brother wanted to settle the argument."
+      },
+      {
+        "de": "Er ist weder laut noch aufdringlich.",
+        "en": "He is neither loud nor pushy."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Gibt es etwas, das weder dir noch deinem Partner gefällt?",
+      "en": "Is there something that neither you nor your partner likes?"
+    }
+  },
+  {
+    "german": "je nachdem",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "depending on (the situation)",
+    "level": "B1",
+    "related": [
+      "es kommt darauf an (it depends)",
+      "abhängig (dependent)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Je nachdem, wie du dich fühlst, können wir den Plan ändern.",
+        "en": "Depending on how you feel, we can change the plan."
+      },
+      {
+        "de": "Die Antwort fällt je nachdem anders aus.",
+        "en": "The answer varies depending on the circumstances."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würde deine Entscheidung sich ändern, je nachdem, was die anderen sagen?",
+      "en": "Would your decision change depending on what the others say?"
+    }
+  },
+  {
+    "german": "letzten Endes",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "in the end, ultimately",
+    "level": "B1",
+    "related": [
+      "schließlich (finally)",
+      "im Grunde genommen (basically)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Letzten Endes hat jeder seine eigene Meinung.",
+        "en": "In the end, everyone has their own opinion."
+      },
+      {
+        "de": "Letzten Endes war es gut, dass wir ehrlich miteinander geredet haben.",
+        "en": "Ultimately it was good that we talked honestly with each other."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was zählt für dich letzten Endes am meisten im Leben?",
+      "en": "What ultimately matters most to you in life?"
+    }
+  },
+  {
+    "german": "an sich",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "in itself, basically",
+    "level": "B1",
+    "related": [
+      "im Grunde genommen (basically)",
+      "eigentlich (actually)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die Idee an sich ist gut, nur die Umsetzung ist schwierig.",
+        "en": "The idea itself is good, only the implementation is difficult."
+      },
+      {
+        "de": "An sich habe ich nichts gegen deinen Vorschlag.",
+        "en": "In itself, I have nothing against your suggestion."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Ist das Problem an sich wirklich so groß?",
+      "en": "Is the problem itself really that big?"
+    }
+  },
+  {
+    "german": "die Grundlage",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Grundlagen",
+    "english": "basis, foundation",
+    "level": "B1",
+    "related": [
+      "die Voraussetzung (precondition)",
+      "der Wert (value)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Vertrauen ist die Grundlage (NOM) jeder guten Beziehung.",
+        "en": "Trust is the foundation of every good relationship."
+      },
+      {
+        "de": "Auf welcher Grundlage hast du diese Entscheidung getroffen?",
+        "en": "On what basis did you make this decision?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was bildet für dich die Grundlage (AKK) einer echten Freundschaft?",
+      "en": "What forms the basis of a true friendship for you?"
+    }
+  },
+  {
+    "german": "der Hintergrund",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Hintergründe",
+    "english": "background, underlying reason",
+    "level": "B1",
+    "related": [
+      "der Grund (reason)",
+      "die Ursache (cause)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Den Hintergrund (AKK) ihres Streits kenne ich nicht genau.",
+        "en": "I don't know the exact background of their argument."
+      },
+      {
+        "de": "Erst später habe ich den wahren Hintergrund dieser Entscheidung verstanden.",
+        "en": "Only later did I understand the true background of this decision."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Kennst du den Hintergrund (AKK) dieses Konflikts?",
+      "en": "Do you know the background of this conflict?"
+    }
+  },
+  {
+    "german": "der Anlass",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Anlässe",
+    "english": "occasion, cause (for something)",
+    "level": "B1",
+    "related": [
+      "der Grund (reason)",
+      "der Auslöser (trigger)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Was war der Anlass (NOM) für euren Streit?",
+        "en": "What was the occasion for your argument?"
+      },
+      {
+        "de": "Ohne besonderen Anlass hat sie plötzlich geweint.",
+        "en": "Without any particular cause, she suddenly started crying."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was war der Anlass (NOM) für deine letzte wichtige Entscheidung?",
+      "en": "What was the occasion for your last important decision?"
+    }
+  },
+  {
+    "german": "der Auslöser",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Auslöser",
+    "english": "trigger, cause",
+    "level": "B1",
+    "related": [
+      "auslösen (to trigger)",
+      "die Ursache (cause)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der eigentliche Auslöser (NOM) des Streits war eine kleine Bemerkung.",
+        "en": "The actual trigger of the argument was a small remark."
+      },
+      {
+        "de": "Sie suchte lange nach dem Auslöser ihrer schlechten Laune.",
+        "en": "She searched for a long time for the trigger of her bad mood."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was war der Auslöser (NOM) für deine Entscheidung, umzuziehen?",
+      "en": "What was the trigger for your decision to move?"
+    }
+  },
+  {
+    "german": "auslösen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to trigger, to cause",
+    "level": "B1",
+    "related": [
+      "der Auslöser (trigger)",
+      "verursachen (to cause)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Diese Bemerkung hat bei ihm starke Wut (AKK) ausgelöst.",
+        "en": "This remark triggered strong rage in him."
+      },
+      {
+        "de": "Was hat diesen Streit (AKK) eigentlich ausgelöst?",
+        "en": "What actually triggered this argument?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Situation löst bei dir normalerweise Stress (AKK) aus?",
+      "en": "Which situation normally triggers stress in you?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgelöst"
+    }
+  },
+  {
+    "german": "die Ursache",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Ursachen",
+    "english": "cause",
+    "level": "B1",
+    "related": [
+      "der Grund (reason)",
+      "die Wirkung (effect)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die genaue Ursache (AKK) des Konflikts konnten wir nicht klären.",
+        "en": "We couldn't clarify the exact cause of the conflict."
+      },
+      {
+        "de": "Welche Ursache hat eurer Meinung nach dieser Streit?",
+        "en": "What do you think is the cause of this argument?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was siehst du als Ursache (AKK) für die meisten Streitigkeiten in Familien?",
+      "en": "What do you see as the cause of most disputes in families?"
+    }
+  },
+  {
+    "german": "sich auswirken",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to have an effect (on something)",
+    "level": "B1",
+    "related": [
+      "die Konsequenz (consequence)",
+      "beeinflussen (to influence)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Streit hat sich negativ auf die ganze Familie (AKK) ausgewirkt.",
+        "en": "The argument had a negative effect on the whole family."
+      },
+      {
+        "de": "Wie wird sich diese Entscheidung auf unsere Zukunft (AKK) auswirken?",
+        "en": "How will this decision affect our future?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie wirkt sich Stress (NOM) auf deine Beziehungen aus?",
+      "en": "How does stress affect your relationships?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "ausgewirkt"
+    }
+  },
+  {
+    "german": "hypothetisch",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "hypothetical",
+    "level": "B1",
+    "related": [
+      "angenommen (assuming)",
+      "unwahrscheinlich (unlikely)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Das ist natürlich nur eine hypothetische Frage (NOM).",
+        "en": "That's of course only a hypothetical question."
+      },
+      {
+        "de": "Rein hypothetisch gesprochen: Was würdest du an meiner Stelle tun?",
+        "en": "Speaking purely hypothetically: what would you do in my place?"
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie würdest du auf eine hypothetische Situation (AKK) reagieren, in der du viel Geld gewinnst?",
+      "en": "How would you react to a hypothetical situation in which you win a lot of money?"
+    }
+  },
+  {
+    "german": "unwahrscheinlich",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "unlikely, improbable",
+    "level": "B1",
+    "related": [
+      "wahrscheinlich (likely)",
+      "hypothetisch (hypothetical)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Es ist eher unwahrscheinlich, dass wir uns so bald wiedersehen.",
+        "en": "It's rather unlikely that we'll see each other again so soon."
+      },
+      {
+        "de": "Ein solches Szenario (NOM) ist zum Glück sehr unwahrscheinlich.",
+        "en": "Fortunately, such a scenario is very unlikely."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was würdest du tun, wenn das unwahrscheinliche Ereignis (NOM) wirklich eintreten würde?",
+      "en": "What would you do if the unlikely event really happened?"
+    }
+  },
+  {
+    "german": "eventuell",
+    "wordType": "adverb",
+    "article": "",
+    "plural": "",
+    "english": "possibly, potentially",
+    "level": "B1",
+    "related": [
+      "vielleicht (maybe)",
+      "unter Umständen (under certain circumstances)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Wir könnten eventuell am Wochenende vorbeikommen.",
+        "en": "We could possibly come over on the weekend."
+      },
+      {
+        "de": "Eventuell ändert sich unser Plan noch einmal.",
+        "en": "Possibly our plan will change once more."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Würdest du eventuell deine Meinung ändern, wenn du mehr Informationen hättest?",
+      "en": "Would you possibly change your opinion if you had more information?"
+    }
+  },
+  {
+    "german": "notfalls",
+    "wordType": "adverb",
+    "article": "",
+    "plural": "",
+    "english": "if necessary, as a last resort",
+    "level": "B1",
+    "related": [
+      "der Notfall (emergency)",
+      "im Zweifelsfall (in case of doubt)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Notfalls können wir auch ohne ihn entscheiden.",
+        "en": "If necessary, we can also decide without him."
+      },
+      {
+        "de": "Notfalls fahre ich auch allein zum Flughafen.",
+        "en": "As a last resort, I'll also drive to the airport alone."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Was würdest du notfalls tun, wenn der Plan scheitert?",
+      "en": "What would you do, if necessary, if the plan fails?"
+    }
+  },
+  {
+    "german": "im Zweifelsfall",
+    "wordType": "phrase",
+    "article": "",
+    "plural": "",
+    "english": "in case of doubt, when in doubt",
+    "level": "B1",
+    "related": [
+      "der Zweifel (doubt)",
+      "notfalls (if necessary)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Zweifelsfall solltest du lieber nachfragen, als zu raten.",
+        "en": "When in doubt, you should rather ask than guess."
+      },
+      {
+        "de": "Im Zweifelsfall entscheiden wir uns für die sicherere Option.",
+        "en": "In case of doubt, we go for the safer option."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie entscheidest du dich im Zweifelsfall?",
+      "en": "How do you decide when in doubt?"
+    }
+  },
+  {
+    "german": "vorziehen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to prefer",
+    "level": "B1",
+    "related": [
+      "lieber (rather)",
+      "bevorzugen (to favor)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Ich würde ein ruhiges Gespräch (AKK) einem lauten Streit vorziehen.",
+        "en": "I would prefer a calm conversation over a loud argument."
+      },
+      {
+        "de": "Sie zieht Ehrlichkeit (AKK) jeder höflichen Lüge vor.",
+        "en": "She prefers honesty over any polite lie."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Lösung (AKK) würdest du in diesem Konflikt vorziehen?",
+      "en": "Which solution would you prefer in this conflict?"
+    },
+    "tense": {
+      "auxiliary": "haben",
+      "partizip": "vorgezogen"
+    }
+  },
+  {
+    "german": "die Lernmethode",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Lernmethoden",
+    "english": "learning method",
+    "level": "B1",
+    "related": [
+      "lernen (to learn)",
+      "die Strategie (strategy)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Jeder Student braucht eine eigene Lernmethode (AKK), die zu ihm passt.",
+        "en": "Every student needs their own learning method that suits them."
+      },
+      {
+        "de": "Mit dieser Lernmethode habe ich mir den Wortschatz viel schneller gemerkt.",
+        "en": "With this learning method I memorized the vocabulary much faster."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welche Lernmethode (AKK) funktioniert bei dir am besten?",
+      "en": "Which learning method works best for you?"
+    }
+  },
+  {
+    "german": "der Nährwert",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Nährwerte",
+    "english": "nutritional value",
+    "level": "B1",
+    "related": [
+      "die Ernährung (nutrition)",
+      "die Kalorie (calorie)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Auf der Verpackung steht der Nährwert (NOM) pro 100 Gramm.",
+        "en": "The nutritional value per 100 grams is on the packaging."
+      },
+      {
+        "de": "Sie vergleicht immer den Nährwert (AKK) von verschiedenen Produkten.",
+        "en": "She always compares the nutritional value of different products."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Achtest du beim Einkaufen auf den Nährwert (AKK)?",
+      "en": "Do you pay attention to nutritional value when shopping?"
+    }
+  },
+  {
+    "german": "die Rücksichtnahme",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "consideration (for others)",
+    "level": "B1",
+    "related": [
+      "rücksichtsvoll (considerate)",
+      "die Höflichkeit (politeness)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Im Straßenverkehr ist gegenseitige Rücksichtnahme (NOM) besonders wichtig.",
+        "en": "Mutual consideration is especially important in road traffic."
+      },
+      {
+        "de": "Er behandelt seine Kollegen immer mit großer Rücksichtnahme (DAT).",
+        "en": "He always treats his colleagues with great consideration."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Warum ist Rücksichtnahme (NOM) im Team so wichtig?",
+      "en": "Why is consideration so important in a team?"
+    }
+  },
+  {
+    "german": "nachsichtig",
+    "wordType": "adjective",
+    "article": "",
+    "plural": "",
+    "english": "lenient, forgiving",
+    "level": "B1",
+    "related": [
+      "verzeihen (to forgive)",
+      "streng (strict)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Lehrer war bei der Korrektur ungewöhnlich nachsichtig.",
+        "en": "The teacher was unusually lenient when grading."
+      },
+      {
+        "de": "Sie reagierte nachsichtig, obwohl er den Termin vergessen hatte.",
+        "en": "She reacted leniently even though he had forgotten the appointment."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du eher streng oder nachsichtig, wenn jemand einen Fehler macht?",
+      "en": "Are you more strict or lenient when someone makes a mistake?"
+    }
+  },
+  {
+    "german": "die Streitigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "die Streitigkeiten",
+    "english": "dispute",
+    "level": "B1",
+    "related": [
+      "der Streit (argument)",
+      "der Konflikt (conflict)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Die beiden Nachbarn konnten ihre Streitigkeit (AKK) endlich beilegen.",
+        "en": "The two neighbors were finally able to settle their dispute."
+      },
+      {
+        "de": "Wegen einer kleinen Streitigkeit (GEN) sprechen sie seit Wochen nicht mehr miteinander.",
+        "en": "Because of a small dispute, they haven't spoken to each other in weeks."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wie löst ihr Streitigkeiten (AKK) normalerweise in der Familie?",
+      "en": "How do you usually resolve disputes in your family?"
+    }
+  },
+  {
+    "german": "der Einwand",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "die Einwände",
+    "english": "objection",
+    "level": "B1",
+    "related": [
+      "widersprechen (to object)",
+      "die Bedenken (concerns)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Hat jemand noch einen Einwand (AKK) gegen diesen Vorschlag?",
+        "en": "Does anyone have an objection to this proposal?"
+      },
+      {
+        "de": "Sie brachte im Meeting einen wichtigen Einwand (AKK) vor.",
+        "en": "She raised an important objection in the meeting."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welchen Einwand (AKK) hättest du gegen diesen Plan?",
+      "en": "What objection would you have to this plan?"
+    }
+  },
+  {
+    "german": "die Standhaftigkeit",
+    "wordType": "noun",
+    "article": "die",
+    "plural": "",
+    "english": "steadfastness",
+    "level": "B1",
+    "related": [
+      "standhaft (steadfast)",
+      "die Entschlossenheit (determination)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Mit großer Standhaftigkeit (DAT) lehnte er das Angebot ab.",
+        "en": "With great steadfastness he declined the offer."
+      },
+      {
+        "de": "Ihre Standhaftigkeit (NOM) hat mich wirklich beeindruckt.",
+        "en": "Her steadfastness really impressed me."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Wann hast du zuletzt Standhaftigkeit (AKK) gezeigt?",
+      "en": "When did you last show steadfastness?"
+    }
+  },
+  {
+    "german": "entgegenkommen",
+    "wordType": "verb",
+    "article": "",
+    "plural": "",
+    "english": "to accommodate, to meet halfway",
+    "level": "B1",
+    "related": [
+      "der Kompromiss (compromise)",
+      "verstehen (to understand)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Der Vermieter ist uns beim Mietvertrag ein Stück entgegengekommen.",
+        "en": "The landlord met us halfway a bit on the lease."
+      },
+      {
+        "de": "Wenn beide Seiten entgegenkommen, finden wir sicher eine Lösung.",
+        "en": "If both sides meet halfway, we'll surely find a solution."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Bist du bereit, ihm bei diesem Punkt entgegenzukommen?",
+      "en": "Are you willing to meet him halfway on this point?"
+    },
+    "tense": {
+      "auxiliary": "sein",
+      "partizip": "entgegengekommen"
+    }
+  },
+  {
+    "german": "das Vorwissen",
+    "wordType": "noun",
+    "article": "das",
+    "plural": "",
+    "english": "prior knowledge",
+    "level": "B1",
+    "related": [
+      "das Wissen (knowledge)",
+      "voraussetzen (to require)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Für diesen Kurs brauchst du kein Vorwissen (AKK).",
+        "en": "You don't need any prior knowledge for this course."
+      },
+      {
+        "de": "Ihr Vorwissen (NOM) in Mathematik hat ihr beim Studium sehr geholfen.",
+        "en": "Her prior knowledge in math helped her a lot during her studies."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Welches Vorwissen (AKK) solltest du vor dem Seminar haben?",
+      "en": "What prior knowledge should you have before the seminar?"
+    }
+  },
+  {
+    "german": "der Groll",
+    "wordType": "noun",
+    "article": "der",
+    "plural": "",
+    "english": "grudge",
+    "level": "B1",
+    "related": [
+      "nachtragend (resentful)",
+      "verzeihen (to forgive)"
+    ],
+    "exampleSentences": [
+      {
+        "de": "Sie trägt ihm die Sache immer noch mit Groll (DAT) nach.",
+        "en": "She still holds the matter against him with resentment."
+      },
+      {
+        "de": "Nach dem Gespräch verflog sein Groll (NOM) langsam.",
+        "en": "After the conversation, his grudge slowly faded away."
+      }
+    ],
+    "practiceQuestion": {
+      "de": "Trägst du Groll (AKK), wenn dich jemand enttäuscht hat?",
+      "en": "Do you hold a grudge when someone has disappointed you?"
     }
   }
 ]

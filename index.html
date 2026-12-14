@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <div class="app">
@@ -49,6 +49,38 @@
     </div>
 
     <div class="card">
+      <div class="block-title">📝 Mock Exams (Goethe A2 / B1)</div>
+      <p class="prompt-sub" style="margin-bottom:10px;">Full practice tests — Lesen, Hören, Sprachbausteine (B1), and Schreiben — modeled on the real Goethe-Zertifikat exam pattern.</p>
+      <div class="btn-row">
+        <button class="secondary-btn" id="exams-btn">📝 Start a Mock Exam</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="block-title">🗣️ Speaking Practice (Conversation Roleplay)</div>
+      <p class="prompt-sub" style="margin-bottom:10px;">Talk out loud with a scripted conversation partner — order food, handle a work stand-up, and more. Speak or type your reply; the app checks it and shows a model answer with a grammar tip. Runs entirely in your browser (speech recognition + text-to-speech) — no AI grading, just honest self-practice.</p>
+      <div class="btn-row">
+        <button class="secondary-btn" id="speaking-btn">🗣️ Start Speaking Practice</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="block-title">📖 Reading &amp; Pronunciation Practice</div>
+      <p class="prompt-sub" style="margin-bottom:10px;">Read real example sentences aloud. The app shows which words the speech recognizer caught and replays the model pronunciation for the rest — a reading-fluency drill using your existing vocabulary, not phonetic grading.</p>
+      <div class="btn-row">
+        <button class="secondary-btn" id="reading-btn">📖 Start Reading Practice</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="block-title">🔤 Prepositions Fill-the-Gap (A2+B1)</div>
+      <p class="prompt-sub" style="margin-bottom:10px;">Practice choosing the right little word — auf, von, an, zu, in, nach, bei, für, mit, um — in real sentences, with a short grammar reason after every answer. Mostly multiple-choice to build confidence, with some typed questions mixed in.</p>
+      <div class="btn-row">
+        <button class="secondary-btn" id="prepositions-btn">🔤 Start Prepositions Practice</button>
+      </div>
+    </div>
+
+    <div class="card">
       <div class="block-title">1. Options</div>
       <div class="setup-row">
         <label for="level-select">Level</label>
@@ -57,6 +89,7 @@
           <option value="A1">A1 only</option>
           <option value="A2">A2 only</option>
           <option value="B1">B1 only</option>
+          <option value="Business">Business German (IT) only</option>
         </select>
       </div>
       <div class="setup-row">
@@ -217,7 +250,213 @@
     </div>
   </section>
 
+  <!-- MOCK EXAMS: LEVEL + EXAM LIST SCREEN -->
+  <section id="screen-exams" class="screen">
+    <button class="back-link" id="exams-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="block-title">📝 Mock Exams</div>
+      <p class="prompt-sub">Choose a level, then an exam. Each test follows the real Goethe-Zertifikat exam pattern — work through every part in order, checking your answers as you go.</p>
+      <div class="grammar-topic-grid" id="exams-level-grid"></div>
+    </div>
+    <div class="card" id="exams-list-card" style="display:none;">
+      <button class="back-link" id="exams-level-back-btn" style="margin:0 0 10px;">← Exam Levels</button>
+      <div id="exams-list" class="grammar-topic-grid"></div>
+    </div>
+    <button class="secondary-btn" id="exams-back-btn" style="width:100%;">Back to Menu</button>
+  </section>
+
+  <!-- MOCK EXAM: RUNNING SCREEN (one part at a time) -->
+  <section id="screen-exam-run" class="screen">
+    <button class="back-link" id="exam-run-back-btn">← Exit Exam</button>
+    <div class="quiz-top">
+      <span id="exam-run-title">Exam</span>
+      <span class="level-tag" id="exam-run-skill-badge">Lesen</span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="exam-run-progress-fill" style="width:0%"></div></div>
+
+    <div class="card">
+      <div class="block-title" id="exam-run-part-label"></div>
+      <p class="prompt-sub" id="exam-run-instructions"></p>
+      <div id="exam-run-audio-area"></div>
+      <div class="exam-passage" id="exam-run-passage" style="display:none;"></div>
+      <div id="exam-run-questions"></div>
+      <div id="exam-run-writing-area" style="display:none;"></div>
+
+      <button class="primary-btn" id="exam-run-check-btn" style="display:none;">Check This Part</button>
+      <div class="feedback" id="exam-run-part-feedback" style="display:none;"></div>
+      <button class="primary-btn next-btn" id="exam-run-next-btn" style="display:none;">Next Part →</button>
+    </div>
+  </section>
+
+  <!-- MOCK EXAM: RESULTS SCREEN -->
+  <section id="screen-exam-results" class="screen">
+    <button class="back-link" id="exam-results-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="results-score" id="exam-results-score">0 / 0</div>
+      <div class="results-sub" id="exam-results-sub"></div>
+      <div class="mastery-summary" id="exam-results-breakdown"></div>
+      <div class="block-title">Review</div>
+      <div class="review-list" id="exam-results-review"></div>
+      <div class="btn-row">
+        <button class="secondary-btn" id="exam-results-list-btn">Back to Exam List</button>
+        <button class="primary-btn" id="exam-results-retry-btn">Try Again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPEAKING PRACTICE: LEVEL + SCENARIO LIST SCREEN -->
+  <section id="screen-speaking" class="screen">
+    <button class="back-link" id="speaking-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="block-title">🗣️ Speaking Practice</div>
+      <p class="prompt-sub">Choose a level, then a scenario. A scripted conversation partner speaks first — reply out loud (tap 🎤) or type, then check your answer against a model response and tip.</p>
+      <div class="grammar-topic-grid" id="speaking-level-grid"></div>
+    </div>
+    <div class="card" id="speaking-list-card" style="display:none;">
+      <button class="back-link" id="speaking-level-back-btn" style="margin:0 0 10px;">← Levels</button>
+      <div id="speaking-list" class="grammar-topic-grid"></div>
+    </div>
+    <button class="secondary-btn" id="speaking-back-btn" style="width:100%;">Back to Menu</button>
+  </section>
+
+  <!-- SPEAKING PRACTICE: CONVERSATION RUNNER SCREEN -->
+  <section id="screen-speaking-run" class="screen">
+    <button class="back-link" id="speaking-run-back-btn">← Exit Practice</button>
+    <div class="quiz-top">
+      <span id="speaking-run-title">Scenario</span>
+      <span class="level-tag" id="speaking-run-level-badge">A1</span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="speaking-run-progress-fill" style="width:0%"></div></div>
+
+    <div class="card">
+      <div class="block-title" id="speaking-run-persona"></div>
+      <div id="speaking-run-teacher-area"></div>
+      <p class="hint" id="speaking-run-prompt-en"></p>
+
+      <div id="speaking-run-answer-area"></div>
+      <button class="primary-btn" id="speaking-run-check-btn" style="display:none;">Check My Answer</button>
+
+      <div class="feedback" id="speaking-run-feedback" style="display:none;"></div>
+      <button class="primary-btn next-btn" id="speaking-run-next-btn" style="display:none;">Next →</button>
+    </div>
+  </section>
+
+  <!-- SPEAKING PRACTICE: RESULTS SCREEN -->
+  <section id="screen-speaking-results" class="screen">
+    <button class="back-link" id="speaking-results-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="results-score" id="speaking-results-score">0 / 0</div>
+      <div class="results-sub" id="speaking-results-sub">Rough self-check only — based on keyword matching, not real grammar grading. Compare your own recordings against the model answers below.</div>
+      <div class="block-title">Review</div>
+      <div class="review-list" id="speaking-results-review"></div>
+      <div class="btn-row">
+        <button class="secondary-btn" id="speaking-results-list-btn">Back to Scenarios</button>
+        <button class="primary-btn" id="speaking-results-retry-btn">Try Again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- READING & PRONUNCIATION PRACTICE: LEVEL SCREEN -->
+  <section id="screen-reading" class="screen">
+    <button class="back-link" id="reading-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="block-title">📖 Reading &amp; Pronunciation Practice</div>
+      <p class="prompt-sub">Pick a level. You'll read real example sentences aloud, one at a time — the app checks which words the recognizer caught and replays the correct pronunciation for the rest. Tap any word afterward to hear it alone.</p>
+      <div class="grammar-topic-grid" id="reading-level-grid"></div>
+    </div>
+    <button class="secondary-btn" id="reading-back-btn" style="width:100%;">Back to Menu</button>
+  </section>
+
+  <!-- READING & PRONUNCIATION PRACTICE: RUNNER SCREEN -->
+  <section id="screen-reading-run" class="screen">
+    <button class="back-link" id="reading-run-back-btn">← Exit Practice</button>
+    <div class="quiz-top">
+      <span id="reading-run-counter">Phrase 1 / 8</span>
+      <span class="level-tag" id="reading-run-level-badge">A1</span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="reading-run-progress-fill" style="width:0%"></div></div>
+
+    <div class="card">
+      <div class="block-title">Read this sentence aloud</div>
+      <div class="exam-passage reading-target" id="reading-run-target"></div>
+      <p class="hint" id="reading-run-en"></p>
+
+      <div id="reading-run-answer-area"></div>
+      <button class="primary-btn" id="reading-run-check-btn" style="display:none;">Check My Reading</button>
+
+      <div class="feedback" id="reading-run-feedback" style="display:none;"></div>
+      <button class="primary-btn next-btn" id="reading-run-next-btn" style="display:none;">Next Phrase →</button>
+    </div>
+  </section>
+
+  <!-- READING & PRONUNCIATION PRACTICE: RESULTS SCREEN -->
+  <section id="screen-reading-results" class="screen">
+    <button class="back-link" id="reading-results-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="results-score" id="reading-results-score">0%</div>
+      <div class="results-sub">Average recognizer word-match rate — a fluency guide, not phonetic grading.</div>
+      <div class="block-title">Review</div>
+      <div class="review-list" id="reading-results-review"></div>
+      <div class="btn-row">
+        <button class="secondary-btn" id="reading-results-levels-btn">Back to Levels</button>
+        <button class="primary-btn" id="reading-results-retry-btn">Try Again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREPOSITIONS FILL-THE-GAP PRACTICE: START SCREEN -->
+  <section id="screen-prepositions" class="screen">
+    <button class="back-link" id="prepositions-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="block-title">🔤 Prepositions Fill-the-Gap (A2+B1)</div>
+      <p class="prompt-sub">20 sentences drawn from a combined pool of 100 (A2+B1) — verb+preposition pairs (warten auf, sich freuen über…), two-way prepositions (in/auf/an… with the right case), time prepositions (seit/vor/in), and more. About 75% multiple-choice, 25% typed, so you build confidence before free recall.</p>
+      <div class="btn-row">
+        <button class="primary-btn" id="prepositions-start-btn" style="width:100%;">Start Practice (20 questions)</button>
+      </div>
+    </div>
+    <button class="secondary-btn" id="prepositions-back-btn" style="width:100%;">Back to Menu</button>
+  </section>
+
+  <!-- PREPOSITIONS FILL-THE-GAP PRACTICE: RUNNER SCREEN -->
+  <section id="screen-prepositions-run" class="screen">
+    <button class="back-link" id="prep-run-back-btn">← Exit Practice</button>
+    <div class="quiz-top">
+      <span id="prep-run-counter">Question 1 / 20</span>
+      <span class="level-tag" id="prep-run-level-badge">A2</span>
+      <span class="score-chip" id="prep-run-score-chip">Score: 0</span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="prep-run-progress-fill" style="width:0%"></div></div>
+
+    <div class="card">
+      <div class="block-title">Fill in the blank</div>
+      <div class="exam-passage" id="prep-run-sentence"></div>
+      <p class="hint" id="prep-run-en"></p>
+
+      <div id="prep-run-answer-area"></div>
+      <button class="primary-btn" id="prep-run-submit-btn" style="display:none;">Check</button>
+
+      <div class="feedback" id="prep-run-feedback" style="display:none;"></div>
+      <button class="primary-btn next-btn" id="prep-run-next-btn" style="display:none;">Next →</button>
+    </div>
+  </section>
+
+  <!-- PREPOSITIONS FILL-THE-GAP PRACTICE: RESULTS SCREEN -->
+  <section id="screen-prepositions-results" class="screen">
+    <button class="back-link" id="prep-results-back-top-btn">← Menu</button>
+    <div class="card">
+      <div class="results-score" id="prep-results-score">0 / 20</div>
+      <div class="results-sub">Correct answers this session.</div>
+      <div class="block-title">Review</div>
+      <div class="review-list" id="prep-results-review"></div>
+      <div class="btn-row">
+        <button class="secondary-btn" id="prep-results-menu-btn">Back to Start</button>
+        <button class="primary-btn" id="prep-results-retry-btn">Try Again</button>
+      </div>
+    </div>
+  </section>
+
   <!-- GRAMMAR SCREEN -->
+
   <section id="screen-grammar" class="screen">
     <button class="back-link" id="grammar-back-top-btn">← Menu</button>
     <div class="card">
@@ -300,17 +539,21 @@
     </div>
   </section>
 
-  <footer class="app-footer">Built for A1–B1 learners · 2,200-word Goethe-style vocabulary set</footer>
+  <footer class="app-footer">Built for A1–B1 learners · 2,700-word Goethe-style vocabulary set · plus a 186-word Business German (IT) track · 6 Goethe-style A2/B1 mock exams · speaking practice roleplay · reading &amp; pronunciation practice · prepositions fill-the-gap practice (all local, no AI)</footer>
 </div>
 
-<script src="vocab.js?v=3"></script>
-<script src="vocab-a2-extra.js?v=4"></script>
-<script src="vocab-b1-extra.js?v=3"></script>
+<script src="vocab.js?v=5"></script>
+<script src="vocab-a2-extra.js?v=8"></script>
+<script src="vocab-b1-extra.js?v=7"></script>
+<script src="vocab-business.js?v=2"></script>
 <script src="trennbare-verben.js?v=3"></script>
-<script src="grammar.js?v=27"></script>
+<script src="grammar.js?v=28"></script>
 <script src="verbs-topics.js?v=1"></script>
 <script src="topic-quizzes.js?v=22"></script>
-<script src="app.js?v=16"></script>
+<script src="exams.js?v=2"></script>
+<script src="speaking.js?v=3"></script>
+<script src="prepositions.js?v=2"></script>
+<script src="app.js?v=24"></script>
 <script>
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => {
