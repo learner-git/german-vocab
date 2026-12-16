@@ -1951,18 +1951,36 @@
     const loadVoices = () => { cachedVoices = window.speechSynthesis.getVoices(); };
     loadVoices();
     window.speechSynthesis.onvoiceschanged = loadVoices;
+    // Some mobile Chrome builds only populate getVoices() after the engine has been
+    // touched by a real user gesture — re-check on the very first tap anywhere.
+    document.addEventListener("click", loadVoices, { once: true });
   }
 
   function speakGerman(text) {
     if (!window.speechSynthesis) return;
     try {
-      window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(text);
-      utter.lang = "de-DE";
-      utter.rate = 0.9;
-      const deVoice = cachedVoices.find((v) => v.lang && v.lang.toLowerCase().startsWith("de"));
-      if (deVoice) utter.voice = deVoice;
-      window.speechSynthesis.speak(utter);
+      const synth = window.speechSynthesis;
+      // Mobile Chrome (iOS and Android) can silently drop the new utterance if cancel()
+      // and speak() fire back-to-back — cancel() is async under the hood. Only cancel
+      // when something is actually queued, and let its cleanup finish on the next tick
+      // before speaking. iOS WebKit (which Chrome-on-iPhone also runs on) can also leave
+      // the engine "paused" after a focus/navigation change, so force-resume first.
+      const wasBusy = synth.speaking || synth.pending;
+      if (wasBusy) synth.cancel();
+      synth.resume();
+
+      const speakNow = () => {
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = "de-DE";
+        utter.rate = 0.9;
+        utter.volume = 1;
+        const voices = synth.getVoices().length ? synth.getVoices() : cachedVoices;
+        const deVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith("de"));
+        if (deVoice) utter.voice = deVoice;
+        synth.speak(utter);
+      };
+      if (wasBusy) setTimeout(speakNow, 50);
+      else speakNow();
     } catch (e) { /* speech synthesis unsupported/blocked, ignore */ }
   }
 
